@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>每日 AI 要闻 - 2026-11-30</title>
+<title>每日 AI 要闻 - 2026-12-01</title>
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body {
@@ -107,78 +107,95 @@ a { color: #0b57d0; word-break: break-all; }
 <div class="container">
 <div class="page-header">
   <h1>每日 AI 要闻</h1>
-  <div class="meta-info">2026-11-30 &nbsp;|&nbsp; 过去 24 小时</div>
+  <div class="meta-info">2026-12-01 &nbsp;|&nbsp; 过去 24 小时</div>
 </div>
 <div class="section">
   <div class="section-title">先说结论</div>
-  <div class="summary-box"><ul class="summary-list"><li>优必选发布工业人形机器人 Walker S3。</li><li>任务分配、换电和维护关系到工厂能否稳定排产。</li><li>工厂试点可用现有产线节拍作基线，记录换线耗时和人工接管次数。</li></ul></div>
+  <div class="summary-box"><ul class="summary-list"><li>Anthropic 将下一代模型的预训练推迟至少六周，最早到 2027 年 1 月再启动。公司仍会继续小规模研发，何时扩大训练取决于权重保护和对齐工作的进展。</li><li>英伟达与伙伴计划在以色列分阶段部署超过 20 万颗 GPU。按公告计划，园区将分阶段上线至 2030 年，采购方仍需按各园区的交付节点确认可用容量。</li><li>Mistral 开放了 Clipstral 的权重，让文字、图像和视频可以共用一个检索索引。想用一句话在视频里找某个瞬间，仍需用自己的素材检验分段与抽帧是否会漏掉目标。</li></ul></div>
 </div>
 <div class="section">
-  <div class="section-title">今日最值得关注的 3 件事</div>
-  <p style="font-size:14px;color:#888;margin-bottom:12px;">本期固定窗口内，经核查选入 3 条主新闻，另有 2 条进展列入持续关注。</p>
+  <div class="section-title">今日最值得关注的 5 件事</div>
+  <p style="font-size:14px;color:#888;margin-bottom:12px;">本期经核查选入5条主新闻。</p>
   <div class="news-card">
-  <h3>1. 优必选发布工业人形机器人 Walker S3</h3>
-  <p class="what"><strong>发生了什么：</strong>澎湃新闻和IT之家均在北京时间11月29日报道优必选正式发布工业人形机器人Walker S3，并披露面向分拣、搬运、上下料和质检的规格。</p><p class="what">据澎湃新闻转述的优必选资料，Walker S3以视觉语言动作模型执行任务，Thinker-RSI利用现场作业数据迭代技能，Co-Agent群脑网络3.0负责拆解和分配任务以协调多台机器人。</p><p class="what">据优必选发布口径，Walker S3重59.3公斤，较前代减重14.29%，全身51个自由度，标称最高行走速度为每秒2米，端侧芯片标称算力为2070 TOPS。</p><p class="what">IT之家转述优必选称，Walker S3单次作业最长可达8小时，双电池支持30秒热插拔补能，手臂及末端执行器可以快速拆换。</p>
-  <p class="why"><strong>为什么重要：</strong>现场数据用于迭代单机技能，多机网络负责拆分和分配任务。如果试点涉及频繁换线或多机并行，可在同工位、同任务下与现有流程对照，记录任务成功率、每班产出及换电和维修停机时间。</p>
+  <h3>1. Anthropic 将下一代模型预训练推迟至少六周</h3>
+  <p class="what"><strong>发生了什么：</strong>Anthropic CEO Dario Amodei 表示，公司将下一代模型的预训练从 11 月推迟至少六周至最早 2027 年 1 月，以提高模型权重保护与对齐水平，届时若安全进展仍未达到预期，延期可继续。</p><p class="what">Amodei 表示小规模内部研发继续进行，并在同文提出风险评估、测试和审计等治理主张。</p>
+  <p class="why"><strong>为什么重要：</strong>权重保护关系到训练成果能否免遭未授权获取，对齐关系到模型行为能否符合预期。Amodei 把这两项工作纳入大规模训练的启动条件，安全进展也成了判断研发节奏的依据。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>澎湃新闻、IT之家</li><li><strong>链接：</strong><a href="https://www.thepaper.cn/newsDetail_forward_34587961" target="_blank" rel="noopener noreferrer">澎湃新闻</a>、<a href="https://www.ithome.com/1/034/100.htm" target="_blank" rel="noopener noreferrer">IT之家</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 企业 / 投资者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li><li><strong>备注：</strong><p>据澎湃新闻转述，优必选称Walker S3支持零代码部署，并称新作业任务的适配效率提升超过50%，报道未提供足以复现该比例的测试协议。</p></li></ul>
+    <ul><li><strong>来源：</strong>Dario Amodei、TechCrunch</li><li><strong>链接：</strong><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei</a>、<a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" target="_blank" rel="noopener noreferrer">TechCrunch</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业 / 投资者 / 研究者</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>2. 韩国 TTR 称已与字节跳动等签约合作运营 AI 视频平台</h3>
-  <p class="what"><strong>发生了什么：</strong>据韩国经济和每日经济报道，韩国AI公司TTR于11月29日披露，前一天与字节跳动和中国文化内容企业“중전만권”（韩文报道用名，正式中文名称尚未确认）签署Blue Pen Studio全球业务合同，内容涉及核心AI技术供应、设立合资公司及共同运营平台。两篇报道均引述 TTR 单方披露，截至本期截稿，未取得字节跳动或另一合作方对合同的独立确认。</p><p class="what">据韩国经济转述的TTR方案，Blue Pen Studio计划接入字节跳动的Seedance 2.5及下一代Seedance 3.0，韩国合资主体拟由韩方合计持股55%、中方合计持股45%。</p><p class="what">据每日经济报道，TTR计划于2027年初推出Blue Pen Studio全球服务，并拟借助TikTok、抖音和CapCut的渠道触达个人创作者、广告公司及影视制作机构。</p>
-  <p class="why"><strong>为什么重要：</strong>如果生成模型和计划中的发布渠道按期接通，广告团队可能缩短从制作素材到投放测试的时间。平台竞争也将取决于交付速度、成片成本和商用授权条件。</p>
+  <h3>2. 英伟达与伙伴计划在以色列部署逾 20 万颗 GPU</h3>
+  <p class="what"><strong>发生了什么：</strong>英伟达宣布与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，计划在以色列多个算力园区合计部署超过 20 万颗 Blackwell 和 Rubin GPU，并分阶段上线至 2030 年。</p>
+  <p class="why"><strong>为什么重要：</strong>如果各阶段按计划交付，当地企业可获得更多算力选择。采购方可用子项目的上线节点估算何时可能拿到资源，实际可订容量仍需由运营方确认。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>韩国经济、每日经济</li><li><strong>链接：</strong><a href="https://www.hankyung.com/article/2026112969617" target="_blank" rel="noopener noreferrer">韩国经济</a>、<a href="https://www.mk.co.kr/news/business/12221062" target="_blank" rel="noopener noreferrer">每日经济</a></li><li><strong>核查状态：</strong>部分核实</li><li><strong>影响对象：</strong>普通用户 / 开发者 / 创业者 / 企业</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>中</li></ul>
+    <ul><li><strong>来源：</strong>NVIDIA、Associated Press</li><li><strong>链接：</strong><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx" target="_blank" rel="noopener noreferrer">NVIDIA</a>、<a href="https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe" target="_blank" rel="noopener noreferrer">Associated Press</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业 / 投资者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li><li><strong>备注：</strong><p>英伟达公告称，SDS AI 计划于 2027 年新增 30,240 颗 Rubin GPU，并分阶段扩至 10 万颗，预计在 2029 年上线。</p></li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>3. 媒体披露三星向董事会演示自研人形机器人原型</h3>
-  <p class="what"><strong>发生了什么：</strong>韩国电子新闻和路透社在窗口内报道称，三星电子11月26日向董事会演示自研人形机器人原型，内容包括全身控制及用手臂和机械手抓取和操作物体。</p><p class="what">韩国电子新闻称，三星原型结合模仿人类动作和虚拟环境反复训练，机械手的手指关节直接连接驱动部件，可在手中转动物体或调整握姿。</p>
-  <p class="why"><strong>为什么重要：</strong>据报道，机械手可在手中转动物体并调整握姿。如果这种能力能在尺寸、材质和初始位置不同的零件上稳定复现，就可能减少装配前放下零件再抓取的步骤。评估时可对照固定夹具方案的成功率和单件耗时。</p>
+  <h3>3. Mistral 开放多模态检索模型 Clipstral 的权重</h3>
+  <p class="what"><strong>发生了什么：</strong>Mistral 发布 Clipstral，并在 Hugging Face 提供 Apache 2.0 许可的开放权重，模型卡列出 12.4 亿参数。</p><p class="what">Clipstral 的视觉和文本双编码器把图像、视频和多语种文本映射至同一 1,024 维空间，视频在逐帧视觉编码之上使用四层时空编码器，训练及评估采用每段 16 帧。</p>
+  <p class="why"><strong>为什么重要：</strong>共用向量空间让文字查询能在同一索引里找图像和视频。R@1 衡量首条结果的命中率。厂商报告的领先范围限于参评的 40 亿参数及以下模型，各模型都按数据集取所试预处理组合中的最佳分数。检索长视频中的短暂事件时，应单独验证分段和抽帧策略。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>电子新闻、路透社（StreetInsider 转载）</li><li><strong>链接：</strong><a href="https://www.etnews.com/20261129000031" target="_blank" rel="noopener noreferrer">电子新闻</a>、<a href="https://www.streetinsider.com/Reuters/Samsung%2BElectronics%2Bgears%2Bup%2Bfor%2Bdebut%2Bof%2Bits%2Bfirst%2Bhumanoid%2Brobot/27409632.html" target="_blank" rel="noopener noreferrer">路透社（StreetInsider 转载）</a></li><li><strong>核查状态：</strong>部分核实</li><li><strong>影响对象：</strong>开发者 / 企业 / 研究者</li><li><strong>重要性评分：</strong>6</li><li><strong>可信度：</strong>中</li><li><strong>备注：</strong><p>韩国电子新闻及路透社均报道三星拟在CES 2027公开原型，路透社称三星拒绝就该原型置评。</p></li></ul>
+    <ul><li><strong>来源：</strong>Mistral AI、The Next Web</li><li><strong>链接：</strong><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener noreferrer">Mistral 官网公告</a>、<a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener noreferrer">Hugging Face 模型卡</a>、<a href="https://thenextweb.com/news/mistral-clipstral-multimodal-embedding" target="_blank" rel="noopener noreferrer">The Next Web</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>AI 学习者 / 开发者 / 创业者 / 研究者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li><li><strong>备注：</strong><p>Mistral 在 37 项零样本基准中对比 13 个不超过 40 亿参数的开放权重编码器和一个更大的 Qwen3-VL-Embedding-8B 参考模型，每个数据集保留各模型在所试分辨率和预处理组合中的最佳分数，Clipstral 的平均图像和视频检索 R@1 分别为 80.2% 和 64.0%，高于所比的 40 亿参数及以下模型。</p></li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>4. AWS 公布 Quick 办公套件及分阶段预览计划</h3>
+  <p class="what"><strong>发生了什么：</strong>AWS 公布 Quick Docs、Quick Sheets 和 Quick Slides 的办公协作方案，计划从 2026 年 12 月开始提供 Docs 客户预览，并在 2027 年 1 月开始提供 Sheets 和 Slides 预览。</p><p class="what">AWS 介绍，Quick 代理可在文件中评论和留痕修改，连接 Amazon S3、Aurora 等数据源后可给出附原始来源的更新建议，Quick Sheets 采用内存列式引擎并支持超过 500 个电子表格函数。</p>
+  <p class="why"><strong>为什么重要：</strong>AWS 把接入业务数据、追溯出处和审阅代理修改放进同一编辑流程。如果预览中能稳定追溯数据、核对改动并兼容现有表格，企业就能据此评估新增或迁移办公工具的成本。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>Amazon、TechCrunch</li><li><strong>链接：</strong><a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work" target="_blank" rel="noopener noreferrer">Amazon</a>、<a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" target="_blank" rel="noopener noreferrer">TechCrunch</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业 / 投资者</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>5. 科技部发布智能机器人研发伦理指引</h3>
+  <p class="what"><strong>发生了什么：</strong>科技部于 11 月 30 日发布国家科技伦理委员会人工智能伦理分委员会编制的《智能机器人研发伦理指引》，供相关科研机构和科研人员参考。</p><p class="what">《智能机器人研发伦理指引》提出按潜在危害分级评估，要求研发设置人工干预和控制权切换机制，并对高自主性研发明确人工确认节点，重大变更时重新评估风险。</p>
+  <p class="why"><strong>为什么重要：</strong>指引把人工接管落实到研发设计。团队可以按潜在危害划分测试场景，验证人员能否及时接手，并为高自主性研发明确何时必须由人确认。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>科技部、国家科技伦理委员会人工智能伦理分委员会</li><li><strong>链接：</strong><a href="https://most.gov.cn/kjbgz/202611/t20261130_197735.html" target="_blank" rel="noopener noreferrer">科技部</a>、<a href="https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf" target="_blank" rel="noopener noreferrer">国家科技伦理委员会人工智能伦理分委员会</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业 / 研究者</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 </div>
 <div class="section">
   <div class="section-title">持续关注</div>
-  <div class="tracking-card"><p><strong>腾讯公布 Chatterfly 发布安排</strong></p>
-<p>IT之家回溯称Chatterfly于9月开始macOS和Windows内测，随后推出安卓版本，并转述官网将产品定位于语音转写、理解上下文和执行任务。</p>
-<p>第一财经援引腾讯云称，腾讯预告将于北京时间11月30日10:00发布原生语音助手Chatterfly。</p>
-<p>如果发布版开放任务执行，值得观察它是否会在误听、指代不清或涉及权限时请用户确认，以及用户能否纠正或撤销操作。</p></div>
-<div class="tracking-card"><p><strong>影微创新融资报道补充领投信息和端侧芯片架构</strong></p>
-<p>证券之星11月29日经新浪财经刊载的报道明确将超10亿元人民币C轮金额归因于天眼查在11月28日披露的信息。</p>
-<p>硬氪于11月29日报道称，影微创新近期完成超10亿元人民币C轮融资，由诚通深改领投，半年累计融资超过20亿元人民币。</p>
-<p>影微创新CEO在硬氪访谈中称，TensorBrain采用面向Transformer的近存流式NPU，支持定浮点混合精度、压缩权重与激活值后运算以及动态缓存布局，目标是减少端侧推理的数据搬运开销。</p>
-<p>如果近存运算、混合精度和压缩能减少数据搬运，收益应在同一模型、相近输出质量下体现为延迟或能耗下降，实际幅度有待整机对照测试。</p></div>
+  <div class="tracking-card"><p><strong>跟进昨日预告：腾讯 Chatterfly 已正式发布</strong></p>
+<p>昨日跟踪的是发布预告。11 月 30 日，腾讯正式发布 Chatterfly。据 IT之家报道，Windows、macOS、iOS 和 Android 版已开放下载，鸿蒙版当时仍显示“即将发布”。</p>
+<p>据腾讯发布材料，桌面用户可以选中一段文字，再口述修改指令。后续值得观察的是，改写后的人名、数字和原意能否保留。</p></div>
+<div class="tracking-card"><p><strong>Siri AI 新增授权新闻来源</strong></p>
+<p>TechCrunch 于 9 月 14 日已发表 iOS 27 改版 Siri 的体验报道，11 月 30 日苹果公告增加了与新闻出版机构的内容合作。</p>
+<p>苹果宣布与多家新闻出版方开展商业合作，将选定媒体的历史和实时报道纳入 Siri AI 的常识类回答，并在回答中提供所引用来源的链接。</p>
+<p>苹果说明 Siri AI 仍处于测试阶段，需要兼容 Apple Intelligence 的设备、受支持的系统版本及语言，iOS、iPadOS 和 watchOS 在欧盟暂不可用。</p>
+<p>改版 Siri 已在 9 月 14 日有公开体验报道，此次新增的是常识类回答中的合作媒体报道及原文链接。接下来可观察测试版在不同语言和地区会引用哪些媒体，以及读者能否顺利查阅原文。</p></div>
 </div>
 <div class="section">
   <div class="section-title">对普通人的影响</div>
-  <div class="section-card"><ul><li>如果 Chatterfly 发布后可以执行任务，可先用它整理自己的语音备忘，看看它能否识别听错的指令，再尝试需要访问其他应用的操作。</li><li>如果 Blue Pen Studio 按计划上线，创作者可先用短素材试做，确认生成内容的使用条款和目标平台的发布规则后再接商业订单。</li></ul></div>
+  <div class="section-card"><ul><li>如果设备和语言支持 Siri AI 测试版，遇到涉及新闻的问题，可以点开回答所附的报道，核对文章日期和原文是否支持那句话。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">对学习者 / 开发者的影响</div>
-  <div class="section-card"><ul><li>评估机器人任务编排时，可对同一批分拣或上下料任务比较单机串行和多机协作，分别记录吞吐量、任务重派次数与人工接管时间。</li><li>如果评估灵巧手，可让固定夹具和可调整握姿的机械手处理同一组零件，分开统计首次抓取和手内转向的成功率，并记录单件耗时。</li><li>如果能取得 TensorBrain 测试平台，可固定模型、输入长度和输出质量，对照测量首个输出的延迟、持续输出速度和整机能耗，观察数据搬运优化在哪些负载下有效。</li></ul></div>
+  <div class="section-card"><ul><li>用 Clipstral 做检索试验时，沿用现有模型作基线，按图文、视频和语言分别统计首条结果命中率。比较时固定查询集和预处理预算，长视频另测分段长度和抽帧方式对短事件召回的影响。</li><li>如果获得 Quick 预览，可用接入 S3 或 Aurora 的样例验证两条链路。从修改建议回查源数据，再从编辑留痕重建修改过程。试表格时优先跑团队实际依赖的公式。</li><li>机器人团队可把人工接管纳入验收，模拟需要切换控制权的故障，记录接管耗时和切换后的状态。高自主性项目应明确哪些步骤需要人工确认，并在重大变更后重新评估风险。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">对创业者的影响</div>
-  <div class="section-card"><ul><li>如果机器人试点能在换线和换电频繁的班次维持产出，部署与运维服务就可能成为独立的收费项。报价可绑定任务适配耗时、可用率和人工接管成本。</li><li>如果 Blue Pen Studio 接通生成和分发渠道，面向广告客户的创业团队可测试素材审批、版权管理和多平台交付能否独立收费，并估算更换模型供应商的成本。</li><li>如果语音助手开放上下文理解与任务执行，可先试做支持用户确认和撤销的语音填单流程，以纠错时间和完成率衡量客户是否愿意从原有录入流程迁移。</li></ul></div>
+  <div class="section-card"><ul><li>若路线图依赖下一代模型，可先按现有模型能达到的验收标准安排客户交付。等新模型开放并通过业务测试，再承诺依赖它的功能。</li><li>如果办公产品与 Quick 面向同类客户，可先验证现有流程里最费时的审阅步骤。用核对一份文档或表格所需的时间比较产品，并把数据接入和迁移所需的工时计入成本。</li><li>如果客户有大量图片和视频难以搜索，可用 Clipstral 在同一批素材上试做文字查询。先比较首条命中率和建索引成本，再用客户的长视频实测分段开销，据此判断多模态搜索是否值得做成付费功能。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">我的判断</div>
-  <div class="judgment-card"><p>我会优先关注 AI 接入现有工作流程后，能否降低每次成功交付的成本。工业机器人要把抓取、任务分配和补能连成可排产的流程，评估应覆盖换线、故障和人工接管。如果 Blue Pen Studio 按计划打通生成与分发，广告团队可用从初稿到获准上线的耗时和成本判断它的价值。两类产品都适合先做范围明确的对照试点，只有在既有流程的质量标准下仍能缩短交付时间，扩大部署才有依据。</p></div>
+  <div class="judgment-card"><p>我会把近期预算优先投向能用现有数据验收的检索和审阅流程。Anthropic 的预训练排期取决于安全工作进度，以色列新增算力要等各园区逐期交付，这两项都适合按实际里程碑更新预算。若多模态检索已有明确需求，可用 Clipstral 在自家素材上测命中率和建索引成本。若办公代理进入预览，也应测从建议回查原始数据要花多久。只有这些指标达到团队预设的验收线，才值得扩大投入。</p></div>
 </div>
 <div class="section">
   <div class="section-title">来源链接</div>
-  <ol class="source-list"><li><a href="https://www.thepaper.cn/newsDetail_forward_34587961" target="_blank" rel="noopener noreferrer">澎湃新闻</a></li><li><a href="https://www.ithome.com/1/034/100.htm" target="_blank" rel="noopener noreferrer">IT之家</a></li><li><a href="https://www.hankyung.com/article/2026112969617" target="_blank" rel="noopener noreferrer">韩国经济</a></li><li><a href="https://www.mk.co.kr/news/business/12221062" target="_blank" rel="noopener noreferrer">每日经济</a></li><li><a href="https://www.etnews.com/20261129000031" target="_blank" rel="noopener noreferrer">电子新闻</a></li><li><a href="https://www.streetinsider.com/Reuters/Samsung%2BElectronics%2Bgears%2Bup%2Bfor%2Bdebut%2Bof%2Bits%2Bfirst%2Bhumanoid%2Brobot/27409632.html" target="_blank" rel="noopener noreferrer">路透社（StreetInsider 转载）</a></li><li><a href="https://www.ithome.com/1/034/109.htm" target="_blank" rel="noopener noreferrer">IT之家</a></li><li><a href="https://www.yicai.com/news/103458789.html" target="_blank" rel="noopener noreferrer">第一财经</a></li><li><a href="https://cj.sina.com.cn/articles/view/1850649324/6e4eaaec02002nw5p" target="_blank" rel="noopener noreferrer">新浪财经</a></li><li><a href="https://www.36kr.com/p/4090559552748169" target="_blank" rel="noopener noreferrer">36氪·硬氪</a></li><li><a href="https://chatterfly.tencent.com/" target="_blank" rel="noopener noreferrer">腾讯 Chatterfly 产品官网</a></li></ol>
+  <ol class="source-list"><li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener noreferrer">Dario Amodei</a></li><li><a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" target="_blank" rel="noopener noreferrer">TechCrunch</a></li><li><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx" target="_blank" rel="noopener noreferrer">NVIDIA</a></li><li><a href="https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe" target="_blank" rel="noopener noreferrer">Associated Press</a></li><li><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener noreferrer">Mistral 官网公告</a></li><li><a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B" target="_blank" rel="noopener noreferrer">Hugging Face 模型卡</a></li><li><a href="https://thenextweb.com/news/mistral-clipstral-multimodal-embedding" target="_blank" rel="noopener noreferrer">The Next Web</a></li><li><a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work" target="_blank" rel="noopener noreferrer">Amazon</a></li><li><a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" target="_blank" rel="noopener noreferrer">TechCrunch</a></li><li><a href="https://most.gov.cn/kjbgz/202611/t20261130_197735.html" target="_blank" rel="noopener noreferrer">科技部</a></li><li><a href="https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf" target="_blank" rel="noopener noreferrer">国家科技伦理委员会人工智能伦理分委员会</a></li><li><a href="https://techcrunch.com/2026/09/14/with-ios-27-im-actually-using-siri-again/" target="_blank" rel="noopener noreferrer">TechCrunch</a></li><li><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" target="_blank" rel="noopener noreferrer">TechCrunch</a></li><li><a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" target="_blank" rel="noopener noreferrer">Apple</a></li><li><a href="https://www.ithome.com/1/034/342.htm" target="_blank" rel="noopener noreferrer">IT之家：四端开放下载</a></li><li><a href="https://original.ifeng.com/c/8yTNFJ9YDiI" target="_blank" rel="noopener noreferrer">凤凰网科技：Chatterfly 上线</a></li><li><a href="https://www.ithome.com/1/034/393.htm" target="_blank" rel="noopener noreferrer">腾讯发布材料（IT之家刊载）</a></li></ol>
 </div>
 <div class="section">
   <div class="section-title">核查说明</div>
-  <div class="check-card"><p>独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-11-29T08:40:00+08:00 至 2026-11-30T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。</p></div>
+  <div class="check-card"><p>独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-11-30T08:40:00+08:00 至 2026-12-01T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。</p></div>
 </div>
 </div>
 </body>
