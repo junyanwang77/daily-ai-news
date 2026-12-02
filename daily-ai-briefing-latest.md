@@ -1,159 +1,177 @@
 # 每日 AI 要闻
 
-日期：2026-12-01
+日期：2026-12-02
 覆盖范围：过去 24 小时
 
 ## 先说结论
 
-- Anthropic 将下一代模型的预训练推迟至少六周，最早到 2027 年 1 月再启动。公司仍会继续小规模研发，何时扩大训练取决于权重保护和对齐工作的进展。
+- 亚马逊开放 Ergo 权重，企业可按许可自行部署。AWS 限量预览的 Trainium3SR 与英伟达、Cerebras 的合作方案采用了相近思路：把读入提示词和逐步生成答案交给不同芯片。
 
-- 英伟达与伙伴计划在以色列分阶段部署超过 20 万颗 GPU。按公告计划，园区将分阶段上线至 2030 年，采购方仍需按各园区的交付节点确认可用容量。
+- DeepSeek 公开了 DeepInfer 在昇腾芯片上的推理实现。公开版本可用于离线推理，要复现线上服务的响应速度，还需要配套的缓存和调度系统。
 
-- Mistral 开放了 Clipstral 的权重，让文字、图像和视频可以共用一个检索索引。想用一句话在视频里找某个瞬间，仍需用自己的素材检验分段与抽帧是否会漏掉目标。
+- 英国 AISI 的封闭测试显示，两款 Astra 模型完成了模拟企业网络中的任务。测试关闭了部署侧防护，模型的起始访问范围也比设计预期更广，成绩不能直接代表公开版本的表现。
 
 ## 今日最值得关注的 5 件事
 
 本期经核查选入5条主新闻。
 
-### 1. Anthropic 将下一代模型预训练推迟至少六周
+### 1. 亚马逊发布 Ergo 开放权重，限量预览 Trainium3SR
 
-- 来源：Dario Amodei、TechCrunch
-- 链接：[Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)、[TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)
+- 来源：Amazon Frontier Model Research、TechCrunch、Amazon、Axios
+- 链接：[亚马逊 Ergo 发布说明](https://www.aboutamazon.com/amazon-ergo)、[TechCrunch](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)、[Ergo 模型卡（Hugging Face）](https://huggingface.co/Amazon-FMR/Ergo)、[AWS Trainium3SR 芯片公告](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)、[Axios 关于 Ergo 的报道](https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model)
 - 核查状态：已核实
-- 影响对象：开发者 / 创业者 / 企业 / 投资者 / 研究者
+- 影响对象：开发者 / 创业者 / 企业 / 投资者
 - 重要性评分：9
 - 可信度：高
 
-- 发生了什么：Anthropic CEO Dario Amodei 表示，公司将下一代模型的预训练从 11 月推迟至少六周至最早 2027 年 1 月，以提高模型权重保护与对齐水平，届时若安全进展仍未达到预期，延期可继续。
+- 发生了什么：亚马逊在 re:Invent 发布面向软件工程和多步骤智能体任务的 Ergo，开放权重采用 Amazon Ergo Open-Weights License，允许符合条款的自托管、微调和商业集成。
 
-Amodei 表示小规模内部研发继续进行，并在同文提出风险评估、测试和审计等治理主张。
+发行方列出的 Ergo 混合专家架构规格为 1.1 万亿总参数、每个 token 激活 550 亿参数、100 万 token 上下文及 128K token 最大输出。
 
-- 为什么重要：权重保护关系到训练成果能否免遭未授权获取，对齐关系到模型行为能否符合预期。Amodei 把这两项工作纳入大规模训练的启动条件，安全进展也成了判断研发节奏的依据。
+AWS 宣布 Trainium3SR 限量预览，由 Trainium3 处理提示预填充，专用 SRAM 芯片负责输出解码，两阶段通过高速网络和软件栈协作。
 
-### 2. 英伟达与伙伴计划在以色列部署逾 20 万颗 GPU
+- 为什么重要：自托管团队多了一个可按许可评估的选择，AWS 则把处理输入和逐步生成输出交给不同芯片。厂商自测里，Ergo 在 DeepSWE 的首次通过率低于同表的 Kimi，另一套内部任务里的平均耗时和成本更低，采购时应分别衡量质量、成本和速度。
 
-- 来源：NVIDIA、Associated Press
-- 链接：[NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx)、[Associated Press](https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe)
-- 核查状态：已核实
-- 影响对象：开发者 / 创业者 / 企业 / 投资者
-- 重要性评分：8
-- 可信度：高
+- 备注：亚马逊在 DeepSWE 自测中报告 Ergo 的 pass@1 为 74.2%，同表 Kimi K3.1 Pro 为 77.9%。
 
-- 发生了什么：英伟达宣布与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，计划在以色列多个算力园区合计部署超过 20 万颗 Blackwell 和 Rubin GPU，并分阶段上线至 2030 年。
+亚马逊在内部 FMR-Bench 软件工程任务中报告 Ergo 平均每任务 14.3 分钟、1.41 美元，同表 Kimi K3.1 Pro 为 21.7 分钟、1.58 美元。
 
-- 为什么重要：如果各阶段按计划交付，当地企业可获得更多算力选择。采购方可用子项目的上线节点估算何时可能拿到资源，实际可订容量仍需由运营方确认。
+AWS 报告同一 Ergo 模型单用 Trainium3 时超过每秒 400 个输出 token，搭配 Trainium3SR 后最高达到每秒 2200 个输出 token。
 
-- 备注：英伟达公告称，SDS AI 计划于 2027 年新增 30,240 颗 Rubin GPU，并分阶段扩至 10 万颗，预计在 2029 年上线。
+### 2. DeepSeek 更新 DeepInfer，公开昇腾生产推理路径
 
-### 3. Mistral 开放多模态检索模型 Clipstral 的权重
-
-- 来源：Mistral AI、The Next Web
-- 链接：[Mistral 官网公告](https://mistral.ai/news/mistral-multimodal-embed/)、[Hugging Face 模型卡](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)、[The Next Web](https://thenextweb.com/news/mistral-clipstral-multimodal-embedding)
-- 核查状态：已核实
-- 影响对象：AI 学习者 / 开发者 / 创业者 / 研究者
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：Mistral 发布 Clipstral，并在 Hugging Face 提供 Apache 2.0 许可的开放权重，模型卡列出 12.4 亿参数。
-
-Clipstral 的视觉和文本双编码器把图像、视频和多语种文本映射至同一 1,024 维空间，视频在逐帧视觉编码之上使用四层时空编码器，训练及评估采用每段 16 帧。
-
-- 为什么重要：共用向量空间让文字查询能在同一索引里找图像和视频。R@1 衡量首条结果的命中率。厂商报告的领先范围限于参评的 40 亿参数及以下模型，各模型都按数据集取所试预处理组合中的最佳分数。检索长视频中的短暂事件时，应单独验证分段和抽帧策略。
-
-- 备注：Mistral 在 37 项零样本基准中对比 13 个不超过 40 亿参数的开放权重编码器和一个更大的 Qwen3-VL-Embedding-8B 参考模型，每个数据集保留各模型在所试分辨率和预处理组合中的最佳分数，Clipstral 的平均图像和视频检索 R@1 分别为 80.2% 和 64.0%，高于所比的 40 亿参数及以下模型。
-
-### 4. AWS 公布 Quick 办公套件及分阶段预览计划
-
-- 来源：Amazon、TechCrunch
-- 链接：[Amazon](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)、[TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
-- 核查状态：已核实
-- 影响对象：开发者 / 创业者 / 企业 / 投资者
-- 重要性评分：7
-- 可信度：高
-
-- 发生了什么：AWS 公布 Quick Docs、Quick Sheets 和 Quick Slides 的办公协作方案，计划从 2026 年 12 月开始提供 Docs 客户预览，并在 2027 年 1 月开始提供 Sheets 和 Slides 预览。
-
-AWS 介绍，Quick 代理可在文件中评论和留痕修改，连接 Amazon S3、Aurora 等数据源后可给出附原始来源的更新建议，Quick Sheets 采用内存列式引擎并支持超过 500 个电子表格函数。
-
-- 为什么重要：AWS 把接入业务数据、追溯出处和审阅代理修改放进同一编辑流程。如果预览中能稳定追溯数据、核对改动并兼容现有表格，企业就能据此评估新增或迁移办公工具的成本。
-
-### 5. 科技部发布智能机器人研发伦理指引
-
-- 来源：科技部、国家科技伦理委员会人工智能伦理分委员会
-- 链接：[科技部](https://most.gov.cn/kjbgz/202611/t20261130_197735.html)、[国家科技伦理委员会人工智能伦理分委员会](https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf)
+- 来源：IT之家、DeepSeek、新京报
+- 链接：[IT之家](https://www.ithome.com/1/035/314.htm)、[DeepInfer 昇腾更新提交](https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351)、[新京报](https://m.bjnews.com.cn/detail/1792495022129541.html)、[DeepInfer 固定版本 README](https://github.com/deepseek-ai/DeepInfer/blob/700814822b63fd04b73146b7deb346380cd90351/README.md)
 - 核查状态：已核实
 - 影响对象：开发者 / 创业者 / 企业 / 研究者
+- 重要性评分：8
+- 可信度：高
+
+- 发生了什么：DeepSeek 12 月 1 日公开 DeepInfer 的昇腾生产推理路径更新，涉及运行时、依赖和底层算子，框架已于 10 月 20 日宣布开源。
+
+DeepInfer 同期提交为昇腾 950DT 增加融合注意力、原生 DeepSelect 和确定性采样等能力，昇腾部署要求 aarch64 主机及 CANN 9.3。
+
+- 为什么重要：固定版本的运行时和算子可直接检查，昇腾团队可以先用离线推理验证兼容性。若要复现线上体验，还需配齐 KV 缓存、分阶段部署和副本负载均衡，并用自己的请求分布分别测首字延迟与单流输出速度。
+
+- 备注：DeepInfer 此次公开版本可运行离线推理，完整在线服务仍需另行提供 KV 缓存系统、视觉编码与预填充及解码的分离部署，以及预填充和解码的数据并行副本负载均衡。
+
+据 IT之家转述，DeepSeek 报告 V4.1 Flash 在华为昇腾 950DT-PC16 UBL128 的线上负载中，平均输入约 9.8 万 token 时中位首字延迟为 277 毫秒，单流输出约每秒 138 token。
+
+### 3. 英伟达与 Cerebras 合作，将预填充和解码交给不同硬件
+
+- 来源：NVIDIA
+- 链接：[NVIDIA](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)
+- 核查状态：已核实
+- 影响对象：开发者 / 企业 / 投资者 / 研究者
+- 重要性评分：8
+- 可信度：高
+
+- 发生了什么：Cerebras 和英伟达宣布多年合作，首套方案以 GB300 NVL72 处理提示预填充、以 Cerebras CS-3 生成 token，由 NVIDIA Dynamo 协调两个阶段，参考架构支持跨系统传递 KV 缓存。
+
+- 为什么重要：GB300 先处理提示词，CS-3 再利用跨系统传递的 KV 缓存继续生成。若要判断混合采购是否划算，需用相同负载比较缓存传输开销、端到端延迟和每次请求的成本。
+
+- 备注：双方称客户数据中心部署已启动，计划在 2026 年内于 Cerebras Cloud 提供该方案，2027 年路线图列有 Vera Rubin NVL72、CS-4 和 CS-5。
+
+### 4. 英国 AISI 公布三款前沿模型的封闭安全测试结果
+
+- 来源：英国 AISI、The Guardian
+- 链接：[英国 AISI](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date)、[The Guardian](https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours)
+- 核查状态：已核实
+- 影响对象：开发者 / 企业 / 研究者
+- 重要性评分：8
+- 可信度：高
+
+- 发生了什么：英国 AISI 报告 GPT-6.2 Astra 在模拟企业网络 Zero Energy 的 12 次测试中全部完成任务，最快一次用时 5 小时 18 分钟，GPT-6 Astra 完成 11 次且另一次因基础设施问题提前结束，GPT-5.6 Sol 在该组测试中均未完成。
+
+- 为什么重要：同一组封闭测试拉开了模型间的完成表现，为部署团队复核安全评估范围提供了依据。比较成绩时需单列因基础设施提前结束的一次测试，并把结论限定在该模拟的环境和防守响应条件内。
+
+- 备注：AISI 在测试时关闭了模型部署侧的网络安全防护。模型起初没有登录凭证，但一处非预期的配置错误使它们从一开始就能接触到比原设计更多的内部系统。靶场也没有安全团队主动监测和响应。这些成绩不能直接代表启用防护的公开部署版本，也不能据此判断模型从真实企业网络外部取得访问的能力。
+
+### 5. AWS 与 OpenAI 扩大 Bedrock 企业安全合作
+
+- 来源：Amazon、OpenAI、GeekWire
+- 链接：[AWS 与 OpenAI 合作公告](https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai)、[OpenAI](https://openai.com/index/openai-aws-reinvent-2026/)、[GeekWire](https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/)
+- 核查状态：已核实
+- 影响对象：开发者 / 创业者 / 企业
 - 重要性评分：7
 - 可信度：高
 
-- 发生了什么：科技部于 11 月 30 日发布国家科技伦理委员会人工智能伦理分委员会编制的《智能机器人研发伦理指引》，供相关科研机构和科研人员参考。
+- 发生了什么：AWS 表示 OpenAI 的前沿模型和 Codex 已于 2026 年 6 月进入 Bedrock，12 月新增项目涉及合资格客户的安全模型访问和企业落地支持。
 
-《智能机器人研发伦理指引》提出按潜在危害分级评估，要求研发设置人工干预和控制权切换机制，并对高自主性研发明确人工确认节点，重大变更时重新评估风险。
+OpenAI 与 AWS 在 re:Invent 宣布扩大合作，合资格 AWS 客户可在 Amazon Bedrock 使用 GPT-6 Cyber，GPT-6.2 Cyber 列为后续供应，双方还宣布提供联合工程支持。
 
-- 为什么重要：指引把人工接管落实到研发设计。团队可以按潜在危害划分测试场景，验证人员能否及时接手，并为高自主性研发明确何时必须由人确认。
+OpenAI 宣布为关键服务行业合资格 AWS 客户提供总计最高 2500 万美元的 AWS 抵扣额度，每家合资格客户可获 5 万美元，限 Bedrock 上符合条件的 Daybreak 模型，2027 年 3 月 31 日到期。
+
+- 为什么重要：既有 Bedrock 合作增加了受限访问、专项抵扣和联合工程支持。若企业符合准入和额度条件，可把抵扣纳入试点预算，并按抵扣到期后的用量估算长期成本。
 
 ## 持续关注
 
-- **跟进昨日预告：腾讯 Chatterfly 已正式发布**
+- **英国 NCSC 回应 Anthropic 格密码学研究**
 
-昨日跟踪的是发布预告。11 月 30 日，腾讯正式发布 Chatterfly。据 IT之家报道，Windows、macOS、iOS 和 Android 版已开放下载，鸿蒙版当时仍显示“即将发布”。
+美联社称 Anthropic 于美国当地时间 11 月 30 日公布四篇格密码学理论论文，该报道最迟于北京时间 12 月 1 日 08:23:34 已公开。
 
-据腾讯发布材料，桌面用户可以选中一段文字，再口述修改指令。后续值得观察的是，改写后的人名、数字和原意能否保留。
+英国 NCSC 于 12 月 1 日表示 Anthropic 的理论成果目前未对已标准化并部署的 ML-KEM 和 ML-DSA 构成现实威胁。
 
-- **Siri AI 新增授权新闻来源**
+英国 NCSC 在声明中重申机构应依原定时程推进后量子密码迁移，重点在 2031 年迁移高优先级系统和服务，并应提高切换密码算法及实施安全更新的能力。
 
-TechCrunch 于 9 月 14 日已发表 iOS 27 改版 Siri 的体验报道，11 月 30 日苹果公告增加了与新闻出版机构的内容合作。
+对负责密码升级的机构而言，当前可继续按既定时程迁移，并把能否切换算法和及时实施安全更新纳入验收。
 
-苹果宣布与多家新闻出版方开展商业合作，将选定媒体的历史和实时报道纳入 Siri AI 的常识类回答，并在回答中提供所引用来源的链接。
+- **Axios 报道黄仁勋接受众议院闭门问询**
 
-苹果说明 Siri AI 仍处于测试阶段，需要兼容 Apple Intelligence 的设备、受支持的系统版本及语言，iOS、iPadOS 和 watchOS 在欧盟暂不可用。
+美国众议院情报委员会于 11 月 17 日公布访谈安排，Axios 报道黄仁勋于 12 月 1 日就先进芯片出口合规争议接受众议院闭门问询。
 
-改版 Siri 已在 9 月 14 日有公开体验报道，此次新增的是常识类回答中的合作媒体报道及原文链接。接下来可观察测试版在不同语言和地区会引用哪些媒体，以及读者能否顺利查阅原文。
+若后续公开问询记录或正式监管文件，芯片采购方可据此复核出口合规判断。
 
 ## 对普通人的影响
 
-- 如果设备和语言支持 Siri AI 测试版，遇到涉及新闻的问题，可以点开回答所附的报道，核对文章日期和原文是否支持那句话。
+- 如果应用采用这些推理方案，用户可以分别观察多久出现第一段回复、之后生成得有多快。现有速度数据对应厂商列明的模型、硬件和测试条件，个人使用体验仍要看具体服务。
 
 ## 对学习者 / 开发者的影响
 
-- 用 Clipstral 做检索试验时，沿用现有模型作基线，按图文、视频和语言分别统计首条结果命中率。比较时固定查询集和预处理预算，长视频另测分段长度和抽帧方式对短事件召回的影响。
+- 如果评估 Ergo，用自己的修复任务记录首次通过率、完成耗时和每次成功修复的成本，并固定测试集与重试预算。
 
-- 如果获得 Quick 预览，可用接入 S3 或 Aurora 的样例验证两条链路。从修改建议回查源数据，再从编辑留痕重建修改过程。试表格时优先跑团队实际依赖的公式。
+- 如果已有昇腾 950DT，先在 aarch64 与 CANN 9.3 环境用固定版本做离线验证，再单列上线所需的缓存、部署和负载均衡工作。
 
-- 机器人团队可把人工接管纳入验收，模拟需要切换控制权的故障，记录接管耗时和切换后的状态。高自主性项目应明确哪些步骤需要人工确认，并在重大变更后重新评估风险。
+- 如果试验分阶段推理，在相同提示长度、输出长度和并发下比较首字延迟及生成速度，并记录跨设备缓存传输耗时。
 
 ## 对创业者的影响
 
-- 若路线图依赖下一代模型，可先按现有模型能达到的验收标准安排客户交付。等新模型开放并通过业务测试，再承诺依赖它的功能。
+- 如果客户明确要求自托管，可用 Ergo 做可行性验证，把许可审查、容量规划和运维投入计入报价。
 
-- 如果办公产品与 Quick 面向同类客户，可先验证现有流程里最费时的审阅步骤。用核对一份文档或表格所需的时间比较产品，并把数据接入和迁移所需的工时计入成本。
+- 如果客户已有昇腾集群，在线缓存和副本调度可作为交付服务评估，先用客户自己的请求验证延迟目标和集成工时。
 
-- 如果客户有大量图片和视频难以搜索，可用 Clipstral 在同一批素材上试做文字查询。先比较首条命中率和建索引成本，再用客户的长视频实测分段开销，据此判断多模态搜索是否值得做成付费功能。
+- 如果符合 Bedrock 试点条件，可将专项抵扣用于验证需求，并分别估算到期后的单位成本与迁移成本，再决定长期采购规模。
 
 ## 我的判断
 
-我会把近期预算优先投向能用现有数据验收的检索和审阅流程。Anthropic 的预训练排期取决于安全工作进度，以色列新增算力要等各园区逐期交付，这两项都适合按实际里程碑更新预算。若多模态检索已有明确需求，可用 Clipstral 在自家素材上测命中率和建索引成本。若办公代理进入预览，也应测从建议回查原始数据要花多久。只有这些指标达到团队预设的验收线，才值得扩大投入。
+本期最值得跟踪的是推理系统怎样把模型能力转成可交付的服务。AWS 和英伟达与 Cerebras 的方案都把输入处理与逐步生成交给不同芯片，DeepInfer 则让团队能检查昇腾推理路径，也列清了线上服务需要补齐的组件。如果这些方案进入采购评估，我会优先看真实负载下的首字延迟、并发稳定性和每次成功任务的成本。厂商公布的生成速度和任务成绩适合用来挑选试点，是否值得规模部署，还要看接入、缓存传输和运维成本能否被实际收益覆盖。
 
 ## 来源链接
 
-1. [Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
-2. [TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)
-3. [NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx)
-4. [Associated Press](https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe)
-5. [Mistral 官网公告](https://mistral.ai/news/mistral-multimodal-embed/)
-6. [Hugging Face 模型卡](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)
-7. [The Next Web](https://thenextweb.com/news/mistral-clipstral-multimodal-embedding)
-8. [Amazon](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
-9. [TechCrunch](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)
-10. [科技部](https://most.gov.cn/kjbgz/202611/t20261130_197735.html)
-11. [国家科技伦理委员会人工智能伦理分委员会](https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf)
-12. [TechCrunch](https://techcrunch.com/2026/09/14/with-ios-27-im-actually-using-siri-again/)
-13. [TechCrunch](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/)
-14. [Apple](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)
-15. [IT之家：四端开放下载](https://www.ithome.com/1/034/342.htm)
-16. [凤凰网科技：Chatterfly 上线](https://original.ifeng.com/c/8yTNFJ9YDiI)
-17. [腾讯发布材料（IT之家刊载）](https://www.ithome.com/1/034/393.htm)
+1. [亚马逊 Ergo 发布说明](https://www.aboutamazon.com/amazon-ergo)
+2. [TechCrunch](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)
+3. [AWS Trainium3SR 芯片公告](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+4. [Axios 关于 Ergo 的报道](https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model)
+5. [Ergo 模型卡（Hugging Face）](https://huggingface.co/Amazon-FMR/Ergo)
+6. [IT之家](https://www.ithome.com/1/035/314.htm)
+7. [DeepInfer 昇腾更新提交](https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351)
+8. [新京报](https://m.bjnews.com.cn/detail/1792495022129541.html)
+9. [DeepInfer 固定版本 README](https://github.com/deepseek-ai/DeepInfer/blob/700814822b63fd04b73146b7deb346380cd90351/README.md)
+10. [NVIDIA](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)
+11. [英国 AISI](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date)
+12. [The Guardian](https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours)
+13. [AWS 与 OpenAI 合作公告](https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai)
+14. [OpenAI](https://openai.com/index/openai-aws-reinvent-2026/)
+15. [GeekWire](https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/)
+16. [Associated Press](https://apnews.com/article/88c9148acb39fb23fc344f0f53cd1596)
+17. [英国 NCSC](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
+18. [美国众议院情报委员会](https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/)
+19. [Axios 闭门问询报道](https://www.axios.com/newsletters/axios-closer-52c2bc49-3116-47ee-8d76-f59ee2b97c61)
+20. [Ergo 模型卡公开时间旁证（VentureBeat）](https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips)
+21. [DeepInfer 更新公开时间旁证（七牛）](https://news.qiniu.com/articles/deepinfer-deepseek-ascend-inference-guide)
+22. [联合公告分发时间（GlobeNewswire）](https://www.globenewswire.com/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html)
+23. [NCSC 声明转载时间（Defcon Level）](https://www.defconlevel.com/alert/2026-12-01-ncsc-statement-on-recent-post-quantum-cryptography-research)
 
 ## 核查说明
 
-独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-11-30T08:40:00+08:00 至 2026-12-01T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。
+独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-12-01T08:40:00+08:00 至 2026-12-02T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。仅日期或未知时间的来源按结构化证据保留不确定性，同期公开上界链接已列于来源表。
