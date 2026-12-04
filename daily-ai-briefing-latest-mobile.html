@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>每日 AI 要闻 - 2026-12-03</title>
+<title>每日 AI 要闻 - 2026-12-04</title>
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body {
@@ -107,100 +107,88 @@ a { color: #0b57d0; word-break: break-all; }
 <div class="container">
 <div class="page-header">
   <h1>每日 AI 要闻</h1>
-  <div class="meta-info">2026-12-03 &nbsp;|&nbsp; 过去 24 小时</div>
+  <div class="meta-info">2026-12-04 &nbsp;|&nbsp; 过去 24 小时</div>
 </div>
 <div class="section">
   <div class="section-title">先说结论</div>
-  <div class="summary-box"><ul class="summary-list"><li>Google 为实时语音交互和翻译推出两款模型。按 Google 自测，Gemini 4 Live 的首段音频等待时间从前代的 1 秒以上降至 0.39 秒。实际通话还要看助手能否在合适的时候接话。</li><li>AWS 明确了客户机房里的模型选择：企业可沿用 Bedrock API，在本地运行 Claude 和 OpenAI 模型推理，具体可用模型取决于地域。</li><li>Meta 开始取消未标注逼真 AI 内容的推荐资格；Mistral 公布文本水印和检测工具。对创作者来说，即使生成工具提供标记，发布时仍要按平台要求披露。</li></ul></div>
+  <div class="summary-box"><ul class="summary-list"><li>DeepSeek 公布按风险决定是否开放权重的内部政策，MiniMax 的 M4 则先开放服务，权重留待安全评估后发布。两家公司都把能否调用模型与能否下载权重分开处理。</li><li>美国参议院银行委员会质询英伟达芯片出口合规并通过条件性传唤授权。美国司法部另就 AI 相关案件说明检察官如何评估企业的权限管理和操作记录。</li><li>Cognition 获超 30 亿美元融资，押注智能体承担持续工程职责。PaddleOCR 更新复杂文档解析，实际收益仍要用自己的文档样本检验。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">今日最值得关注的 5 件事</div>
   <p style="font-size:14px;color:#888;margin-bottom:12px;">本期经核查选入5条主新闻。</p>
   <div class="news-card">
-  <h3>1. Google 推出 Gemini 4 Live 和实时语音翻译模型</h3>
-  <p class="what"><strong>发生了什么：</strong>Google 开始在 Google AI Studio 和 Gemini Live API 推出 Gemini 4 Live 与 Gemini 4 Live Translate，前者用于实时语音交互并进入 Gemini 应用，后者用于实时语音翻译并开始进入 Google 翻译和 Google Meet。</p><p class="what">Gemini 4 Live 的主动视频功能可分析实时摄像头或屏幕画面并在场景变化时主动开口，Google AI Studio 提供开关，Gemini Live API 提供预览。</p><p class="what">Google 报告 Gemini 4 Live 的首段音频等待时间为0.39秒，前代 Gemini 3.8 Live 超过1秒，并报告高思考档位的 Tau Voice v2 成绩为79.6%，前代为65.1%。</p>
-  <p class="why"><strong>为什么重要：</strong>更短的首段音频等待有望让实时对话更连贯。主动视频把画面变化变成开口时机，体验则取决于模型能否在合适的时候插话。语音任务成绩来自高思考档，翻译对比来自指定语言对的自动评估，部署时应分别验证等待时间和任务效果。</p>
+  <h3>1. DeepSeek 公布系统性风险政策，为开放权重设分级条件</h3>
+  <p class="what"><strong>发生了什么：</strong>DeepSeek 于 12 月 3 日对外披露政策摘要，原件封面仅标 2026 年 12 月。公司针对网络攻击、化学与生物风险、有害操纵和失控逐领域对标，分别评估开放权重与在线服务。</p><p class="what">在每个风险领域，L1 低于开源权重参考组最强模型，可上线并开放权重。L2 达到该开源基准但低于前沿参考组，发布前须做红线分析、落实缓解措施并获得批准。拟开放权重还须完成不依赖服务层防护的评测，并考虑分阶段发布。L3 达到或超过该领域的前沿参考组。作出发布决定前须做红线分析，开放权重还须有内部书面证据表明剩余风险与红线之间存在足够安全裕度。L2 及以上的权重开放须经公司人工智能科技伦理委员会批准。</p>
+  <p class="why"><strong>为什么重要：</strong>自托管团队可以把评估摘要、许可和实际可下载权重列为不同的采购条件。分级政策是 DeepSeek 自行公布的内部发布规则，后续模型的实际审批和权重交付仍有待观察。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>Google</li><li><strong>链接：</strong><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>普通用户 / 开发者 / 企业</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li><li><strong>备注：</strong><p>Google 报告 Gemini 4 Live Translate 相对前代把初始翻译等待时间从3秒多降至不足2秒，其翻译质量和延迟对比采用覆盖12个语言对的1,500段语音做自动化评估。</p></li></ul>
+    <ul><li><strong>来源：</strong>DeepSeek、路透社、界面新闻</li><li><strong>链接：</strong><a href="https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf#page=1" target="_blank" rel="noopener noreferrer">DeepSeek · 系统性风险管理政策摘要</a>、<a href="https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966" target="_blank" rel="noopener noreferrer">路透社 · DeepSeek 为开放模型设限</a>、<a href="https://www.jiemian.com/article/15406714.html" target="_blank" rel="noopener noreferrer">界面新闻 · DeepSeek 发布 AI 系统性风险管理政策</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 研究者 / 企业</li><li><strong>重要性评分：</strong>10</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>2. AWS 把 Claude 和 OpenAI 模型推理带入客户机房</h3>
-  <p class="what"><strong>发生了什么：</strong>12月1日的现场预览已披露 Claude 可进入企业自有机房。12月2日的 AWS 正式公告进一步明确了供应范围和接入方式：AI Factories 通过 Amazon Bedrock 在客户自己的数据中心运行 Anthropic Claude 和 OpenAI 模型推理，AWS 负责运营专用基础设施，具体模型供应按地域变化。</p><p class="what">AWS 公告称，本地 AI Factories 客户可沿用 Amazon Bedrock API，AWS Nitro System 在 Trainium 和 NVIDIA GPU 上提供旨在限制 AWS 操作人员及模型提供方访问敏感客户数据的控制。</p>
-  <p class="why"><strong>为什么重要：</strong>企业可以沿用 Bedrock 接口，同时把推理放在自己的数据中心。对有数据驻留要求的团队，这增加了一种可评估的部署方式。实际能否采用，取决于所在地区可用的模型，以及 AWS 所述的访问控制能否满足企业的内部审计要求。</p>
+  <h3>2. 黄仁勋出席出口管制听证，参议院委员会授权条件性传唤商务部长</h3>
+  <p class="what"><strong>发生了什么：</strong>12 月 3 日，美国参议院银行委员会就 AI 芯片出口管制举行公开听证，质询英伟达首席执行官黄仁勋。黄仁勋说，他相信有装载英伟达芯片的电脑遭走私，也表示自己不认为 Megaspeed 将芯片转运至中国，英伟达会继续调查并配合政府。他主张美国应优先取得最先进芯片，出口政策由政府决定，企业应遵守规则并与政府合作处理供应链转运问题。有关具体交易和企业责任仍有争议。</p><p class="what">此前商务部长霍华德·卢特尼克（Howard Lutnick）已同意出席 12 月 17 日公开听证。本次质询结束后，委员会以口头表决通过动议，授权主席蒂姆·斯科特在卢特尼克届时未自愿出席的情况下发出传票，无需再次取得委员会批准。截至本期截止，确认的是授权通过。传票是否需要发出取决于后续出席情况。</p>
+  <p class="why"><strong>为什么重要：</strong>监督范围从英伟达如何管理销售与下游风险，扩大到商务部如何执行现行规则。芯片采购方仍应依据现行许可条件判断交付；本次委员会表决本身没有改变出口政策。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>AWS</li><li><strong>链接：</strong><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>企业 / 开发者 / 创业者</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
+    <ul><li><strong>来源：</strong>美国参议院银行委员会、CBS News、Axios</li><li><strong>链接：</strong><a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank" rel="noopener noreferrer">参议院银行委员会 · 听证议程、录像和书面证词入口</a>、<a href="https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/" target="_blank" rel="noopener noreferrer">CBS News · 黄仁勋公开听证实录</a>、<a href="https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang" target="_blank" rel="noopener noreferrer">Axios · 条件性传唤授权</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>AI 芯片厂商 / 云服务商 / 企业采购方</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>3. 九部门公布人工智能城市治理行动意见</h3>
-  <p class="what"><strong>发生了什么：</strong>住房城乡建设部、国家发展改革委等九部门于12月2日对外公布《实施“人工智能+城市治理”行动的意见》，文件编号为建办〔2026〕71号，落款日期为11月19日。</p><p class="what">九部门意见提出统一城市治理数据标准和接口规范，建设城市更新、工程监管及房屋建筑和市政设施管理数据集，并把建筑信息模型和物联网数据接入城市信息模型平台。</p><p class="what">九部门意见提出到2030年形成一批标志性工程和自主可控的城市治理智能体，部署试点城市建设，并要求按有关规定开展专业大模型安全评估和健全算法备案管理机制。</p>
-  <p class="why"><strong>为什么重要：</strong>统一接口并把建筑信息模型与物联网数据接入同一平台，若能在试点落地，有望减少工程监管和设施管理重复接入数据的工作。供给方能否跨城市复用方案，还取决于数据标准实际执行情况及安全评估要求。</p>
+  <h3>3. MiniMax 发布 M4，先开放服务，权重等待安全评估</h3>
+  <p class="what"><strong>发生了什么：</strong>MiniMax 发布原生多模态模型 M4，官方规格为 2.74 万亿总参数、每个词元激活 660 亿参数及 100 万词元上下文，首批通过 API、M Plan 和 MiniMax Code 提供访问。官方称 68 个注意力层使用共享键值缓存与细粒度块稀疏注意力 MSA2，配合 MFlashKV 将部分长上下文缓存移出高带宽显存。</p><p class="what">MiniMax 公布的 API 价格为每百万词元未缓存输入 0.80 美元、输出 3.10 美元、缓存读取 0.05 美元。发布方称在开发评估中发现部分研究性密码方案存在弱点，已收敛面向公众的通用版本的部分网络安全能力，计划完成内部和第三方安全评估后再发布权重。评测结论来自厂商，截止时具体开放日期和许可尚未公布。</p><p class="what">MiniMax 报告，在每用户输出速度为每秒 100 词元的比较点，华为 950DT 上的 M4 吞吐量是英伟达 GB300 上 Kimi K3.1 的三倍。Kimi 基线来自 SemiAnalysis，比较同时跨模型、跨芯片。</p>
+  <p class="why"><strong>为什么重要：</strong>共享缓存和稀疏注意力为长上下文部署提供了降低显存压力的路径。这个吞吐对照可作选型线索，单一芯片的贡献需要控制模型和服务配置后再判断。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>国家数据局、新华社</li><li><strong>链接：</strong><a href="https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_mobile.html" target="_blank" rel="noopener noreferrer">国家数据局</a>、<a href="https://www1.xinhuanet.com/politics/20261202/e37d45ebf8374e18b5ccbf64879da38a/c.html" target="_blank" rel="noopener noreferrer">新华社</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>企业 / 创业者 / 开发者 / 普通用户</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
+    <ul><li><strong>来源：</strong>MiniMax、VentureBeat</li><li><strong>链接：</strong><a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener noreferrer">MiniMax · M4 发布说明</a>、<a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come" target="_blank" rel="noopener noreferrer">VentureBeat · M4 发布、硬件与权重安排</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业 / 研究者</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>4. Meta 开始取消未标注逼真 AI 内容的推荐资格</h3>
-  <p class="what"><strong>发生了什么：</strong>Meta 从12月2日起开始取消未标注的逼真 AI 内容在 Instagram 和 Facebook 的推荐资格，部分发布此类内容的账号也会失去推荐资格。</p><p class="what">Meta 表示，发现应标注而未披露的逼真 AI 内容后会通知创作者，创作者可以补报 AI 生成情况或申请复核以恢复推荐资格。</p>
-  <p class="why"><strong>为什么重要：</strong>披露开始直接影响内容能否通过 Instagram 和 Facebook 的推荐触达新受众，部分账号的推荐资格也会受影响。依赖推荐获客的创作者可以把标注纳入发布流程，收到通知后再视情况补报或申请复核。</p>
+  <h3>4. 美国司法部发布企业 AI 合规的检察评估指引</h3>
+  <p class="what"><strong>发生了什么：</strong>美国司法部于 12 月 3 日公布面向联邦检察官的指引，补充检察官在调查、起诉和协商处置时，对开发、部署或使用该部门所称 Super Intelligence 系统的企业如何评估合规。文件明确不创设新的法律义务，也不强制采用特定技术、测试方法、记录程序或合规结构。</p><p class="what">指引列出授予智能体的权限、监控、人类介入，以及独立人员能否跨系统、工具和第三方还原关键操作与人员参与等评估事项。刑责仍按现行法律、主观要件、行为归属与具体事实分别判断，系统出现意外行为本身不足以成立刑责。</p>
+  <p class="why"><strong>为什么重要：</strong>当智能体使用第三方工具时，权限记录和操作记录能帮助检察官判断权限是怎样配置的、关键动作由谁批准以及何时有人介入。企业可据风险选择适合自己的记录方法。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>Meta</li><li><strong>链接：</strong><a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/" target="_blank" rel="noopener noreferrer">Meta</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>普通用户 / 创业者 / 企业</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
+    <ul><li><strong>来源：</strong>美国司法部公共事务办公室、司法部长备忘录、彭博法律</li><li><strong>链接：</strong><a href="https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance" target="_blank" rel="noopener noreferrer">美国司法部公共事务办公室 · 正式公告</a>、<a href="https://www.justice.gov/opa/media/1475421/dl?inline=#page=1" target="_blank" rel="noopener noreferrer">美国司法部 · 备忘录与指引</a>、<a href="https://news.bloomberglaw.com/environment-and-energy/doj-issues-guidance-for-corporate-compliance-with-ai" target="_blank" rel="noopener noreferrer">彭博法律 · 12 月 3 日同期报道</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>5. Mistral 公布文本水印研究和生成内容标记工具</h3>
-  <p class="what"><strong>发生了什么：</strong>Mistral 公开的 Keyrings 在文本采样时为每次请求选取隐藏密钥组，以保留重复提示的输出多样性，配套的 TextOrca 用密钥统计信号检测水印，研究方案支持推测解码。</p><p class="what">Mistral 表示 Vibe 对适用输出默认开启生成内容标记，API 与 Studio 用户可选择启用，支持的文件输出可带有数字签名及时间戳的 C2PA 元数据，Mistral 同时提供检测 API 和公开检测页面。</p>
-  <p class="why"><strong>为什么重要：</strong>生成时选取密钥组，检测时寻找对应的统计信号，使文本水印可以与推测解码一同使用。作者报告的检出率建立在固定输出长度、目标误报率和匹配多样性成本的同场对照上。若业务文本更短或会被改写，应按对应条件单独测试。</p>
+  <h3>5. Cognition 宣布融资超 30 亿美元，估值 780 亿美元</h3>
+  <p class="what"><strong>发生了什么：</strong>Cognition 公布新一轮融资超 30 亿美元、估值 780 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。Cognition 表示将把新资金投入可持续接手特定软件工程职责的 Devin Bots 和软件安全业务。</p><p class="what">TechCrunch 报道，该公司 2026 年 9 月一轮融资筹集 20 亿美元，估值 480 亿美元。Cognition 自报年化收入运行率从 9 月接近 9 亿美元升至超过 14 亿美元。该口径衡量按当前速度年化的收入。</p>
+  <p class="why"><strong>为什么重要：</strong>若客户愿意为持续维护付费，编程智能体供应商就要长期保证交付质量。可持续承担一个模块的维护责任，需要同时控制推理支出、评审工时和返工。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>Mistral AI</li><li><strong>链接：</strong><a href="https://mistral.ai/news/keyrings-textorca-watermark/" target="_blank" rel="noopener noreferrer">Mistral AI</a>、<a href="https://mistral.ai/news/content-authenticity/" target="_blank" rel="noopener noreferrer">Mistral AI</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 研究者 / 企业 / 创业者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li><li><strong>备注：</strong><p>Mistral 作者报告，在 Mistral Large 4 的256 token 输出、匹配多样性成本和0.1%目标误报率下，Keyrings 与 Keyrings 加 Copula 变体的检出率为91%至95%，高于同一研究对照的 SynthID-Text、textGrain 和 TextSeal-2。</p></li></ul>
+    <ul><li><strong>来源：</strong>Cognition、TechCrunch</li><li><strong>链接：</strong><a href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener noreferrer">Cognition · 融资公告与资金用途</a>、<a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch · Cognition 估值升至 780 亿美元</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业 / 投资者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 </div>
 <div class="section">
   <div class="section-title">持续关注</div>
-  <div class="tracking-card"><p><strong>据路透社报道，OpenAI 将继续向 Grok Build 提供模型</strong></p>
-<p>路透社北京时间12月3日08:04报道，OpenAI 与 SpaceX 达成协议，继续向编程工具 Grok Build 提供 OpenAI 模型。对已经在该工具中使用 OpenAI 模型的开发者，这意味着原先面临中断的模型接入得以延续。</p></div>
-<div class="tracking-card"><p><strong>Sage-Interaction 预印本披露实时交互与异步委派机制</strong></p>
-<p>InternLM 项目将 Sage-Interaction 的9B权重发布记在11月23日，模型以 MiniCPM-o 4.5 为基础，权重通过 Hugging Face 和 ModelScope 提供。</p>
-<p>上海人工智能实验室团队的 Sage-Interaction 技术预印本列入 arXiv 的12月2日公告批次，论文描述了实时前端如何保持双工音视频交互、把耗时任务异步委派给后端并将结果接回对话。</p>
-<p>Sage-Interaction 作者用角色扮演式多智能体系统生成训练对话，并对密集的音频监督和较稀疏的视频监督使用非对称训练目标。</p>
-<p>Sage-Interaction 作者报告 FD-Bench V1.5 的交互质量综合分为80.73，同一对比中 Moss-Live 为79.28、底座 MiniCPM-o 4.5 为69.36，另在 FD-Bench V1 的话轮切换测试中测得1.29秒延迟。</p>
-<p>Sage-Interaction 作者报告模型在 Daily Delegation 的任务委派 F1 为80.47，在定时提醒基准 TimeSpeak 的 F1 为85.96、开口延迟为1.02秒。</p>
-<p>先前开放的权重已有论文可对照，实时前端可以一边维持双工音视频对话，一边把耗时任务交给后端。作者分别评估了交互质量、话轮切换和任务委派，复现时可据此区分对话节奏与委派准确性。</p></div>
-<div class="tracking-card"><p><strong>OpenAI 将 Dots 逐步扩至 Plus 和更多欧洲地区</strong></p>
-<p>OpenAI 于9月29日首次发布 Dots，并开始在符合条件的市场向 ChatGPT Pro、Business Premium 和 Enterprise 用户推出。</p>
-<p>OpenAI 于12月2日宣布在 ChatGPT 支持的地区向 Plus 用户逐步推出 Dots，并把适用计划的供应扩至欧洲经济区、英国和瑞士。</p>
-<p>Dots 首发覆盖部分高阶和企业计划，本期新增 Plus 用户并扩大欧洲供应范围。由于按地区和计划逐步推出，想试用的读者可先查看自己的账户是否已经开放。</p></div>
+  <div class="tracking-card"><p><strong>PaddleOCR 复杂文档解析从模型迭代进入默认产线。</strong> 12 月 3 日 14:06（北京时间），PaddleOCR 3.8.0 的 wheel 上传至 PyPI，版本说明将 PaddleOCR-VL-1.8 纳入默认文档解析产线。0.9B 区域识别模型配合 PP-DocLayoutV4，后者在一次前向推理中预测四边形版面、阅读顺序和页面形变，供可选矫正使用。团队自报 OmniDocBench v1.6 得 97.44%、MDPBench 得 91.02%，在覆盖八种中国少数民族文字的 CMLOCRBench 得 86.8%，比所列最强基线高 16.5 个百分点。后续看实际采用后，弯曲页、多栏版面和长尾文字的识别能否在已有业务样本上复现。已核实 / 高（版本与评测披露）。<a href="https://pypi.org/pypi/paddleocr/3.8.0/json" target="_blank" rel="noopener noreferrer">PyPI · 发行文件时间</a> · <a href="https://pypi.org/project/paddleocr/3.8.0/" target="_blank" rel="noopener noreferrer">PaddleOCR · 固定版本说明</a></p></div>
 </div>
 <div class="section">
   <div class="section-title">对普通人的影响</div>
-  <div class="section-card"><ul><li>如果 Google 翻译或 Meet 已开放新的实时翻译，可以先试常用语言。遇到需要确认的人名、金额或约定时，直接向对方复述核对，厂商公布的等待时间和自动评测无法替代这一步。</li><li>在 Instagram 或 Facebook 发布逼真的 AI 内容时，记得按要求标注。收到推荐资格通知后，可以补报或申请复核。</li></ul></div>
+  <div class="section-card"><ul><li>在线能用的模型未必有可下载的权重。对不愿上传的资料，先确认应用是否支持本地处理，以及本地版与云端版提供哪些相同功能。</li><li>用支持新版 PaddleOCR 的工具处理弯曲书页或多栏扫描件时，可以先试几页原稿。尤其要抽查表格数字和段落顺序，再复制到正式文档。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">对学习者 / 开发者的影响</div>
-  <div class="section-card"><ul><li>评估 Gemini Live API 时，分别测首段音频等待、插话时机和任务完成率，再在目标语言、网络和噪声条件下测试翻译，避免把单个延迟数字当成整段对话体验。</li><li>复现 Sage-Interaction 时，可以在后端任务执行期间连续发起新话轮，分别记录前端切换延迟、委派准确性以及结果能否接回正确的对话。</li><li>评估 Mistral 的标记工具时，分别测试纯文本水印的检出与误报，以及支持文件的 C2PA 元数据能否在日常导出和转存后继续验证。</li></ul></div>
+  <div class="section-card"><ul><li>比较 M4 的实际费用时，用同一批长文档记录未缓存输入、缓存读取和输出。比较芯片时，尽量固定模型、服务配置和交互速度。</li><li>如果智能体能操作第三方系统，安排一位未参与执行的同事复查一条任务。看他能否从记录找出谁授权、工具实际做了什么、何时有人介入。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">对创业者的影响</div>
-  <div class="section-card"><ul><li>面向数据驻留要求严格的企业销售时，可以把 AWS 机房部署方案纳入比选。若目标区域有客户需要的模型，再逐项核对访问权限、运营责任和现有 Bedrock 接口的复用范围。</li><li>做城市治理产品，可以先跟进工程监管或设施管理的具体试点，把接口接入与安全评估计入交付成本。若多地采用同一接口规范，已有集成才更可能跨城复用。</li><li>如果产品替客户生成逼真素材并发布到社交平台，披露遗漏可能直接影响推荐流量。可在发布环节给创作者确认和补报入口，并分别记录生成端标记与平台的处理结果。</li></ul></div>
+  <div class="section-card"><ul><li>若产品依赖某款模型自托管，把权重、许可及上线日期分别写入交付条件，并保留替代方案。厂商的风险政策和产品承诺会影响三者能否按时到位。</li><li>做工程智能体时，先约定可以验收的持续职责。用接受率、审查工时和回滚频次核算毛利，再决定是否扩大权限。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">我的判断</div>
-  <div class="judgment-card"><p>今天最值得关注的是，模型上线后能否融进用户原有的工作方式。语音助手如果能在真实通话中及时接话，就有机会承担连续任务。与此同时，企业即使能沿用接口，也得确认推理位置和访问权限能否通过审计。内容生成还有一道分发关，生成端提供标记和检测工具，平台则通过披露规则决定推荐资格。对要上线的团队，我会优先验证一条完整流程，从用户开口、系统响应，到数据访问或内容发布，找出最可能阻断使用的环节，再决定下阶段投入。</p></div>
+  <div class="judgment-card"><p>评估 AI 项目能否扩大部署，可以分三步：先确认团队能以什么方式获得模型，再测清楚推理加人工复核的总成本，最后验证团队能否追溯关键操作。DeepSeek 和 MiniMax 让第一步变得更重要，Cognition 的融资把竞争推向持续交付，听证和司法部指引则给出了两种不同的问责场景。对采购方而言，先把模型可替换、结果可验收、权限可撤回写进试用条件，比仅用峰值跑分或单价做决策更有用。</p></div>
 </div>
 <div class="section">
   <div class="section-title">来源链接</div>
-  <ol class="source-list"><li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google</a></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener noreferrer">AWS</a></li><li><a href="https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_mobile.html" target="_blank" rel="noopener noreferrer">国家数据局</a></li><li><a href="https://www1.xinhuanet.com/politics/20261202/e37d45ebf8374e18b5ccbf64879da38a/c.html" target="_blank" rel="noopener noreferrer">新华社</a></li><li><a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/" target="_blank" rel="noopener noreferrer">Meta</a></li><li><a href="https://mistral.ai/news/keyrings-textorca-watermark/" target="_blank" rel="noopener noreferrer">Mistral AI</a></li><li><a href="https://mistral.ai/news/content-authenticity/" target="_blank" rel="noopener noreferrer">Mistral AI</a></li><li><a href="https://github.com/InternLM/Sage-Interaction" target="_blank" rel="noopener noreferrer">InternLM</a></li><li><a href="https://arxiv.org/html/2612.02084v1" target="_blank" rel="noopener noreferrer">上海人工智能实验室</a></li><li><a href="https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/" target="_blank" rel="noopener noreferrer">路透社（Grok Build 协议）</a></li><li><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer">OpenAI</a></li><li><a href="https://www.axios.com/2026/09/29/openai-dev-day-2026-dots-space-sol" target="_blank" rel="noopener noreferrer">Axios</a></li><li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI</a></li><li><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" target="_blank" rel="noopener noreferrer">TechCrunch</a></li><li><a href="https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x" target="_blank" rel="noopener noreferrer">同期公开上界：venturebeat.com</a></li><li><a href="https://teczpert.com/aws-latest-updates/" target="_blank" rel="noopener noreferrer">同期公开上界：teczpert.com</a></li><li><a href="https://polyemergence.com/en/archive/2026/12/02/8e4fd56f-6ece-46d4-ac56-0c08eb404e8a/" target="_blank" rel="noopener noreferrer">同期公开上界：polyemergence.com</a></li><li><a href="https://eyas.cc/en/events/67deae18-19f8-443f-8504-3573f22a2196" target="_blank" rel="noopener noreferrer">同期公开上界：eyas.cc</a></li><li><a href="https://trendingai.today/2026-12-02/" target="_blank" rel="noopener noreferrer">同期公开上界：trendingai.today</a></li></ol>
+  <ol class="source-list"><li><a href="https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf#page=1" target="_blank" rel="noopener noreferrer">DeepSeek · 系统性风险管理政策摘要</a></li><li><a href="https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966" target="_blank" rel="noopener noreferrer">路透社 · DeepSeek 为开放模型设限</a></li><li><a href="https://www.jiemian.com/article/15406714.html" target="_blank" rel="noopener noreferrer">界面新闻 · DeepSeek 发布 AI 系统性风险管理政策</a></li><li><a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank" rel="noopener noreferrer">参议院银行委员会 · 听证议程、录像和书面证词入口</a></li><li><a href="https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/" target="_blank" rel="noopener noreferrer">CBS News · 黄仁勋公开听证实录</a></li><li><a href="https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang" target="_blank" rel="noopener noreferrer">Axios · 条件性传唤授权</a></li><li><a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener noreferrer">MiniMax · M4 发布说明</a></li><li><a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come" target="_blank" rel="noopener noreferrer">VentureBeat · M4 发布、硬件与权重安排</a></li><li><a href="https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance" target="_blank" rel="noopener noreferrer">美国司法部公共事务办公室 · 正式公告</a></li><li><a href="https://www.justice.gov/opa/media/1475421/dl?inline=#page=1" target="_blank" rel="noopener noreferrer">美国司法部 · 备忘录与指引</a></li><li><a href="https://news.bloomberglaw.com/environment-and-energy/doj-issues-guidance-for-corporate-compliance-with-ai" target="_blank" rel="noopener noreferrer">彭博法律 · 12 月 3 日同期报道</a></li><li><a href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener noreferrer">Cognition · 融资公告与资金用途</a></li><li><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener noreferrer">TechCrunch · Cognition 估值升至 780 亿美元</a></li><li><a href="https://pypi.org/pypi/paddleocr/3.8.0/json" target="_blank" rel="noopener noreferrer">PyPI · 发行文件时间</a></li><li><a href="https://pypi.org/project/paddleocr/3.8.0/" target="_blank" rel="noopener noreferrer">PaddleOCR · 固定版本说明</a></li></ol>
 </div>
 <div class="section">
   <div class="section-title">核查说明</div>
-  <div class="check-card"><p>独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。Grok Build 协议由人工审定依据独立审计留存的路透社报道补入。固定窗口：2026-12-02T08:40:00+08:00 至 2026-12-03T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。仅日期或未知时间的来源按结构化证据保留不确定性，同期公开上界链接已列于来源表。</p></div>
+  <div class="check-card"><p>本版在自动稿基础上定向补证和修订。窗口固定为北京时间 2026 年 12 月 3 日 08:40 至 12 月 4 日 08:40。公司测试、财务口径和证人发言均注明归属。网页仅显示日期或后来更新时，采用同期报道或带时标的条目核实有关事实，评级适用于正文实际收录的范围。</p></div>
 </div>
 </div>
 </body>
