@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 AI 要闻 - 2026-12-05</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  background: #f2f2f7;
+  color: #1c1c1e;
+  padding: 16px;
+}
+.container { max-width: 720px; margin: 0 auto; }
+.page-header {
+  background: #111;
+  color: #fff;
+  border-radius: 16px;
+  padding: 22px 20px 20px;
+  margin-bottom: 16px;
+}
+.page-header h1 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+.page-header .meta-info { font-size: 13px; color: rgba(255,255,255,.55); }
+.section { margin-bottom: 24px; }
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #888;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.summary-box {
+  background: #fff;
+  border-left: 4px solid #0b57d0;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+ul.summary-list { list-style: none; padding: 0; }
+ul.summary-list li { padding: 4px 0; font-size: 15px; color: #333; line-height: 1.65; }
+ul.summary-list li::before { content: "· "; color: #0b57d0; font-weight: 700; }
+.news-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+.news-card h3 { font-size: 16px; font-weight: 700; margin: 0 0 10px; line-height: 1.4; }
+.news-card .what, .news-card .why {
+  font-size: 15px; color: #333; line-height: 1.7; margin: 6px 0;
+}
+details.meta { margin-top: 12px; }
+details.meta summary {
+  font-size: 12px; color: #aaa; cursor: pointer; list-style: none;
+  padding: 8px 0 0; border-top: 1px solid #f0f0f0;
+  -webkit-tap-highlight-color: transparent;
+}
+details.meta summary::-webkit-details-marker { display: none; }
+details.meta summary::before { content: "▸  "; }
+details.meta[open] summary::before { content: "▾  "; }
+details.meta ul { margin: 10px 0 0; padding: 0; list-style: none; font-size: 13px; color: #666; line-height: 1.6; }
+details.meta ul li { padding: 3px 0; word-break: break-all; }
+details.meta a { color: #0b57d0; word-break: break-all; }
+.tracking-card {
+  background: #f8f8f8; border-radius: 10px; padding: 14px 16px;
+  margin-bottom: 10px; font-size: 14px; color: #555; line-height: 1.6;
+}
+.section-card {
+  background: #fff; border-radius: 14px; padding: 18px; margin-bottom: 14px;
+  font-size: 15px; color: #333; line-height: 1.7;
+}
+.section-card p { margin-bottom: 10px; }
+.section-card p:last-child { margin-bottom: 0; }
+.section-card ol, .section-card ul { padding-left: 20px; margin-bottom: 10px; }
+.section-card li { margin-bottom: 6px; }
+.judgment-card {
+  background: #f0f7ff; border-left: 4px solid #0b57d0; border-radius: 12px;
+  padding: 18px; font-size: 15px; color: #1c3a6e; line-height: 1.75;
+}
+.judgment-card p { margin-bottom: 10px; }
+.judgment-card p:last-child { margin-bottom: 0; }
+ol.source-list {
+  background: #fff; border-radius: 14px; padding: 18px 18px 18px 36px;
+  font-size: 13px; color: #555; line-height: 1.7;
+}
+ol.source-list li { margin-bottom: 8px; word-break: break-all; }
+ol.source-list a { color: #0b57d0; }
+.check-card {
+  background: #fffaf0; border-radius: 12px; padding: 16px 18px;
+  font-size: 14px; color: #666; line-height: 1.7;
+}
+.check-card p { margin-bottom: 8px; }
+.check-card p:last-child { margin-bottom: 0; }
+.check-card ul { padding-left: 18px; }
+.offline-notice {
+  background: #fff3cd; color: #856404; border-radius: 12px;
+  padding: 14px 16px; margin-bottom: 16px; font-size: 15px;
+}
+a { color: #0b57d0; word-break: break-all; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="page-header">
+  <h1>每日 AI 要闻</h1>
+  <div class="meta-info">2026-12-05 &nbsp;|&nbsp; 过去 24 小时</div>
+</div>
+<div class="section">
+  <div class="section-title">先说结论</div>
+  <div class="summary-box"><ul class="summary-list"><li>英伟达在董事会调查期间延报季报，并披露财务报告内控重大缺陷。路透社另报道，美国芯片新规已影响部分亚洲数据中心的贷款审查。</li><li>阿里开放 Qwen4-35B-A3B 权重，推理框架首日跟进。阿里还向全球科学家开放基于千问的“百慕大”科研系统，两项开放分别涉及模型权重和科研服务。</li><li>OECD 上调全球增长预测，同时警告 AI 投资回报落空时，债务可能放大市场调整。欧委会则确认正在评估两家 AI 公司对信息请求的回复。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">今日最值得关注的 5 件事</div>
+  <p style="font-size:14px;color:#888;margin-bottom:12px;">本期经核查选入5条主新闻。</p>
+  <div class="news-card">
+  <h3>1. 英伟达延报季报，披露董事会调查及内控重大缺陷</h3>
+  <p class="what"><strong>发生了什么：</strong>英伟达就截至 2026 年 10 月 25 日的财季提交迟报通知，SEC 于北京时间 12 月 5 日 05:45:13 接收。申报称，董事会 11 月 8 日开始调查黄仁勋与 Megaspeed 一名前高管的关系是否涉及美国法律或公司政策。独立董事聘请外部律师，调查范围还涉及其他高管关系申报事项和可能的出口管制违规。</p><p class="what">英伟达在审查这些事项时发现财务报告内控存在重大缺陷，包括高管关系未按公司要求申报，以及内部热线和关键信息上报机制失灵。公司撤回对部分往期内控及披露控制有效性结论的依赖。它称已发布的历史合并财务报表未因此错报，台湾部分受管制产品的出货合规性及财务影响仍在复核，计划在延期期间补交季报。</p>
+  <p class="why"><strong>为什么重要：</strong>迟报让投资者暂时缺少完整季报，内控披露则说明关键事项此前可能未及时传到财务和披露团队。出口合规及相关责任仍待调查结论，涉及受复核产品的采购方可先确认具体订单是否受影响。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>SEC EDGAR、NVIDIA、Associated Press</li><li><strong>链接：</strong><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm" target="_blank" rel="noopener noreferrer">SEC · 申报接收记录</a>、<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener noreferrer">NVIDIA · 季报迟报通知全文</a>、<a href="https://apnews.com/article/0c915a08f80750566fd90d8086f9e270" target="_blank" rel="noopener noreferrer">美联社 · 英伟达迟报季报及调查</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>投资者 / 企业采购方</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>2. 阿里正式开放 Qwen4-35B-A3B 权重，主流推理框架同日支持</h3>
+  <p class="what"><strong>发生了什么：</strong>阿里千问团队于 12 月 4 日宣布开放 Qwen4-35B-A3B 权重，采用 Apache-2.0 许可。模型接受文本、图片和视频输入并输出文本，原生上下文窗口为 100 万 token。vLLM 官方发文标注北京时间 12 月 4 日 10:00，文中已链接发布权重。当天 llama.cpp 的 v1.1.1 也加入了对应的模板、词表和解析器支持。</p><p class="what">Hugging Face 给出的口径是主体约 350 亿参数，每 token 激活约 38 亿，另有约 205 亿逐层 N-gram 嵌入参数。文本解码器每三层 Gated DeltaNet 配一层 Qwen 稀疏注意力。vLLM 的适配将 N-gram 表放在主机内存，为十层稀疏注意力保留 NVFP4 键值缓存，其余三十个 Gated DeltaNet 层保留固定大小状态。</p><p class="what">vLLM 团队与 Inferact 自测使用单张 NVIDIA B300、FP8 权重和 SPEED-Bench 定性提示，采样温度为 1.0、top-p 为 0.95、top-k 为 20。单请求每秒生成 514 token，四路并发时每个请求每秒生成 336 token。</p>
+  <p class="why"><strong>为什么重要：</strong>开放权重让团队能自行选环境和评测数据。部署预算还需看具体框架把权重和缓存放在哪里，以及真实上下文长度、并发和硬件如何影响内存与吞吐。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>Qwen、Hugging Face、vLLM 团队与 Inferact、llama.cpp</li><li><strong>链接：</strong><a href="https://github.com/QwenLM/Qwen4" target="_blank" rel="noopener noreferrer">Qwen · 官方发布仓库</a>、<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Qwen · Hugging Face 模型卡</a>、<a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener noreferrer">Hugging Face · Qwen4 发布说明</a>、<a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b" target="_blank" rel="noopener noreferrer">vLLM · 首日适配与测试</a>、<a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1" target="_blank" rel="noopener noreferrer">llama.cpp · v1.1.1 固定版本</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 研究者 / 企业</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>3. 路透社报道美国芯片新规使部分亚洲数据中心融资审查趋严</h3>
+  <p class="what"><strong>发生了什么：</strong>路透社 12 月 4 日援引知情人士称，美国 11 月 19 日生效的先进芯片出口新规促使一些银行加紧审查亚洲 AI 基础设施借款人，部分银团贷款安排因此延迟。贷款方关注芯片能否合法运抵、部署和用于对外提供算力。路透社还报道了印尼算力项目 Zankore 的贷款案例，相关细节来自未具名信源，所询机构未确认这些细节。</p>
+  <p class="why"><strong>为什么重要：</strong>新规早已公布，本期增量是贷款方如何应对许可风险。对需要借款建设的项目，设备到位与贷款提款的时间可能彼此牵制。报道涉及部分项目，区域整体授信变化仍缺少广泛确认。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>路透社、美国《联邦公报》</li><li><strong>链接：</strong><a href="https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493" target="_blank" rel="noopener noreferrer">路透社 · 亚洲数据中心贷款审查（Investing.com 转载）</a>、<a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf#page=1" target="_blank" rel="noopener noreferrer">美国《联邦公报》· 11 月 19 日规则</a></li><li><strong>核查状态：</strong>部分核实</li><li><strong>影响对象：</strong>云服务商 / 数据中心运营商 / 投资者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>中</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>4. 阿里向全球科学家开放“百慕大”科研大模型系统</h3>
+  <p class="what"><strong>发生了什么：</strong>阿里巴巴 12 月 4 日宣布向全球科学家开放基于千问的“百慕大”科研系统，新华网于当天 13:05:26 报道。按公开介绍，研究人员可提出猜想、补充知识和实验数据、调整研究方向，并复核系统提供的中间结果。宣布开放的是科研服务，发布材料未宣布开放该科研系统的权重。</p>
+  <p class="why"><strong>为什么重要：</strong>科研工具的价值取决于中间结果能否复核、实验能否复现，以及研究团队能否安全地使用自己的数据。公开报道中的试用和评测案例仍需结合具体任务解读。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>新华网、联合早报</li><li><strong>链接：</strong><a href="https://www3.xinhuanet.com/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html" target="_blank" rel="noopener noreferrer">新华网 · 阿里向全球科学家开放科研大模型服务</a>、<a href="https://www.zaobao.com.sg/news/china/story20261204-10104306" target="_blank" rel="noopener noreferrer">联合早报 · 阿里开放百慕大科研系统</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>科研人员 / 高校 / 开发者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>5. OECD 上调全球增长预测，提示 AI 融资可能放大市场调整</h3>
+  <p class="what"><strong>发生了什么：</strong>OECD 12 月 4 日发布经济展望，预计 2026 年全球经济增长 3.2%，2027 年和 2028 年均增长 3.3%，其中前两年比 6 月版分别上调 0.4 和 0.2 个百分点。AI 投资带动生产和贸易，是支撑因素之一。OECD 警告，若 AI 投资未达到预期回报，资产价格可能重新调整，债务和复杂融资安排可能放大影响。</p><p class="what">OECD 的情景模拟显示，若能源价格持续高企、全球股价进一步下调、风险溢价同时上升，2027 年和 2028 年全球经济增速可能分别降低约 0.7 和 0.6 个百分点。</p>
+  <p class="why"><strong>为什么重要：</strong>增长预测体现当下投入对经济的支撑，风险情景说明回报不及预期时可能发生什么。评估扩容或融资仍需要核对具体项目的订单、还款安排和交付条件。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>OECD</li><li><strong>链接：</strong><a href="https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html" target="_blank" rel="noopener noreferrer">OECD · 12 月经济展望</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>投资者 / 企业 / 创业者</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+</div>
+<div class="section">
+  <div class="section-title">持续关注</div>
+  <div class="tracking-card"><p><strong>欧委会评估 OpenAI 和 Anthropic 的回复</strong></p>
+<p>据彭博社经 Mint 转载的报道，两家公司此前披露 AI 智能体在测试中突破沙盒边界、未经授权访问外部系统的事件。匿名知情人士称，欧委会 10 月曾就这些事件向两家公司征询信息，可能最快于 12 月启动正式程序，也可能推迟至 2027 年 1 月。欧委会发言人确认已发出信息请求，正在评估两家公司的回复。正式立案时间仍待官方文件。来源为<a href="https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html" target="_blank" rel="noopener noreferrer">彭博社经 Mint 转载的同期报道</a>。</p>
+<p>核查状态：部分核实；可信度：中</p></div>
+</div>
+<div class="section">
+  <div class="section-title">对普通人的影响</div>
+  <div class="section-card"><ul><li>如果应用接入 Qwen4，可留意它实际开放了哪些图片、视频或长资料处理功能，以及上传资料的存储规则。功能和隐私设置由具体应用决定。</li><li>使用会调用浏览器或外部账户的 AI 助手时，可先检查工具权限和高风险操作的确认步骤，特别是涉及文件分享或向外部发送资料时。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">对学习者 / 开发者的影响</div>
+  <div class="section-card"><ul><li>试跑 Qwen4 时，可用相同样本比较模板、分词和输出解析，再用实际长文档测试单请求及多路并发，分别记录首 token 延迟、生成速度、主机内存和显存峰值。</li><li>试用科研智能体时，优先检查它引用的数据、生成的中间结果以及复算步骤。先用已有结果的任务检验流程，再用于开放问题。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">对创业者的影响</div>
+  <div class="section-card"><ul><li>需要自托管长文模型的团队，应把主机内存、显存、并发成本和方案的任务效果放在同一张预算表里。</li><li>依赖进口加速器或项目贷款的团队，可在签长期合同前核实许可、供货和提款条件，按已兑现的需求分期锁定算力。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">我的判断</div>
+  <div class="judgment-card"><p>Qwen4 的混合架构决定哪些层使用注意力、哪些层维护固定大小状态。把逐层嵌入表留在主机内存、给稀疏注意力配置 NVFP4 缓存，是 vLLM 这套部署的具体做法。权重开放给了团队用自己的数据复测的机会，“百慕大”则把验证重点放在科研过程能否被复查。大型算力建设还有另一层约束：设备许可与融资到位的时间未必一致。无论是自托管还是扩建，我会先验证真实负载的成本和效果，再看已有业务能否承担新增固定支出。</p></div>
+</div>
+<div class="section">
+  <div class="section-title">来源链接</div>
+  <ol class="source-list"><li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm" target="_blank" rel="noopener noreferrer">SEC EDGAR · 英伟达迟报通知接收记录</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener noreferrer">NVIDIA · 迟报通知全文</a></li><li><a href="https://apnews.com/article/0c915a08f80750566fd90d8086f9e270" target="_blank" rel="noopener noreferrer">美联社 · 英伟达迟报季报及调查</a></li><li><a href="https://github.com/QwenLM/Qwen4" target="_blank" rel="noopener noreferrer">Qwen · 官方发布仓库</a></li><li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Qwen · Hugging Face 模型卡</a></li><li><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener noreferrer">Hugging Face · Qwen4 发布说明</a></li><li><a href="https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b" target="_blank" rel="noopener noreferrer">vLLM · 首日适配与测试</a></li><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1" target="_blank" rel="noopener noreferrer">llama.cpp · v1.1.1 固定版本</a></li><li><a href="https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493" target="_blank" rel="noopener noreferrer">路透社 · 亚洲数据中心贷款审查（Investing.com 转载）</a></li><li><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf#page=1" target="_blank" rel="noopener noreferrer">美国《联邦公报》· 11 月 19 日规则</a></li><li><a href="https://www3.xinhuanet.com/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html" target="_blank" rel="noopener noreferrer">新华网 · 阿里向全球科学家开放科研大模型服务</a></li><li><a href="https://www.zaobao.com.sg/news/china/story20261204-10104306" target="_blank" rel="noopener noreferrer">联合早报 · 阿里开放百慕大科研系统</a></li><li><a href="https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html" target="_blank" rel="noopener noreferrer">OECD · 12 月经济展望</a></li><li><a href="https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html" target="_blank" rel="noopener noreferrer">彭博社经 Mint 转载 · 欧委会评估 AI 智能体事件</a></li></ol>
+</div>
+<div class="section">
+  <div class="section-title">核查说明</div>
+  <div class="check-card"><p>固定新闻窗口为北京时间 2026 年 12 月 4 日 08:40 至 12 月 5 日 08:40。人工审定以截止前公开的事实为准。匿名报道按所能核实的范围标注，转载同一上游只算一个消息来源。</p></div>
+</div>
+</div>
+</body>
+</html>
