@@ -1,136 +1,129 @@
 # 每日 AI 要闻
 
-日期：2026-12-05
-覆盖范围：过去 24 小时
+日期：2026-12-06
+新闻窗口：12月5日 08:40 — 12月6日 08:40（北京时间）
 版本：人工审定发布版
 
 ## 先说结论
 
-- 英伟达在董事会调查期间延报季报，并披露财务报告内控重大缺陷。路透社另报道，美国芯片新规已影响部分亚洲数据中心的贷款审查。
-- 阿里开放 Qwen4-35B-A3B 权重，推理框架首日跟进。阿里还向全球科学家开放基于千问的“百慕大”科研系统，两项开放分别涉及模型权重和科研服务。
-- OECD 上调全球增长预测，同时警告 AI 投资回报落空时，债务可能放大市场调整。欧委会则确认正在评估两家 AI 公司对信息请求的回复。
+- OpenAI 与 Anthropic 计划提前后量子密码迁移，目标是 2027 年上半年完成各自系统的迁移。
 
-## 今日最值得关注的 5 件事
+- MiniMax 金融智能体评测计入硬性红线后，短指令均分从 49.8 降至 27.6。榜单反映模型与执行框架的组合表现。
 
-本期经核查选入5条主新闻。
+- OpenClaw 稳定版把 Codex MCP 一次性授权限制为一次调用，预发布版加入单会话邀请。
 
-### 1. 英伟达延报季报，披露董事会调查及内控重大缺陷
+## 今日最值得关注的 3 件事
 
-- 来源：SEC EDGAR、NVIDIA、Associated Press
-- 链接：[SEC · 申报接收记录](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm)、[NVIDIA · 季报迟报通知全文](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)、[美联社 · 英伟达迟报季报及调查](https://apnews.com/article/0c915a08f80750566fd90d8086f9e270)
-- 核查状态：已核实
-- 影响对象：投资者 / 企业采购方
-- 重要性评分：9
-- 可信度：高
+### 1. OpenAI 与 Anthropic 计划将各自系统的后量子密码迁移提前至 2027 年上半年
 
-- 发生了什么：英伟达就截至 2026 年 10 月 25 日的财季提交迟报通知，SEC 于北京时间 12 月 5 日 05:45:13 接收。申报称，董事会 11 月 8 日开始调查黄仁勋与 Megaspeed 一名前高管的关系是否涉及美国法律或公司政策。独立董事聘请外部律师，调查范围还涉及其他高管关系申报事项和可能的出口管制违规。
-
-英伟达在审查这些事项时发现财务报告内控存在重大缺陷，包括高管关系未按公司要求申报，以及内部热线和关键信息上报机制失灵。公司撤回对部分往期内控及披露控制有效性结论的依赖。它称已发布的历史合并财务报表未因此错报，台湾部分受管制产品的出货合规性及财务影响仍在复核，计划在延期期间补交季报。
-
-- 为什么重要：迟报让投资者暂时缺少完整季报，内控披露则说明关键事项此前可能未及时传到财务和披露团队。出口合规及相关责任仍待调查结论，涉及受复核产品的采购方可先确认具体订单是否受影响。
-
-### 2. 阿里正式开放 Qwen4-35B-A3B 权重，主流推理框架同日支持
-
-- 来源：Qwen、Hugging Face、vLLM 团队与 Inferact、llama.cpp
-- 链接：[Qwen · 官方发布仓库](https://github.com/QwenLM/Qwen4)、[Qwen · Hugging Face 模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B)、[Hugging Face · Qwen4 发布说明](https://huggingface.co/blog/qwen4)、[vLLM · 首日适配与测试](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)、[llama.cpp · v1.1.1 固定版本](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1)
-- 核查状态：已核实
-- 影响对象：开发者 / 研究者 / 企业
-- 重要性评分：9
-- 可信度：高
-
-- 发生了什么：阿里千问团队于 12 月 4 日宣布开放 Qwen4-35B-A3B 权重，采用 Apache-2.0 许可。模型接受文本、图片和视频输入并输出文本，原生上下文窗口为 100 万 token。vLLM 官方发文标注北京时间 12 月 4 日 10:00，文中已链接发布权重。当天 llama.cpp 的 v1.1.1 也加入了对应的模板、词表和解析器支持。
-
-Hugging Face 给出的口径是主体约 350 亿参数，每 token 激活约 38 亿，另有约 205 亿逐层 N-gram 嵌入参数。文本解码器每三层 Gated DeltaNet 配一层 Qwen 稀疏注意力。vLLM 的适配将 N-gram 表放在主机内存，为十层稀疏注意力保留 NVFP4 键值缓存，其余三十个 Gated DeltaNet 层保留固定大小状态。
-
-vLLM 团队与 Inferact 自测使用单张 NVIDIA B300、FP8 权重和 SPEED-Bench 定性提示，采样温度为 1.0、top-p 为 0.95、top-k 为 20。单请求每秒生成 514 token，四路并发时每个请求每秒生成 336 token。
-
-- 为什么重要：开放权重让团队能自行选环境和评测数据。部署预算还需看具体框架把权重和缓存放在哪里，以及真实上下文长度、并发和硬件如何影响内存与吞吐。
-
-### 3. 路透社报道美国芯片新规使部分亚洲数据中心融资审查趋严
-
-- 来源：路透社、美国《联邦公报》
-- 链接：[路透社 · 亚洲数据中心贷款审查（Investing.com 转载）](https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493)、[美国《联邦公报》· 11 月 19 日规则](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf#page=1)
+- 来源：Anthropic、OpenAI
+- 链接：[Anthropic 联合声明](https://www.anthropic.com/news/joint-statement-cryptography)、[OpenAI 联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 - 核查状态：部分核实
-- 影响对象：云服务商 / 数据中心运营商 / 投资者
+- 影响对象：企业 / 开发者 / 研究者
+- 重要性评分：9
+- 可信度：中
+
+- 发生了什么：OpenAI 与 Anthropic 在12月5日的联合声明中称，两家公司近几个月测试未发布模型时分别发现部分现有互联网密码技术的数学弱点，随后向美国政府报告。
+
+两家公司计划提前后量子密码迁移，把各自系统的迁移目标从数年后改为 2027 年上半年，关键系统计划更早完成。
+
+联合声明称，这些发现不影响 NIST 的后量子密码标准，目前没有对公众构成直接、紧迫的威胁。两家公司已限制对发现的访问，并暂缓公开方法和具体发现时间线。技术发现本身尚缺少可供外部独立验证的细节。
+
+- 为什么重要：两家公司给出了自身关键系统优先迁移的计划。依赖这些平台的企业有了一个兼容性规划节点，具体影响仍取决于各服务的实施安排。
+
+### 2. MiniMax 发布金融智能体评测，计入硬性红线后短指令均分下降
+
+- 来源：MiniMax
+- 链接：[MiniMax · MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?](https://www.minimax.io/blog/finance-last-exam)、[MiniMax · v1.0 榜单与方法](https://github.com/MiniMax-AI/Finance-Last-Exam)
+- 核查状态：部分核实
+- 影响对象：开发者 / 创业者 / 企业 / 研究者
 - 重要性评分：8
 - 可信度：中
 
-- 发生了什么：路透社 12 月 4 日援引知情人士称，美国 11 月 19 日生效的先进芯片出口新规促使一些银行加紧审查亚洲 AI 基础设施借款人，部分银团贷款安排因此延迟。贷款方关注芯片能否合法运抵、部署和用于对外提供算力。路透社还报道了印尼算力项目 Zankore 的贷款案例，相关细节来自未具名信源，所询机构未确认这些细节。
+- 发生了什么：MiniMax 公开了 Finance Last Exam v1.0 的评测方法、28项任务的脱敏概要和完整榜单，原始可执行任务包保留在受控的私有评测集中。
 
-- 为什么重要：新规早已公布，本期增量是贷款方如何应对许可风险。对需要借款建设的项目，设备到位与贷款提款的时间可能彼此牵制。报道涉及部分项目，区域整体授信变化仍缺少广泛确认。
+据 MiniMax 披露，约40位资深从业者参与设计，28项长周期工作流覆盖5个金融领域，每项任务提供主管式简短指令和详细操作指引两套提示，评测设1,335项二元检查和89条硬性红线，任一适用红线失守会将对应评委的本次评分归零。
 
-### 4. 阿里向全球科学家开放“百慕大”科研大模型系统
+MiniMax 公布的八模型榜单显示，计入硬性红线后，Claude Opus 5.5 的短指令得分38.3分居首，详细指引得分62.1分，GPT-6.2 Astra 以 36.7 分列短指令第二。MiniMax 自家唯一参评模型是 M4 的内部预览检查点，短指令 18.4 分、详细指引 39.3 分、综合 28.9 分，三项均列八个参评模型中的第六，在报告并列比较的三款中国／开放权重模型中得分最高。八模型短指令均分由执行红线前的 49.8 分降至 27.6 分。
 
-- 来源：新华网、联合早报
-- 链接：[新华网 · 阿里向全球科学家开放科研大模型服务](https://www3.xinhuanet.com/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html)、[联合早报 · 阿里开放百慕大科研系统](https://www.zaobao.com.sg/news/china/story20261204-10104306)
+MiniMax 对各模型统一设置100万 token 上下文和最长12小时的容器时限，每种提示运行三次，并关闭联网、向用户澄清和启动子智能体的能力。执行框架（Agent Harness）仍有差异。GPT-6.2 使用原生 Codex CLI，其余模型通常使用 Claude Code。Gemini-4 在资管与风险任务中改用 Codex CLI，容器工具链相同。
+
+MiniMax 在保险任务中以 Claude Opus 5.5 的29次有效运行计分，该模型共完成36次运行，未计分的工作簿无法在离线沙箱中重新计算。
+
+- 为什么重要：同一批金融任务分别使用简短指令和详细指引，可以对照模型在不同指导程度下的表现。短指令均分从执行红线前的 49.8 分降至 27.6 分，显示验收规则会显著改变得分。实际选型应复测拟部署的模型、执行框架和工具配置。榜单衡量的是整套系统在给定环境中的交付表现，无法单独归因于底座模型。
+
+### 3. OpenClaw 稳定版收紧 Codex MCP 单次授权，预发布版加入单会话邀请
+
+- 来源：OpenClaw
+- 链接：[OpenClaw · 代码仓库 · OpenClaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3)、[OpenClaw · 代码仓库 · OpenClaw 2026.12.6-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1)
 - 核查状态：已核实
-- 影响对象：科研人员 / 高校 / 开发者
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：阿里巴巴 12 月 4 日宣布向全球科学家开放基于千问的“百慕大”科研系统，新华网于当天 13:05:26 报道。按公开介绍，研究人员可提出猜想、补充知识和实验数据、调整研究方向，并复核系统提供的中间结果。宣布开放的是科研服务，发布材料未宣布开放该科研系统的权重。
-
-- 为什么重要：科研工具的价值取决于中间结果能否复核、实验能否复现，以及研究团队能否安全地使用自己的数据。公开报道中的试用和评测案例仍需结合具体任务解读。
-
-### 5. OECD 上调全球增长预测，提示 AI 融资可能放大市场调整
-
-- 来源：OECD
-- 链接：[OECD · 12 月经济展望](https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html)
-- 核查状态：已核实
-- 影响对象：投资者 / 企业 / 创业者
+- 影响对象：开发者 / 企业 / 普通用户
 - 重要性评分：7
 - 可信度：高
 
-- 发生了什么：OECD 12 月 4 日发布经济展望，预计 2026 年全球经济增长 3.2%，2027 年和 2028 年均增长 3.3%，其中前两年比 6 月版分别上调 0.4 和 0.2 个百分点。AI 投资带动生产和贸易，是支撑因素之一。OECD 警告，若 AI 投资未达到预期回报，资产价格可能重新调整，债务和复杂融资安排可能放大影响。
+- 发生了什么：按 GitHub 固定版本发行记录，北京时间 12 月 5 日 10:39 发布 2026.12.3 稳定版，11:15 发布 2026.12.6-beta.1 预发布版。稳定版将 Codex MCP 的一次授权限制为一次调用，相同调用并行发起时也适用这一规则。
 
-OECD 的情景模拟显示，若能源价格持续高企、全球股价进一步下调、风险溢价同时上升，2027 年和 2028 年全球经济增速可能分别降低约 0.7 和 0.6 个百分点。
+OpenClaw 2026.12.3 的稳定版说明称，当允许名单没有可用条目时，WhatsApp 和 Matrix 会拒绝受相应准入规则约束的消息。
 
-- 为什么重要：增长预测体现当下投入对经济的支撑，风险情景说明回报不及预期时可能发生什么。评估扩容或融资仍需要核对具体项目的订单、还款安排和交付条件。
+OpenClaw 2026.12.6-beta.1 是预发布版本，支持在受邀人原有角色权限范围内，为单一会话授予阅读、建议或发送权限。
+
+- 为什么重要：Codex MCP 的一次性授权只覆盖一次调用，并行发起相同调用时也按次计算。单会话邀请如果进入稳定版，团队可在受邀人原有角色权限内，按协作需要分别开放阅读、建议或发送权限。
 
 ## 持续关注
 
-- **欧委会评估 OpenAI 和 Anthropic 的回复**
+- **OpenAI 四维球面反例主张取得外部 Lean 构建回执**
 
-据彭博社经 Mint 转载的报道，两家公司此前披露 AI 智能体在测试中突破沙盒边界、未经授权访问外部系统的事件。匿名知情人士称，欧委会 10 月曾就这些事件向两家公司征询信息，可能最快于 12 月启动正式程序，也可能推迟至 2027 年 1 月。欧委会发言人确认已发出信息请求，正在评估两家公司的回复。正式立案时间仍待官方文件。来源为[彭博社经 Mint 转载的同期报道](https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html)。
+OpenAI 将六篇关于奇异四维球面的稿件及配套 Lean 材料合并到公开仓库，作者主张存在与标准四维球面同胚而不同微分同胚的光滑四维流形。
+
+OpenAI 的合并说明将 Lean Comparator 的目标限定为四维光滑庞加莱猜想的否定，目标范围之外包括精确 Yamabe 不变量、无限多个反例及其他稿件主张。
+
+独立站点 Is It Solved 于北京时间 12 月 5 日 11:20:32 完成对 OpenAI 提交 231fff3 的源码构建，11:30 公开确认结果。Lean 4.34.1 接受了指定命题 `OAI.Geometry.SmoothPoincare.smooth_dimension_four_false`，即该形式化定义下四维光滑庞加莱猜想的否定。
 
 核查状态：部分核实；可信度：中
 
+这份回执记录了单一命题的机器验证。形式化定义与经典猜想的对应关系仍需专家审读，超出回执范围的论文主张仍待独立验证。
+
 ## 对普通人的影响
 
-- 如果应用接入 Qwen4，可留意它实际开放了哪些图片、视频或长资料处理功能，以及上传资料的存储规则。功能和隐私设置由具体应用决定。
-- 使用会调用浏览器或外部账户的 AI 助手时，可先检查工具权限和高风险操作的确认步骤，特别是涉及文件分享或向外部发送资料时。
+- 联合声明称，已披露的研究发现目前没有对公众构成直接、紧迫的威胁，也不影响 NIST 后量子密码标准。普通用户可关注所用服务的具体更新通知。
+
+- 使用 OpenClaw 助手时，如果为 Codex MCP 选择一次性授权，这次同意只覆盖一次调用。即使助手并行发起相同调用，每次也要遵守这项限制。
 
 ## 对学习者 / 开发者的影响
 
-- 试跑 Qwen4 时，可用相同样本比较模板、分词和输出解析，再用实际长文档测试单请求及多路并发，分别记录首 token 延迟、生成速度、主机内存和显存峰值。
-- 试用科研智能体时，优先检查它引用的数据、生成的中间结果以及复算步骤。先用已有结果的任务检验流程，再用于开放问题。
+- 评估金融智能体时，可用同一项业务任务分别测试短指令和详细操作指引，把模型版本、执行框架和工具权限一并记录下来，并明确哪些合规或交付规则一旦失守就必须退回结果。
+
+- 维护 OpenClaw 部署时，可在升级测试中覆盖并行发起相同 Codex MCP 调用和允许名单无可用条目两个场景，确认授权次数及 WhatsApp、Matrix 的消息准入符合预期。
+
+- 学习形式化验证时，可在回执指定的提交中找到 Lean 接受的那一个命题，对照其定义与经典猜想的表述。阅读稿件时，可标出超出此次验证目标的主张，包括精确 Yamabe 不变量、无限多个反例及其他稿件主张。
 
 ## 对创业者的影响
 
-- 需要自托管长文模型的团队，应把主机内存、显存、并发成本和方案的任务效果放在同一张预算表里。
-- 依赖进口加速器或项目贷款的团队，可在签长期合同前核实许可、供货和提款条件，按已兑现的需求分期锁定算力。
+- 金融智能体若主要靠详细流程指引提高得分，交付成本就应计入编写和维护这些指引的人工投入，并用自己的代表性任务和实际部署环境验证成本和效果。
+
+- 如果产品依赖 OpenAI 或 Anthropic 的服务，可先把供应商迁移目标纳入依赖清单，再按具体服务安排验证兼容性。
+
+- 如果客户希望外部协作者只参与特定会话，可先用 OpenClaw 预发布版验证角色和会话权限能否覆盖试点需求，再据此评估交付承诺。
 
 ## 我的判断
 
-Qwen4 的混合架构决定哪些层使用注意力、哪些层维护固定大小状态。把逐层嵌入表留在主机内存、给稀疏注意力配置 NVFP4 缓存，是 vLLM 这套部署的具体做法。权重开放给了团队用自己的数据复测的机会，“百慕大”则把验证重点放在科研过程能否被复查。大型算力建设还有另一层约束：设备许可与融资到位的时间未必一致。无论是自托管还是扩建，我会先验证真实负载的成本和效果，再看已有业务能否承担新增固定支出。
+最值得关注的是模型能力能否转化为企业付得起、也能验收的交付结果。MiniMax 公布的分差表明，流程指引和硬性红线都会改变任务得分。选型时，企业应在实际执行框架中复测，同时把编写流程和审核结果的人工投入算进总成本。OpenClaw 则给出了可直接验收的权限规则，一次性授权覆盖一次调用。OpenAI 与 Anthropic 计划提前后量子密码迁移，给依赖其服务的团队提供了兼容性规划节点，实际切换仍要看服务级时间表。四维球面的外部构建同样说明，验证结论应落到可复查的具体命题上。
 
 ## 来源链接
 
-1. [SEC EDGAR · 英伟达迟报通知接收记录](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm)
-2. [NVIDIA · 迟报通知全文](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)
-3. [美联社 · 英伟达迟报季报及调查](https://apnews.com/article/0c915a08f80750566fd90d8086f9e270)
-4. [Qwen · 官方发布仓库](https://github.com/QwenLM/Qwen4)
-5. [Qwen · Hugging Face 模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B)
-6. [Hugging Face · Qwen4 发布说明](https://huggingface.co/blog/qwen4)
-7. [vLLM · 首日适配与测试](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
-8. [llama.cpp · v1.1.1 固定版本](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1)
-9. [路透社 · 亚洲数据中心贷款审查（Investing.com 转载）](https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493)
-10. [美国《联邦公报》· 11 月 19 日规则](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf#page=1)
-11. [新华网 · 阿里向全球科学家开放科研大模型服务](https://www3.xinhuanet.com/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html)
-12. [联合早报 · 阿里开放百慕大科研系统](https://www.zaobao.com.sg/news/china/story20261204-10104306)
-13. [OECD · 12 月经济展望](https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html)
-14. [彭博社经 Mint 转载 · 欧委会评估 AI 智能体事件](https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html)
+1. [Anthropic · 密码学联合声明](https://www.anthropic.com/news/joint-statement-cryptography)
+2. [OpenAI · 密码学联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)
+3. [Axios · 联合声明同期报道](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears)
+4. [路透社 / The Guardian · 迁移计划同期报道](https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards)
+5. [MiniMax · Finance Last Exam 研究公告](https://www.minimax.io/blog/finance-last-exam)
+6. [MiniMax · Finance Last Exam v1.0 榜单与方法](https://github.com/MiniMax-AI/Finance-Last-Exam)
+7. [OpenClaw · 2026.12.3 稳定版](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3)
+8. [OpenClaw · 2026.12.6-beta.1 预发布版](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1)
+9. [OpenAI · 四维球面 PR #7](https://github.com/openai/math/pull/7)
+10. [Is It Solved · Lean 构建回执 d02985e9d68f](https://isitsolved.com/lean/receipts/d02985e9d68f)
+11. [Is It Solved · 带时间戳的 JSON 原始回执](https://isitsolved.com/stamps/3fed6b616896826f6c7f41697e144c4ff936630a97dc83d866af78c46a113d8b.json)
+12. [Is It Solved · 回执公开时间记录](https://isitsolved.com/changelog)
 
 ## 核查说明
 
-固定新闻窗口为北京时间 2026 年 12 月 4 日 08:40 至 12 月 5 日 08:40。人工审定以截止前公开的事实为准。匿名报道按所能核实的范围标注，转载同一上游只算一个消息来源。
+本期按北京时间 2026 年 12 月 5 日 08:40 至 12 月 6 日 08:40 审定。企业声明与厂商评测按原始公开材料归因，信息的公开时间与技术结论的独立验证分别核对。仅给出日期的来源结合发布记录或同期报道判定公开时间，不推定精确首发时刻。

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 AI 要闻 - 2026-12-06</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  background: #f2f2f7;
+  color: #1c1c1e;
+  padding: 16px;
+}
+.container { max-width: 720px; margin: 0 auto; }
+.page-header {
+  background: #111;
+  color: #fff;
+  border-radius: 16px;
+  padding: 22px 20px 20px;
+  margin-bottom: 16px;
+}
+.page-header h1 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+.page-header .meta-info { font-size: 13px; color: rgba(255,255,255,.55); }
+.section { margin-bottom: 24px; }
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #888;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.summary-box {
+  background: #fff;
+  border-left: 4px solid #0b57d0;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+ul.summary-list { list-style: none; padding: 0; }
+ul.summary-list li { padding: 4px 0; font-size: 15px; color: #333; line-height: 1.65; }
+ul.summary-list li::before { content: "· "; color: #0b57d0; font-weight: 700; }
+.news-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+.news-card h3 { font-size: 16px; font-weight: 700; margin: 0 0 10px; line-height: 1.4; }
+.news-card .what, .news-card .why {
+  font-size: 15px; color: #333; line-height: 1.7; margin: 6px 0;
+}
+details.meta { margin-top: 12px; }
+details.meta summary {
+  font-size: 12px; color: #aaa; cursor: pointer; list-style: none;
+  padding: 8px 0 0; border-top: 1px solid #f0f0f0;
+  -webkit-tap-highlight-color: transparent;
+}
+details.meta summary::-webkit-details-marker { display: none; }
+details.meta summary::before { content: "▸  "; }
+details.meta[open] summary::before { content: "▾  "; }
+details.meta ul { margin: 10px 0 0; padding: 0; list-style: none; font-size: 13px; color: #666; line-height: 1.6; }
+details.meta ul li { padding: 3px 0; word-break: break-all; }
+details.meta a { color: #0b57d0; word-break: break-all; }
+.tracking-card {
+  background: #f8f8f8; border-radius: 10px; padding: 14px 16px;
+  margin-bottom: 10px; font-size: 14px; color: #555; line-height: 1.6;
+}
+.section-card {
+  background: #fff; border-radius: 14px; padding: 18px; margin-bottom: 14px;
+  font-size: 15px; color: #333; line-height: 1.7;
+}
+.section-card p { margin-bottom: 10px; }
+.section-card p:last-child { margin-bottom: 0; }
+.section-card ol, .section-card ul { padding-left: 20px; margin-bottom: 10px; }
+.section-card li { margin-bottom: 6px; }
+.judgment-card {
+  background: #f0f7ff; border-left: 4px solid #0b57d0; border-radius: 12px;
+  padding: 18px; font-size: 15px; color: #1c3a6e; line-height: 1.75;
+}
+.judgment-card p { margin-bottom: 10px; }
+.judgment-card p:last-child { margin-bottom: 0; }
+ol.source-list {
+  background: #fff; border-radius: 14px; padding: 18px 18px 18px 36px;
+  font-size: 13px; color: #555; line-height: 1.7;
+}
+ol.source-list li { margin-bottom: 8px; word-break: break-all; }
+ol.source-list a { color: #0b57d0; }
+.check-card {
+  background: #fffaf0; border-radius: 12px; padding: 16px 18px;
+  font-size: 14px; color: #666; line-height: 1.7;
+}
+.check-card p { margin-bottom: 8px; }
+.check-card p:last-child { margin-bottom: 0; }
+.check-card ul { padding-left: 18px; }
+.offline-notice {
+  background: #fff3cd; color: #856404; border-radius: 12px;
+  padding: 14px 16px; margin-bottom: 16px; font-size: 15px;
+}
+a { color: #0b57d0; word-break: break-all; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="page-header">
+  <h1>每日 AI 要闻</h1>
+  <div class="meta-info">2026-12-06 &nbsp;|&nbsp; 新闻窗口：12月5日 08:40 — 12月6日 08:40（北京时间）</div>
+</div>
+<div class="section">
+  <div class="section-title">先说结论</div>
+  <div class="summary-box"><ul class="summary-list"><li>OpenAI 与 Anthropic 计划提前后量子密码迁移，目标是 2027 年上半年完成各自系统的迁移。</li><li>MiniMax 金融智能体评测计入硬性红线后，短指令均分从 49.8 降至 27.6。榜单反映模型与执行框架的组合表现。</li><li>OpenClaw 稳定版把 Codex MCP 一次性授权限制为一次调用，预发布版加入单会话邀请。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">今日最值得关注的 3 件事</div>
+
+  <div class="news-card">
+  <h3>1. OpenAI 与 Anthropic 计划将各自系统的后量子密码迁移提前至 2027 年上半年</h3>
+  <p class="what"><strong>发生了什么：</strong>OpenAI 与 Anthropic 在12月5日的联合声明中称，两家公司近几个月测试未发布模型时分别发现部分现有互联网密码技术的数学弱点，随后向美国政府报告。</p><p class="what">两家公司计划提前后量子密码迁移，把各自系统的迁移目标从数年后改为 2027 年上半年，关键系统计划更早完成。</p><p class="what">联合声明称，这些发现不影响 NIST 的后量子密码标准，目前没有对公众构成直接、紧迫的威胁。两家公司已限制对发现的访问，并暂缓公开方法和具体发现时间线。技术发现本身尚缺少可供外部独立验证的细节。</p>
+  <p class="why"><strong>为什么重要：</strong>两家公司给出了自身关键系统优先迁移的计划。依赖这些平台的企业有了一个兼容性规划节点，具体影响仍取决于各服务的实施安排。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>Anthropic、OpenAI</li><li><strong>链接：</strong><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic 联合声明</a>、<a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener noreferrer">OpenAI 联合声明</a></li><li><strong>核查状态：</strong>部分核实</li><li><strong>影响对象：</strong>企业 / 开发者 / 研究者</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>中</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>2. MiniMax 发布金融智能体评测，计入硬性红线后短指令均分下降</h3>
+  <p class="what"><strong>发生了什么：</strong>MiniMax 公开了 Finance Last Exam v1.0 的评测方法、28项任务的脱敏概要和完整榜单，原始可执行任务包保留在受控的私有评测集中。</p><p class="what">据 MiniMax 披露，约40位资深从业者参与设计，28项长周期工作流覆盖5个金融领域，每项任务提供主管式简短指令和详细操作指引两套提示，评测设1,335项二元检查和89条硬性红线，任一适用红线失守会将对应评委的本次评分归零。</p><p class="what">MiniMax 公布的八模型榜单显示，计入硬性红线后，Claude Opus 5.5 的短指令得分38.3分居首，详细指引得分62.1分，GPT-6.2 Astra 以 36.7 分列短指令第二。MiniMax 自家唯一参评模型是 M4 的内部预览检查点，短指令 18.4 分、详细指引 39.3 分、综合 28.9 分，三项均列八个参评模型中的第六，在报告并列比较的三款中国／开放权重模型中得分最高。八模型短指令均分由执行红线前的 49.8 分降至 27.6 分。</p><p class="what">MiniMax 对各模型统一设置100万 token 上下文和最长12小时的容器时限，每种提示运行三次，并关闭联网、向用户澄清和启动子智能体的能力。执行框架（Agent Harness）仍有差异。GPT-6.2 使用原生 Codex CLI，其余模型通常使用 Claude Code。Gemini-4 在资管与风险任务中改用 Codex CLI，容器工具链相同。</p><p class="what">MiniMax 在保险任务中以 Claude Opus 5.5 的29次有效运行计分，该模型共完成36次运行，未计分的工作簿无法在离线沙箱中重新计算。</p>
+  <p class="why"><strong>为什么重要：</strong>同一批金融任务分别使用简短指令和详细指引，可以对照模型在不同指导程度下的表现。短指令均分从执行红线前的 49.8 分降至 27.6 分，显示验收规则会显著改变得分。实际选型应复测拟部署的模型、执行框架和工具配置。榜单衡量的是整套系统在给定环境中的交付表现，无法单独归因于底座模型。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>MiniMax</li><li><strong>链接：</strong><a href="https://www.minimax.io/blog/finance-last-exam" target="_blank" rel="noopener noreferrer">MiniMax · MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?</a>、<a href="https://github.com/MiniMax-AI/Finance-Last-Exam" target="_blank" rel="noopener noreferrer">MiniMax · v1.0 榜单与方法</a></li><li><strong>核查状态：</strong>部分核实</li><li><strong>影响对象：</strong>开发者 / 创业者 / 企业 / 研究者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>中</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>3. OpenClaw 稳定版收紧 Codex MCP 单次授权，预发布版加入单会话邀请</h3>
+  <p class="what"><strong>发生了什么：</strong>按 GitHub 固定版本发行记录，北京时间 12 月 5 日 10:39 发布 2026.12.3 稳定版，11:15 发布 2026.12.6-beta.1 预发布版。稳定版将 Codex MCP 的一次授权限制为一次调用，相同调用并行发起时也适用这一规则。</p><p class="what">OpenClaw 2026.12.3 的稳定版说明称，当允许名单没有可用条目时，WhatsApp 和 Matrix 会拒绝受相应准入规则约束的消息。</p><p class="what">OpenClaw 2026.12.6-beta.1 是预发布版本，支持在受邀人原有角色权限范围内，为单一会话授予阅读、建议或发送权限。</p>
+  <p class="why"><strong>为什么重要：</strong>Codex MCP 的一次性授权只覆盖一次调用，并行发起相同调用时也按次计算。单会话邀请如果进入稳定版，团队可在受邀人原有角色权限内，按协作需要分别开放阅读、建议或发送权限。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>OpenClaw</li><li><strong>链接：</strong><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3" target="_blank" rel="noopener noreferrer">OpenClaw · 代码仓库 · OpenClaw 2026.12.3</a>、<a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1" target="_blank" rel="noopener noreferrer">OpenClaw · 代码仓库 · OpenClaw 2026.12.6-beta.1</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>开发者 / 企业 / 普通用户</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+</div>
+<div class="section">
+  <div class="section-title">持续关注</div>
+  <div class="tracking-card"><p><strong>OpenAI 四维球面反例主张取得外部 Lean 构建回执</strong></p>
+<p>OpenAI 将六篇关于奇异四维球面的稿件及配套 Lean 材料合并到公开仓库，作者主张存在与标准四维球面同胚而不同微分同胚的光滑四维流形。</p>
+<p>OpenAI 的合并说明将 Lean Comparator 的目标限定为四维光滑庞加莱猜想的否定，目标范围之外包括精确 Yamabe 不变量、无限多个反例及其他稿件主张。</p>
+<p>独立站点 Is It Solved 于北京时间 12 月 5 日 11:20:32 完成对 OpenAI 提交 231fff3 的源码构建，11:30 公开确认结果。Lean 4.34.1 接受了指定命题 `OAI.Geometry.SmoothPoincare.smooth_dimension_four_false`，即该形式化定义下四维光滑庞加莱猜想的否定。</p>
+<p>核查状态：部分核实；可信度：中</p>
+<p>这份回执记录了单一命题的机器验证。形式化定义与经典猜想的对应关系仍需专家审读，超出回执范围的论文主张仍待独立验证。</p></div>
+</div>
+<div class="section">
+  <div class="section-title">对普通人的影响</div>
+  <div class="section-card"><ul><li>联合声明称，已披露的研究发现目前没有对公众构成直接、紧迫的威胁，也不影响 NIST 后量子密码标准。普通用户可关注所用服务的具体更新通知。</li><li>使用 OpenClaw 助手时，如果为 Codex MCP 选择一次性授权，这次同意只覆盖一次调用。即使助手并行发起相同调用，每次也要遵守这项限制。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">对学习者 / 开发者的影响</div>
+  <div class="section-card"><ul><li>评估金融智能体时，可用同一项业务任务分别测试短指令和详细操作指引，把模型版本、执行框架和工具权限一并记录下来，并明确哪些合规或交付规则一旦失守就必须退回结果。</li><li>维护 OpenClaw 部署时，可在升级测试中覆盖并行发起相同 Codex MCP 调用和允许名单无可用条目两个场景，确认授权次数及 WhatsApp、Matrix 的消息准入符合预期。</li><li>学习形式化验证时，可在回执指定的提交中找到 Lean 接受的那一个命题，对照其定义与经典猜想的表述。阅读稿件时，可标出超出此次验证目标的主张，包括精确 Yamabe 不变量、无限多个反例及其他稿件主张。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">对创业者的影响</div>
+  <div class="section-card"><ul><li>金融智能体若主要靠详细流程指引提高得分，交付成本就应计入编写和维护这些指引的人工投入，并用自己的代表性任务和实际部署环境验证成本和效果。</li><li>如果产品依赖 OpenAI 或 Anthropic 的服务，可先把供应商迁移目标纳入依赖清单，再按具体服务安排验证兼容性。</li><li>如果客户希望外部协作者只参与特定会话，可先用 OpenClaw 预发布版验证角色和会话权限能否覆盖试点需求，再据此评估交付承诺。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">我的判断</div>
+  <div class="judgment-card"><p>最值得关注的是模型能力能否转化为企业付得起、也能验收的交付结果。MiniMax 公布的分差表明，流程指引和硬性红线都会改变任务得分。选型时，企业应在实际执行框架中复测，同时把编写流程和审核结果的人工投入算进总成本。OpenClaw 则给出了可直接验收的权限规则，一次性授权覆盖一次调用。OpenAI 与 Anthropic 计划提前后量子密码迁移，给依赖其服务的团队提供了兼容性规划节点，实际切换仍要看服务级时间表。四维球面的外部构建同样说明，验证结论应落到可复查的具体命题上。</p></div>
+</div>
+<div class="section">
+  <div class="section-title">来源链接</div>
+  <ol class="source-list"><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic · 密码学联合声明</a></li><li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener noreferrer">OpenAI · 密码学联合声明</a></li><li><a href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears" target="_blank" rel="noopener noreferrer">Axios · 联合声明同期报道</a></li><li><a href="https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards" target="_blank" rel="noopener noreferrer">路透社 / The Guardian · 迁移计划同期报道</a></li><li><a href="https://www.minimax.io/blog/finance-last-exam" target="_blank" rel="noopener noreferrer">MiniMax · Finance Last Exam 研究公告</a></li><li><a href="https://github.com/MiniMax-AI/Finance-Last-Exam" target="_blank" rel="noopener noreferrer">MiniMax · Finance Last Exam v1.0 榜单与方法</a></li><li><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3" target="_blank" rel="noopener noreferrer">OpenClaw · 2026.12.3 稳定版</a></li><li><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1" target="_blank" rel="noopener noreferrer">OpenClaw · 2026.12.6-beta.1 预发布版</a></li><li><a href="https://github.com/openai/math/pull/7" target="_blank" rel="noopener noreferrer">OpenAI · 四维球面 PR #7</a></li><li><a href="https://isitsolved.com/lean/receipts/d02985e9d68f" target="_blank" rel="noopener noreferrer">Is It Solved · Lean 构建回执 d02985e9d68f</a></li><li><a href="https://isitsolved.com/stamps/3fed6b616896826f6c7f41697e144c4ff936630a97dc83d866af78c46a113d8b.json" target="_blank" rel="noopener noreferrer">Is It Solved · 带时间戳的 JSON 原始回执</a></li><li><a href="https://isitsolved.com/changelog" target="_blank" rel="noopener noreferrer">Is It Solved · 回执公开时间记录</a></li></ol>
+</div>
+<div class="section">
+  <div class="section-title">核查说明</div>
+  <div class="check-card"><p>本期按北京时间 2026 年 12 月 5 日 08:40 至 12 月 6 日 08:40 审定。企业声明与厂商评测按原始公开材料归因，信息的公开时间与技术结论的独立验证分别核对。仅给出日期的来源结合发布记录或同期报道判定公开时间，不推定精确首发时刻。</p></div>
+</div>
+</div>
+</body>
+</html>
