@@ -1,16 +1,53 @@
 """Offline checks for subscription authentication and publication gates."""
 import datetime as dt
+from io import StringIO
 import json
 from pathlib import Path
 import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
+from contextlib import redirect_stderr
 
 import subscription_daily as task
 
 
 class SubscriptionTests(unittest.TestCase):
+    def test_old_shell_publisher_stops_before_any_commands(self):
+        script = task.ROOT / 'publish.sh'
+        with tempfile.TemporaryDirectory() as folder:
+            work = Path(folder)
+            marker = work / 'git-called'
+            fake_git = work / 'git'
+            fake_git.write_text('#!/bin/sh\ntouch git-called\n')
+            fake_git.chmod(0o700)
+            for command in ([str(script)], ['/bin/bash', str(script), '2026-12-10']):
+                with self.subTest(command=command):
+                    result = subprocess.run(command, cwd=work, env={'PATH': folder + ':/usr/bin:/bin'},
+                                            text=True, capture_output=True, check=False)
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn('已停用', result.stderr)
+                    self.assertFalse(marker.exists())
+
+    def test_legacy_automatic_cli_modes_stop_before_production(self):
+        for flags in ([], ['--retry'], ['--resume-review'], ['--install', '--draft-only']):
+            with self.subTest(flags=flags), patch.object(task.sys, 'argv', ['subscription_daily.py', *flags]), \
+                    patch.object(task, 'produce') as produce, redirect_stderr(StringIO()) as diagnostics:
+                with self.assertRaises(SystemExit) as error:
+                    task.main()
+                self.assertEqual(error.exception.code, 2)
+                self.assertIn('已停用', diagnostics.getvalue())
+                produce.assert_not_called()
+
+    def test_direct_legacy_automatic_modes_stop_before_auth_or_git(self):
+        with patch.object(task, 'run') as command, patch.object(task, 'require_chatgpt') as login:
+            with self.assertRaisesRegex(RuntimeError, '已停用'):
+                task.produce(retry=True, resume_review=True)
+            with self.assertRaisesRegex(RuntimeError, '已停用'):
+                task.install()
+            command.assert_not_called()
+            login.assert_not_called()
+
     def test_api_environment_removed(self):
         with patch.dict(task.os.environ, {'OPENAI_API_KEY': 'test', 'OPENAI_BASE_URL': 'test',
                                          'CODEX_API_KEY': 'test', 'CODEX_ACCESS_TOKEN': 'test'}):
@@ -44,13 +81,13 @@ class SubscriptionTests(unittest.TestCase):
                     patch.object(task.dt, 'datetime') as clock:
                 clock.now.return_value = fixed_now
                 with self.assertRaises(RuntimeError):
-                    task.produce()
+                    task.produce(draft_only=True)
                 status = json.loads((Path(folder) / '2026-11-11/status.json').read_text())
                 self.assertEqual(status['state'], 'failed')
                 self.assertEqual(status['stage'], 'generate')
                 self.assertFalse(any('publish.sh' in str(c) for c in commands.call_args_list))
                 commands.reset_mock()
-                task.produce()
+                task.produce(draft_only=True)
                 commands.assert_not_called()
 
     def test_preflight_network_failure_is_retried_without_model_calls(self):
@@ -64,7 +101,7 @@ class SubscriptionTests(unittest.TestCase):
                 for second in (0, 1):
                     clock.now.return_value = fixed_now.replace(second=second)
                     with self.assertRaises(RuntimeError):
-                        task.produce()
+                        task.produce(draft_only=True)
                 self.assertEqual(commands.call_count, 2)
                 model.assert_not_called()
                 status = json.loads((Path(folder) / '2026-11-12/status.json').read_text())

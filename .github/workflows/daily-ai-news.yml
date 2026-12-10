@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: Legacy input; generation now runs locally with ChatGPT subscription
+        description: Legacy input retained for previous callers
         type: boolean
         default: false
 
@@ -15,8 +15,8 @@ jobs:
   subscription-migration-notice:
     runs-on: ubuntu-latest
     steps:
-      - name: Report local subscription scheduler
+      - name: Report maintainers’ publication process
         run: |
-          echo 'Generation has moved to the local Mac scheduler using Codex ChatGPT login.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'The legacy workflow is a notice. Maintainers review every issue before publication.' >> "$GITHUB_STEP_SUMMARY"
           echo 'This workflow makes no model or API calls. GitHub Pages still deploys on push.' >> "$GITHUB_STEP_SUMMARY"
-          echo 'Run python3 scripts/subscription_daily.py --status on the Mac to inspect production.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'See README.md for the current production and publication process.' >> "$GITHUB_STEP_SUMMARY"

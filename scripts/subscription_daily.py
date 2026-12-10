@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Local, subscription-only briefing production. Never falls back to API auth."""
+"""Legacy subscription-based draft and status tools."""
 import argparse
 import datetime as dt
 import fcntl
 import json
 import os
 from pathlib import Path
-import plistlib
 import shutil
 import subprocess
 import sys
@@ -14,9 +13,9 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = Path.home() / 'Library/Application Support/daily-ai-news'
-LABEL = 'com.wangyuan.daily-ai-news.subscription'
 REMOTE = 'https://github.com/junyanwang77/daily-ai-news.git'
 TZ = ZoneInfo('Asia/Shanghai')
+PUBLISH_RETIRED = '旧发布入口已停用。正式出刊请按维护者的发版流程执行。'
 
 
 class SourceVerificationError(RuntimeError):
@@ -55,30 +54,7 @@ def save_status(path, **values):
 
 
 def install():
-    require_chatgpt()
-    STATE.mkdir(parents=True, exist_ok=True, mode=0o700)
-    agent = Path.home() / 'Library/LaunchAgents' / f'{LABEL}.plist'
-    agent.parent.mkdir(parents=True, exist_ok=True)
-    bins = [str(Path(shutil.which(name)).parent) for name in ('codex', 'node', 'git')]
-    task_path = ':'.join(dict.fromkeys(bins + ['/opt/homebrew/bin', '/usr/bin', '/bin', '/usr/sbin', '/sbin']))
-    config = {
-        'Label': LABEL,
-        'ProgramArguments': [sys.executable, str(Path(__file__).resolve())],
-        'WorkingDirectory': str(ROOT),
-        'EnvironmentVariables': {'PATH': task_path, 'TZ': 'Asia/Shanghai'},
-        'RunAtLoad': True,
-        'StartInterval': 900,
-        'StartCalendarInterval': {'Hour': 8, 'Minute': 40},
-        'StandardOutPath': str(STATE / 'scheduler.log'),
-        'StandardErrorPath': str(STATE / 'scheduler-error.log'),
-        'ProcessType': 'Background',
-    }
-    with agent.open('wb') as output:
-        plistlib.dump(config, output)
-    domain = f'gui/{os.getuid()}'
-    subprocess.run(['launchctl', 'bootout', f'{domain}/{LABEL}'], capture_output=True)
-    run(['launchctl', 'bootstrap', domain, str(agent)])
-    print(f'已安装：{agent}；北京时间08:40，登录/唤醒后每15分钟检查补跑。')
+    raise RuntimeError(PUBLISH_RETIRED)
 
 
 def assert_outputs(work, date):
@@ -107,6 +83,8 @@ def model_step(work, date, stage, folder, log_name=None):
 
 
 def produce(retry=False, draft_only=False, resume_review=False):
+    if not draft_only:
+        raise RuntimeError(PUBLISH_RETIRED)
     now = dt.datetime.now(TZ)
     date = now.date().isoformat()
     if (now.hour, now.minute) < (8, 40):
@@ -179,16 +157,7 @@ def produce(retry=False, draft_only=False, resume_review=False):
                     run([sys.executable, 'make_html.py', date], cwd=work)
                     assert_outputs(work, date)
                 shutil.copy2(work / f'daily-ai-briefing-{date}.md', folder / f'{stage}.md')
-            if draft_only:
-                save_status(status_path, date=date, state='validated_draft', logs=str(folder))
-                return
-            stage = 'publish'
-            save_status(status_path, date=date, state='running', stage=stage, logs=str(folder))
-            run(['git', 'config', 'user.name', 'daily-ai-news-bot'], cwd=work)
-            run(['git', 'config', 'user.email', 'actions@users.noreply.github.com'], cwd=work)
-            run(['bash', './publish.sh', date], cwd=work, timeout=180)
-            commit = run(['git', 'rev-parse', 'HEAD'], cwd=work, capture=True).stdout.strip()
-            save_status(status_path, date=date, state='published', commit=commit, logs=str(folder))
+            save_status(status_path, date=date, state='validated_draft', logs=str(folder))
         except Exception as error:
             (folder / 'failure.txt').write_text(f'{stage}: {error}\n')
             save_status(status_path, date=date, state='failed', stage=stage,
@@ -206,7 +175,7 @@ def main():
     parser.add_argument('--resume-review', action='store_true', help='Review the saved draft after a failed review; never regenerate')
     args = parser.parse_args()
     if args.install:
-        install()
+        parser.error(PUBLISH_RETIRED)
     elif args.status:
         paths = sorted(STATE.glob('*/status.json'))[-7:]
         for path in paths:
@@ -220,6 +189,8 @@ def main():
         require_chatgpt()
         print('OK: ChatGPT 登录；运行时强制订阅身份，移除 API 环境变量，不做 API 回退。')
     else:
+        if not args.draft_only:
+            parser.error(PUBLISH_RETIRED)
         produce(retry=args.retry, draft_only=args.draft_only, resume_review=args.resume_review)
 
 
