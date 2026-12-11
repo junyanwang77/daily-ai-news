@@ -2,8 +2,8 @@
 
 面向中文读者的 AI 新闻简报，覆盖过去 24 小时的重要动态，提供手机端阅读和历史归档。
 
-- [在线阅读](https://junyanwang77.github.io/daily-ai-news/)
-- [往期归档](https://junyanwang77.github.io/daily-ai-news/archive.html)
+- [在线阅读](https://news.junyanwang77.com/)
+- [往期归档](https://news.junyanwang77.com/archive.html)
 
 ## 生产与发布
 
