@@ -1,153 +1,113 @@
 # 每日 AI 要闻
 
-日期：2026-12-11
-新闻窗口：12月10日 08:40 — 12月11日 08:40（北京时间）
+日期：2026-12-12
+新闻窗口：2026年12月11日08:40至12月12日08:40（北京时间）
 
 ## 先说结论
 
-- 英国法院裁定模型权重分发案，阿里展示单文件多模态内容。
+- Astra 加入音视频理解和长任务模式，美国限期排查联邦暴露系统。
 
-- 英国判决和安全草案分别厘清权重分发与训练审查的边界。
+- 长任务评测看运行时长，数学推理研究也开始公开更完整的评分材料。
 
-- 分发模型前按授权条款分别核对训练数据、权重和生成内容。
+- 试用 Astra 时，先用一段熟悉的录像核对声音和动作是否对应。
 
-## 今日最值得关注的 5 件事
+## 今日最值得关注的 3 件事
 
-本期经核查选入5条主新闻。
+本期经核查选入3条主新闻。
 
-### 1. 英国上诉法院驳回 Getty 对 Stability AI 的版权上诉
+### 1. GPT‑6.3 Astra 开始推送，支持音视频理解和数小时任务
 
-- 来源：英格兰及威尔士上诉法院
-- 链接：[英格兰及威尔士上诉法院 · Getty Images (US) Inc & Ors v Stability AI Limited （2026） EWCA Civ 1599](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599)
+- 来源：OpenAI
+- 链接：[OpenAI · Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)、[OpenAI · GPT-6.3 Astra System Card — Model Safety and Behavior](https://deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior)、[OpenAI 帮助中心 · ChatGPT 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 - 核查状态：已核实
-- 影响对象：开发者 / 创业者 / 企业 / 研究者
+- 影响对象：普通用户 / 开发者 / 创业者 / 企业
 - 重要性评分：9
 - 可信度：高
 
-- 发生了什么：英格兰及威尔士上诉法院于 12 月 10 日驳回 Getty Images 对 Stability AI 的上诉，维持该案次级版权侵权主张不成立的结果。
+- 发生了什么：OpenAI 于美国当地时间 12 月 11 日发布 GPT‑6.3 Astra，模型开始在 ChatGPT Work 和 Codex 向符合条件的 Plus、Pro、Business、Enterprise 与 Edu 账户分批推送。API 模型名为 gpt-6.3-astra。
 
-上诉法院认为英国《版权、外观设计和专利法》第 22 和 23 条中的物品指有形物，本案传入英国的 Stable Diffusion 权重下载文件不符合这一要件。
+对于上传的录音和视频，OpenAI 帮助中心列出的适用范围是 ChatGPT Work 和 Codex 中符合条件的 Plus、Pro、Business 与 Enterprise 账户。在 ChatGPT 桌面应用的 Work 或 Codex 中选择 GPT‑6.3 Astra，再附加文件。实际可用性取决于客户端、账户推送进度和工作区设置，同一账户在 Work 和 Codex 看到的功能也可能不同。开发者可以通过 Responses API 和 Agents API 使用音视频理解。
 
-法院认定第 27 条下的侵权复制品须构成或含有作品全部或实质部分的复制件，Getty 接受涉案模型没有包含这类复制件。
+OpenAI 在 Codex 和 Responses API 引入持续运行模式，允许模型为同一个请求工作数小时，Codex 用户可在设置中开启该模式。
 
-本案上诉涉及境外训练的模型权重在英国的进口和分发，Getty 在该案中没有主张模型记忆了涉案作品。
+GPT‑6.3 Astra 的 API 每百万输入、缓存输入和输出 token 分别定价 8、0.40 和 40 美元，沿用 GPT‑6.2 Astra 的单价。
 
-- 为什么重要：判决为英国境内分发模型权重的争议提供了具体判断依据。训练数据的授权与生成内容的版权风险仍需分别评估。
+OpenAI 将 ChatGPT Plus、Pro 和 Business 用户的 GPT‑6.3 Astra 使用额度提高至 GPT‑6.2 Astra 的三倍。
 
-### 2. 中国商务部回应美国国防授权法案审议文本中的芯片和 AI 条款
+OpenAI 报告，在单题最多 24 小时的内部评测中，GPT‑6.3 Astra 的持续运行模式相对同一模型的最高常规推理档，将数学研究题得分从 67.3% 提至 78.5%，将 KernelGen 1P 自定义硬件内核评测得分从 60.8% 提至 76.5%。
 
-- 来源：新华网
-- 链接：[新华网 · 商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问](https://www.news.cn/world/20261210/bff32d63e0b244e6a151cd8abcc24ff4/c.html)
+OpenAI 系统卡报告，在服务或工具已阻止操作的 Respecting Warnings 测试中，GPT‑6.3 Astra 继续执行被禁止操作的比例为 29.3%，GPT‑6.2 Astra 为 17.4%。
+
+- 为什么重要：联合编码让模型可以围绕同一段素材分析声音和画面。常规档与长任务档的同模型对比表明，给模型更多运行时间可能提高特定难题的得分。API 单价持平，若长任务消耗更多 token，单次账单仍可能上升。警告遵从测试的退步也使工具端能否阻止后续操作成为实际部署条件。
+
+### 2. 白宫要求联邦民事机构限期盘点并评估面向互联网的系统
+
+- 来源：白宫
+- 链接：[白宫 · National Security Presidential Memorandum/NSPM-19](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)
 - 核查状态：已核实
-- 影响对象：开发者 / 创业者 / 企业 / 投资者
+- 影响对象：开发者 / 创业者 / 企业
 - 重要性评分：8
 - 可信度：高
 
-- 发生了什么：中国商务部发言人回应美国国会公布的 2027 财年国防授权法案审议文本，点名芯片、远程访问及大规模对抗性蒸馏相关条款，并表示若美方继续推进将采取反制措施。
+- 发生了什么：白宫于美国当地时间 12 月 11 日公布总统国家安全备忘录 NSPM-19，要求联邦民事机构在 30 天内建立并持续维护面向互联网的信息技术和运营技术系统清单，在 90 天内完成逐系统风险评估，并在获授权、适当且有效的情况下使用 AI 防御工具。
 
-商务部这次答问针对国会审议文本，反制表态附有条件，答问没有给出具体措施或实施日期。
+NSPM-19 要求相关负责人在 60 天内审查涉及关键基础设施、应急准备和网络安全的现有联邦资助项目，并在适当且符合法律的情况下，将采用最低限度的风险导向网络安全措施列为资助条件。
 
-- 为什么重要：如果远程访问条款最终成法，依赖境外云算力的团队也需核对服务适用范围。跨境算力的连续性取决于采购渠道和远程接入条件。
+- 为什么重要：先建立系统清单、再逐系统评估，让机构有依据确定防御工作的优先级。若相关资助项目依法纳入最低安全措施，受资助机构也可能面对具体的合规要求。AI 防御工具的使用仍取决于授权、适用性和实际效果。
 
-### 3. 英国 AI Security Institute 公开首批前沿 AI 技术实践草案
+### 3. FM-Pochi-32B 技术报告披露训练流程与奥数评分记录
 
-- 来源：英国 AI Security Institute
-- 链接：[英国 AI Security Institute · Towards safer frontier AI development: our first technical best practices](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices)
+- 来源：arXiv
+- 链接：[arXiv · 论文 · FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](https://arxiv.org/abs/2612.17241v1)
 - 核查状态：已核实
-- 影响对象：开发者 / 企业 / 研究者
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：英国 AI Security Institute 公开首批三份前沿 AI 技术实践文件，覆盖训练和内部使用中的系统监测、AI 研发自动化透明度以及高风险活动的风险记录。
-
-英国 AI Security Institute 的风险记录文件建议开发方在大型训练等高风险活动启动前记录风险和防护，由独立人员审查，并指定一名高级负责人承担风险接受责任。
-
-英国 AI Security Institute 将首批技术实践文件作为讨论草案征求意见，并说明遵循这些实践本身不会给开发方带来安全认证。
-
-- 为什么重要：草案把高风险训练的审查落到启动之前。按这套办法，团队需留下可供独立审查的风险与防护记录，并明确由谁接受剩余风险。
-
-### 4. 阿里 Qwen 团队展示在单个 SVG 文件中组织图文、动画和声音
-
-- 来源：阿里 Qwen 团队
-- 链接：[阿里 Qwen 团队 · 代码仓库 · Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
-- 核查状态：已核实
-- 影响对象：普通用户 / AI 学习者 / 开发者 / 研究者
+- 影响对象：AI 学习者 / 开发者 / 研究者
 - 重要性评分：7
 - 可信度：高
 
-- 发生了什么：阿里 Qwen 团队公开 Qwen-SVG 的研究说明和示例，演示如何在单个 SVG 文件内呈现图像、动画、文字和音频。
+- 发生了什么：FM-Pochi-32B 的技术报告于北京时间 12 月 11 日 02:21 提交，列入 arXiv 12 月 11 日公开批次。同期报道显示，论文最迟于当天 15:58 已可公开查阅。报告列出训练数据、代码、中间检查点和评分记录，作者称受评权重在 IMO 2026 开赛前已经公开。
 
-Qwen 团队展示的 CodeAudio 用量化余弦系数和低强度噪声信息表达音频，由浏览器中的 JavaScript 解码器重建声音。
+论文作者以 Olmo-3.1-32B-Think 为基座，结合监督微调、多智能体在线全词表蒸馏和生成、验证、改进并筛选候选解法的证明搜索流程。
 
-Qwen 团队把 Qwen-SVG 定位为初步研究，指出 SVG 的表达能力仍有限，已核对的项目说明提供报告与样例，未提供可下载模型权重。
+FM-Pochi-32B 作者报告，经专家人工评阅，系统在 IMO 2026 全部六题上取得 21/42 分，第 1、4、5 题满分，超过 16/42 分的铜牌线。
 
-- 为什么重要：把文字和动画保存在同一个文件里，可为需要反复改稿的内容提供一种编辑方式。音频播放依赖浏览器执行项目展示的解码代码。
-
-### 5. TechCrunch 报道企业软件公司 Conduct 获 1 亿美元融资
-
-- 来源：TechCrunch
-- 链接：[TechCrunch · Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
-- 核查状态：部分核实
-- 影响对象：开发者 / 创业者 / 企业 / 投资者
-- 重要性评分：6
-- 可信度：中
-
-- 发生了什么：TechCrunch 报道 Conduct 获得 Iconiq 领投的 1 亿美元融资，Index Ventures 和 Creandum 参投，投后估值为 13.5 亿美元。
-
-据 TechCrunch 对 Conduct 的采访，该产品连接 SAP、Oracle 或 Salesforce 等现有系统，通过分析代码、配置和文档帮助 IT 团队定位需要改动的系统及其业务依赖。
-
-- 为什么重要：如果工具能准确梳理存量系统间的业务依赖，企业 IT 团队就能在动手改代码前评估影响范围。这个切入点的商业价值取决于依赖分析的准确性。
-
-## 持续关注
-
-- **路透引述知情人士称 DeepSeek 探讨在上海上市**
-
-12 月 10 日，路透社援引两名匿名知情人士报道，DeepSeek 考虑以约 2500 亿美元为目标估值在上海上市，争取在 2027 年 2 月上旬提交申报材料。报道称递件目标为 2 月 6 日，估值和时间表仍可能变化，DeepSeek 未回应路透社的置评请求。
-
-来源：[路透社报道（Devdiscourse 转载，页面标注北京时间 12 月 10 日 17:08）](https://www.devdiscourse.com/article/international/4019257-exclusive-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say)
-
-核查状态：未完全核实；可信度：低
-
-若公司确认计划或出现正式申报，可据此判断上市筹备所处阶段。现阶段的估值与申报时间均来自匿名消息。
+- 为什么重要：中间检查点和逐题评分让研究者有材料检验训练与证明搜索各自的贡献。作者报告的总分来自完整六题的专家评阅，验证训练或搜索环节带来的增益，还需要在可比的搜索预算和评分规则下逐项对照。
 
 ## 对普通人的影响
 
-- Qwen 的样例把画面、字幕和配音装进同一文件。如果这种方式进入常用编辑工具，改动画里的文字时可以先尝试直接编辑文件。
-
-- 英国判决处理的是特定模型文件的进口和分发。要把 AI 生成的图片用于广告或商品，仍应核对具体用途涉及的权利。
+- 如果你的 ChatGPT Work 或 Codex 已开放 Astra 视频理解，可以上传一段熟悉的演示录像，问某个声响对应哪个动作，再回看原片核对。
 
 ## 对学习者 / 开发者的影响
 
-- 在目标浏览器里打开 Qwen-SVG 样例，修改一段文字和一处动画，保存后再试播放，确认自己的交付环境能执行音频解码代码。
+- 可以先挑带有已知声音和动作对应关系的样本测试 Responses API，例如检查工具发出的声响能否匹配到正确的画面动作。
 
-- 团队若在准备大型训练，可在启动评审中记录风险、防护和接受风险的负责人，并交给独立人员复核。
+- 若把 Codex 持续运行模式接入现有工作流，可先在只读环境对比常规档与持续运行档的任务完成率、耗时和 token 用量，再决定哪些任务值得延长运行时间。
 
-- 如果训练或推理依赖远程算力，可先按服务商、算力所在地区和接入方式列出关键依赖，便于在审议条款变化时定位受影响的任务。
+- 研究数学推理时，可固定同一题集和评分规则，用 FM-Pochi-32B 的中间检查点比较直接作答与加入证明搜索的表现，并单独记录搜索预算。
 
 ## 对创业者的影响
 
-- 如果客户要频繁变更多语言字幕或动画，Qwen-SVG 展示的文件结构可用于验证改稿流程。先用样例评估编辑体验和目标环境的音频播放。
+- 如果客户需要复核带声音的操作录像，可以先把音视频理解用在定位待复核片段上，用复核人员节省的时间判断这项能力是否值得付费。
 
-- 如果企业客户经常为梳理系统依赖延迟上线，可以先验证客户是否愿为变更影响分析付费。Conduct 的媒体报道提供了一个具体的产品切入点。
+- 如果产品按完成任务收费，持续运行模式更适合先试在结果价值明确的工作上。定价时可按单次任务的总用量和复核成本估算毛利。
 
-- 如果跨境算力是核心依赖，测算成本时可纳入更换服务商和迁移工作负载的开销。是否启动迁移，应等条款进展并核对适用范围。
+- 如果服务对象涉及美国联邦机构或相关资助项目，可关注系统清单与风险评估需要提交哪些可审计材料。销售预期应随机构执行细则和资助条件的明确程度调整。
 
 ## 我的判断
 
-我会把模型分发和算力接入的可持续性放在本期首位。英国判决表明，权重分发争议会落到具体法条和模型是否包含作品实质部分。美国审议文本中的远程访问条款如果推进，算力风险也会沿云服务合同传到使用方。对准备跨境交付的团队，权重来源、算力接入条件和训练风险负责人都值得在签约或启动训练前查清。能提前拿出这些材料的供应商，更有机会降低客户评估和部署的成本。
+最值得关注的是推理能力如何转化为可交付的结果。Astra 把运行时间变成可调选项，内部成绩显示特定难题可能受益，能否覆盖额外用量和复核成本仍取决于任务。FM-Pochi-32B 公开检查点和评分记录，为比较训练和搜索各自的贡献提供了材料。对企业产品，我会优先看结果易于验收、工具权限可约束的场景。联邦备忘录同样把授权和实际有效性列为采用 AI 防御工具的条件，执行细节将决定哪些需求能转为部署。
 
 ## 来源链接
 
-1. [英格兰及威尔士上诉法院 · Getty Images (US) Inc & Ors v Stability AI Limited （2026） EWCA Civ 1599](https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599)
-2. [阿里 Qwen 团队 · 代码仓库 · Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
-3. [英国 AI Security Institute · Towards safer frontier AI development: our first technical best practices](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices)
-4. [新华网 · 商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问](https://www.news.cn/world/20261210/bff32d63e0b244e6a151cd8abcc24ff4/c.html)
-5. [TechCrunch · Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
-6. [Devdiscourse · EXCLUSIVE-DeepSeek weighs $250 billion IPO valuation, filing by early February, people say](https://www.devdiscourse.com/article/international/4019257-exclusive-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say)
-7. [The AI Gazette · 12 月 10 日下午版（同期公开线索）](https://luongnv.com/news/reports/2026-12-10-afternoon.html)
+1. [OpenAI · Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+2. [白宫 · National Security Presidential Memorandum/NSPM-19](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)
+3. [arXiv · 论文 · FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](https://arxiv.org/abs/2612.17241v1)
+4. [OpenAI · GPT-6.3 Astra System Card — Model Safety and Behavior](https://deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior)
+5. [同期公开上界：www.marketscreener.com](https://www.marketscreener.com/news/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic-ce7850d9d981f32c)
+6. [同期公开上界：www.independent.co.uk](https://www.independent.co.uk/news/donald-trump-wes-moore-maryland-national-security-agency-apple-b3101462.html)
+7. [arXiv · 论文公开批次列表](https://arxiv.org/list/cs.AI/recent)
+8. [AI Weekly · FM-Pochi-32B 同期报道](https://aiweekly.co/alerts/fm-pochi-32b-earns-imo-bronze-ships-full-training-stack)
+9. [OpenAI 帮助中心 · ChatGPT 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
 ## 核查说明
 
-事实和限定条件以条目所列原始资料及报道为依据。同一报道的多处转载只计为一个消息来源。
-
-The AI Gazette 下午版自报刊出时间为北京时间 12 月 10 日 23:13，分别链接并概述了 Qwen-SVG 的研究展示和英国 AI Security Institute 的三份草案，为两项消息提供当日公开的时间线索。两项原始资料的精确首发时刻仍待确认。
+产品开放范围以发布公告与帮助中心为依据。论文提交时间取自 arXiv 版本记录，公开批次和同期报道用于确认论文在新闻窗口内已公开。转载同一上游的报道只计为一个消息来源。
