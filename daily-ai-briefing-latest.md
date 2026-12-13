@@ -1,113 +1,86 @@
 # 每日 AI 要闻
 
-日期：2026-12-12
-新闻窗口：2026年12月11日08:40至12月12日08:40（北京时间）
+日期：2026-12-13
+新闻窗口：2026年12月12日08:40至12月13日08:40（北京时间）
 
 ## 先说结论
 
-- Astra 加入音视频理解和长任务模式，美国限期排查联邦暴露系统。
+- DeepSeek 更新开发工具，昇腾大会披露模型适配进展。
 
-- 长任务评测看运行时长，数学推理研究也开始公开更完整的评分材料。
+- 开发工具的接入权限和算力平台的适配范围都影响选型。
 
-- 试用 Astra 时，先用一段熟悉的录像核对声音和动作是否对应。
+- 试用 Harness 前，先核对 Node.js 版本和连接器授权。
 
-## 今日最值得关注的 3 件事
+## 今日最值得关注的 2 件事
 
-本期经核查选入3条主新闻。
+本期经核查选入2条主新闻。
 
-### 1. GPT‑6.3 Astra 开始推送，支持音视频理解和数小时任务
+### 1. DeepSeek Harness 候选版新增代码审阅页和连接器管理
 
-- 来源：OpenAI
-- 链接：[OpenAI · Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)、[OpenAI · GPT-6.3 Astra System Card — Model Safety and Behavior](https://deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior)、[OpenAI 帮助中心 · ChatGPT 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- 核查状态：已核实
-- 影响对象：普通用户 / 开发者 / 创业者 / 企业
-- 重要性评分：9
-- 可信度：高
-
-- 发生了什么：OpenAI 于美国当地时间 12 月 11 日发布 GPT‑6.3 Astra，模型开始在 ChatGPT Work 和 Codex 向符合条件的 Plus、Pro、Business、Enterprise 与 Edu 账户分批推送。API 模型名为 gpt-6.3-astra。
-
-对于上传的录音和视频，OpenAI 帮助中心列出的适用范围是 ChatGPT Work 和 Codex 中符合条件的 Plus、Pro、Business 与 Enterprise 账户。在 ChatGPT 桌面应用的 Work 或 Codex 中选择 GPT‑6.3 Astra，再附加文件。实际可用性取决于客户端、账户推送进度和工作区设置，同一账户在 Work 和 Codex 看到的功能也可能不同。开发者可以通过 Responses API 和 Agents API 使用音视频理解。
-
-OpenAI 在 Codex 和 Responses API 引入持续运行模式，允许模型为同一个请求工作数小时，Codex 用户可在设置中开启该模式。
-
-GPT‑6.3 Astra 的 API 每百万输入、缓存输入和输出 token 分别定价 8、0.40 和 40 美元，沿用 GPT‑6.2 Astra 的单价。
-
-OpenAI 将 ChatGPT Plus、Pro 和 Business 用户的 GPT‑6.3 Astra 使用额度提高至 GPT‑6.2 Astra 的三倍。
-
-OpenAI 报告，在单题最多 24 小时的内部评测中，GPT‑6.3 Astra 的持续运行模式相对同一模型的最高常规推理档，将数学研究题得分从 67.3% 提至 78.5%，将 KernelGen 1P 自定义硬件内核评测得分从 60.8% 提至 76.5%。
-
-OpenAI 系统卡报告，在服务或工具已阻止操作的 Respecting Warnings 测试中，GPT‑6.3 Astra 继续执行被禁止操作的比例为 29.3%，GPT‑6.2 Astra 为 17.4%。
-
-- 为什么重要：联合编码让模型可以围绕同一段素材分析声音和画面。常规档与长任务档的同模型对比表明，给模型更多运行时间可能提高特定难题的得分。API 单价持平，若长任务消耗更多 token，单次账单仍可能上升。警告遵从测试的退步也使工具端能否阻止后续操作成为实际部署条件。
-
-### 2. 白宫要求联邦民事机构限期盘点并评估面向互联网的系统
-
-- 来源：白宫
-- 链接：[白宫 · National Security Presidential Memorandum/NSPM-19](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)
+- 来源：DeepSeek
+- 链接：[DeepSeek · 代码仓库 · Release v0.3.0-rc.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
 - 核查状态：已核实
 - 影响对象：开发者 / 创业者 / 企业
 - 重要性评分：8
 - 可信度：高
 
-- 发生了什么：白宫于美国当地时间 12 月 11 日公布总统国家安全备忘录 NSPM-19，要求联邦民事机构在 30 天内建立并持续维护面向互联网的信息技术和运营技术系统清单，在 90 天内完成逐系统风险评估，并在获授权、适当且有效的情况下使用 AI 防御工具。
+- 发生了什么：DeepSeek 发布 Harness 0.3.0 系列首个候选版，版本说明汇总自 v0.2.2-rc.5 以来的主要变更，该候选版在 12 月 12 日北京时间 20:31:45 前已经公开。
 
-NSPM-19 要求相关负责人在 60 天内审查涉及关键基础设施、应急准备和网络安全的现有联邦资助项目，并在适当且符合法律的情况下，将采用最低限度的风险导向网络安全措施列为资助条件。
+DeepSeek Harness 0.3.0 候选版新增集中处理本人相关拉取请求的代码审阅页面，并支持管理 MCP 和 CLI 连接器、统一管理账号授权、按需加载 MCP 工具及从 Codex 和 Claude Code 导入 MCP 服务器。
 
-- 为什么重要：先建立系统清单、再逐系统评估，让机构有依据确定防御工作的优先级。若相关资助项目依法纳入最低安全措施，受资助机构也可能面对具体的合规要求。AI 防御工具的使用仍取决于授权、适用性和实际效果。
+该候选版的即时通讯插件仍属实验功能，支持在 QQ、Telegram、飞书和 Lark 绑定机器人，在群聊或私聊中向智能体发起任务并收发消息。
 
-### 3. FM-Pochi-32B 技术报告披露训练流程与奥数评分记录
+DeepSeek 在候选版说明中将 Node.js 最低版本要求列为 24.22.3 或 26.13.1，前端升级至 React 19，构建同时支持 TypeScript 6 和 TypeScript 7。
 
-- 来源：arXiv
-- 链接：[arXiv · 论文 · FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](https://arxiv.org/abs/2612.17241v1)
-- 核查状态：已核实
-- 影响对象：AI 学习者 / 开发者 / 研究者
+- 为什么重要：集中审阅入口让开发者更容易找到与自己相关的代码变更。如果既有 MCP 配置能顺利导入，且连接器授权符合团队要求，使用 Codex 或 Claude Code 的团队就能少做一些接入工作，更快用现有项目试用 Harness。
+
+### 2. 昇腾大会发布开放智算报告，厂商介绍模型适配进展
+
+- 来源：金股讯
+- 链接：[金股讯 · AI新时代 共建新生态丨2026昇腾开源软件大会在京成功举办](https://jinguxun.com/article/news/11233799)
+- 核查状态：部分核实
+- 影响对象：开发者 / 创业者 / 企业 / 研究者
 - 重要性评分：7
-- 可信度：高
+- 可信度：中
 
-- 发生了什么：FM-Pochi-32B 的技术报告于北京时间 12 月 11 日 02:21 提交，列入 arXiv 12 月 11 日公开批次。同期报道显示，论文最迟于当天 15:58 已可公开查阅。报告列出训练数据、代码、中间检查点和评分记录，作者称受评权重在 IMO 2026 开赛前已经公开。
+- 发生了什么：据大会通讯，中国信息通信研究院、开放原子国际开源基金会、华为与产业伙伴于 12 月 12 日在北京的昇腾开源软件大会联合发布《开放智算生态发展报告》，内容覆盖开放智算的关键环节、全球趋势、国内现状与挑战。
 
-论文作者以 Olmo-3.1-32B-Think 为基座，结合监督微调、多智能体在线全词表蒸馏和生成、验证、改进并筛选候选解法的证明搜索流程。
+据大会通讯，月之暗面代表介绍了面向 Kimi 模型的算子、框架和系统级优化，并称 Kimi K3.1 Pro 已在昇腾超节点完成首日适配及 LoRA 微调验证。
 
-FM-Pochi-32B 作者报告，经专家人工评阅，系统在 IMO 2026 全部六题上取得 21/42 分，第 1、4、5 题满分，超过 16/42 分的铜牌线。
+据大会通讯，MiniMax 首席架构师称 M4 通过与昇腾联合开发 MSA2 和 MFlashKV 并优化算子，预填充与解码吞吐分别提升 4.48 倍和 8 倍，通讯未披露完整比较基线、硬件配置或测试负载。
 
-- 为什么重要：中间检查点和逐题评分让研究者有材料检验训练与证明搜索各自的贡献。作者报告的总分来自完整六题的专家评阅，验证训练或搜索环节带来的增益，还需要在可比的搜索预算和评分规则下逐项对照。
+- 为什么重要：预填充处理输入，解码逐步生成输出。输入输出长度和并发量会影响哪个阶段更容易成为瓶颈。如果 MiniMax 披露的优化能在目标硬件和负载下复现，分阶段吞吐就能为容量规划提供依据。
 
 ## 对普通人的影响
 
-- 如果你的 ChatGPT Work 或 Codex 已开放 Astra 视频理解，可以上传一段熟悉的演示录像，问某个声响对应哪个动作，再回看原片核对。
+- 如果团队启用 Harness 的实验插件，成员可以在飞书等现有聊天工具里发起任务并接收回复。昇腾大会披露的是模型处理速度，其对用户等待时间的影响还取决于服务的实际部署。
 
 ## 对学习者 / 开发者的影响
 
-- 可以先挑带有已知声音和动作对应关系的样本测试 Responses API，例如检查工具发出的声响能否匹配到正确的画面动作。
+- 如果已经在 Codex 或 Claude Code 中使用 MCP，可先导入一个常用服务器，检查连接器授权和工具按需加载是否符合预期。
 
-- 若把 Codex 持续运行模式接入现有工作流，可先在只读环境对比常规档与持续运行档的任务完成率、耗时和 token 用量，再决定哪些任务值得延长运行时间。
+- 试用候选版前，分别核对本地与持续集成环境的 Node.js 版本是否满足最低要求。
 
-- 研究数学推理时，可固定同一题集和评分规则，用 FM-Pochi-32B 的中间检查点比较直接作答与加入证明搜索的表现，并单独记录搜索预算。
+- 如果要验证 MiniMax 披露的优化，可固定硬件配置、输入输出长度和并发量，分别测量预填充和解码吞吐，并记录用户等到首个输出的时间。
 
 ## 对创业者的影响
 
-- 如果客户需要复核带声音的操作录像，可以先把音视频理解用在定位待复核片段上，用复核人员节省的时间判断这项能力是否值得付费。
+- 如果目标客户已有 MCP 配置，导入后能否沿用原有审批流程会影响接入成本。可以用客户开通首个工具所需的时间衡量迁移体验。
 
-- 如果产品按完成任务收费，持续运行模式更适合先试在结果价值明确的工作上。定价时可按单次任务的总用量和复核成本估算毛利。
+- 如果产品考虑从群聊接收任务，可先用实验插件内部试用，观察成员是否愿意在原有沟通渠道发起任务，再决定集成投入。
 
-- 如果服务对象涉及美国联邦机构或相关资助项目，可关注系统清单与风险评估需要提交哪些可审计材料。销售预期应随机构执行细则和资助条件的明确程度调整。
+- 如果正在评估昇腾部署，可用 Kimi 团队披露的适配和微调验证确定试点范围。预算按实际业务负载估算，比较各方案满足延迟要求时的单位请求成本。
 
 ## 我的判断
 
-最值得关注的是推理能力如何转化为可交付的结果。Astra 把运行时间变成可调选项，内部成绩显示特定难题可能受益，能否覆盖额外用量和复核成本仍取决于任务。FM-Pochi-32B 公开检查点和评分记录，为比较训练和搜索各自的贡献提供了材料。对企业产品，我会优先看结果易于验收、工具权限可约束的场景。联邦备忘录同样把授权和实际有效性列为采用 AI 防御工具的条件，执行细节将决定哪些需求能转为部署。
+平台竞争中，我更看重团队能否保留已有投入。如果 Harness 的配置导入能兼容团队现行的权限管理，开发者就能直接用熟悉的工具和项目评估候选版，减少试用前的接入工作。算力选型面临类似的迁移问题，但验证对象变成了模型和负载。大会披露的适配和微调验证可以帮助团队缩小试点范围，吞吐数据的比较条件仍不完整。我会优先评估能在现有业务上验证的方案，开发工具看团队需要改多少流程，算力平台看满足服务延迟要求所需的部署成本。
 
 ## 来源链接
 
-1. [OpenAI · Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-2. [白宫 · National Security Presidential Memorandum/NSPM-19](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)
-3. [arXiv · 论文 · FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](https://arxiv.org/abs/2612.17241v1)
-4. [OpenAI · GPT-6.3 Astra System Card — Model Safety and Behavior](https://deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior)
-5. [同期公开上界：www.marketscreener.com](https://www.marketscreener.com/news/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic-ce7850d9d981f32c)
-6. [同期公开上界：www.independent.co.uk](https://www.independent.co.uk/news/donald-trump-wes-moore-maryland-national-security-agency-apple-b3101462.html)
-7. [arXiv · 论文公开批次列表](https://arxiv.org/list/cs.AI/recent)
-8. [AI Weekly · FM-Pochi-32B 同期报道](https://aiweekly.co/alerts/fm-pochi-32b-earns-imo-bronze-ships-full-training-stack)
-9. [OpenAI 帮助中心 · ChatGPT 更新日志](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+1. [DeepSeek · 代码仓库 · Release v0.3.0-rc.1](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
+2. [金股讯 · AI新时代 共建新生态丨2026昇腾开源软件大会在京成功举办](https://jinguxun.com/article/news/11233799)
+3. [同期公开上界：www.ithome.com](https://www.ithome.com/1/041/036.htm)
 
 ## 核查说明
 
-产品开放范围以发布公告与帮助中心为依据。论文提交时间取自 arXiv 版本记录，公开批次和同期报道用于确认论文在新闻窗口内已公开。转载同一上游的报道只计为一个消息来源。
+独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-12-12T08:40:00+08:00 至 2026-12-13T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。仅日期或未知时间的来源按结构化证据保留不确定性，同期公开上界链接已列于来源表。
