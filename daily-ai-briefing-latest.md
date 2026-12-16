@@ -1,184 +1,181 @@
 # 每日 AI 要闻
 
-日期：2026-12-15
-新闻窗口：2026年12月14日08:40至12月15日08:40（北京时间）
+日期：2026-12-16
+新闻窗口：2026年12月15日08:40至12月16日08:40（北京时间）
 
 ## 先说结论
 
-- DeepSeek 开放新版权重，OpenAI 推送桌面操作，Gemini 扩大免费试用范围。
+- Anthropic披露多智能体实验，英伟达开放决策模型权重，谷歌扩大新闻授权。
 
-- 智能体的差异已体现在可代办的任务、接入渠道和使用成本上。
+- 智能体团队的响应速度受任务能否并行、协调开销多大影响。
 
-- 试用前先核对设备、账号和额度，再挑一项日常任务验证。
+- 开发者可用同一批任务比较不同团队规模的完成时间和输出质量。
 
 ## 今日最值得关注的 5 件事
 
 本期经核查选入5条主新闻。
 
-### 1. DeepSeek 开放 V4.1 Flash 1214 权重，升级并行工具调用
+### 1. Anthropic 披露多智能体实验，总智能体工时相同时百智能体团队更快达标
 
-- 来源：DeepSeek
-- 链接：[DeepSeek · DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort](https://api-docs.deepseek.com/news/news261214/)、[DeepSeek · DeepSeek API Change Log，DeepSeek-V4.1-Flash-1214 Update](https://api-docs.deepseek.com/updates/)
+- 来源：Anthropic Institute、TechCrunch
+- 链接：[Anthropic Institute · Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)、[TechCrunch · AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
 - 核查状态：已核实
-- 影响对象：开发者 / 创业者 / 企业 / 研究者
+- 影响对象：开发者 / 企业 / 研究者
 - 重要性评分：9
 - 可信度：高
 
-- 发生了什么：DeepSeek 宣布 V4.1 Flash 1214 已在网页、App 和 API 上线，并在 Hugging Face 和 ModelScope 提供权重。
+- 发生了什么：Anthropic Institute 报告称，其最常用的内部智能体平台在 2026 年 10 月约有 4.3 万个智能体同时运行，8 月约为 3 万个，两项数字均为同一内部平台的并发统计。
 
-DeepSeek 的更新日志显示，既有 deepseek-flash 的调用方式和价格保持不变。
+Anthropic 报告称，14 项内部受控测试为 10、30 和 100 个智能体的团队分配相同的总智能体运行时间，以 100 个智能体团队最终成绩的 95% 为目标，100 个智能体的团队用时约为 10 个智能体团队的十分之一，输出 token 用量约为后者的 1.14 倍。
 
-DeepSeek 称 1214 在总输出长度相近的情况下并行调用工具，以减少等待并缩短端到端任务时间。
+- 为什么重要：这组实验以百智能体团队最终成绩的 95% 为共同目标，衡量并行执行能缩短多少等待时间。输出 token 用量和协调案例说明，团队规模还会影响资源消耗和日常请求的响应。
 
-DeepSeek 称 V4.1 Flash 由 NVIDIA 硬件与昇腾 950DT 联合训练，日志未披露两类硬件各自负责的训练阶段或算力占比。
+- 备注：Anthropic 的报告记录了一个智能体团队因内部协调事务增加而拖慢日常请求的案例。
 
-DeepSeek 报告 1214 在 Terminal-Bench 4.1 得到 61.1 分，在 OSWorld V2.1 得到 83.3 分，其编码智能体测试使用 Claude Code 框架，带星号的 OSWorld 分数对应 82 道无需联网的官方离线子集。
+### 2. 英伟达开放 Nemotron 3.5 Decision 权重，为预设选项打分
 
-DeepSeek 文档称，使用 1214 在后台读取屏幕和操作电脑需要适用的智能体框架、受支持的电脑操作后端、所需权限和明确指令。
-
-- 为什么重要：既有 API 客户可以沿用调用方式和价格，自部署团队也有了可试用的权重。如果任务包含可以同时执行的工具请求，并行调用有望缩短整项任务的等待时间。桌面操作能否落地还取决于框架、后端和权限。
-
-### 2. OpenAI 开始在 macOS 版 ChatGPT 推送 Skydive 桌面操作
-
-- 来源：OpenAI
-- 链接：[OpenAI · Meet Skydive](https://openai.com/index/meet-skydive/)
+- 来源：NVIDIA
+- 链接：[NVIDIA · NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)、[NVIDIA · 模型卡 · NVIDIA-Nemotron-3.5-Decision-8B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16)
 - 核查状态：已核实
-- 影响对象：普通用户 / 开发者 / 企业
+- 影响对象：AI 学习者 / 开发者 / 创业者 / 企业
 - 重要性评分：8
 - 可信度：高
 
-- 发生了什么：OpenAI 开始在 macOS 版 ChatGPT 推送 Skydive，用户可通过语音或文字发出指令，模型接收连续桌面画面，语音模式另以音频流输入。首批覆盖欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球 Business Premium 用户。
+- 发生了什么：英伟达发布开放权重的 Nemotron 3.5 Decision，并在 Hugging Face 的 BF16 模型卡中列出 84.9 亿总参数及 OpenMDW 1.1 许可。
 
-OpenAI 自测以既有 ChatGPT 电脑操作功能的 GPT-6.1 Terra Fast 档为同模型基线，Skydive 默认档的动作响应速度为基线的 17 倍，Fastest 档为 26 倍。公司在 OSWorld 2.1 另外报告相近准确率下任务耗时约由 11 分钟降至 2 分钟。
+Nemotron 3.5 Decision 默认读取任务证据、问题和预设候选答案，对每次读取以一次前向计算给候选答案打分，并向应用返回选项概率。
 
-OpenAI 表示首发用户可使用默认速度，Fastest 档首批仅面向 Pro 500，执行动作或收听语音均占用现有 ChatGPT 与 Codex 额度。
+Nemotron 3.5 Decision 的模型卡要求应用自行设置概率阈值并执行放行、拦截或人工复核，专用安全防护仍依赖独立的防护系统。
 
-- 为什么重要：连续桌面画面让用户可以围绕正在操作的界面直接下指令。同模型对照把动作响应和整项任务耗时分开衡量。若日常任务涉及频繁的界面操作，能否节省时间仍要结合任务完成情况和额度消耗判断。
+- 为什么重要：如果工单分流等流程能预先定义选项，团队就可以把这一步交给可自行部署的评分模型，再按业务规则处理各选项的概率。适用性取决于选项能否覆盖实际情况以及阈值设置。
 
-### 3. Oracle 季度云基础设施收入达 100 亿美元，自由现金流为负
+### 3. 《纽约时报》与 Google 扩大 AI 内容授权合作
 
-- 来源：Oracle
-- 链接：[Oracle · Oracle announces Strong Q2 Results，Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
-- 核查状态：已核实
-- 影响对象：企业 / 投资者 / 创业者
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：Oracle 披露 2027 财年第二季度 IaaS 收入为 100 亿美元，按美元和固定汇率口径均同比增长 146%。
-
-Oracle 披露当季与 Google、Meta 等客户签署合计 420 亿美元的云基础设施合同，该金额是季度签约额，当期 IaaS 已确认收入为 100 亿美元。
-
-Oracle 报告当季自由现金流为负 244 亿美元，并把这项结果与数据中心容量提前交付带来的资本开支前移联系起来。
-
-- 为什么重要：季度签约额反映客户承诺，已确认收入反映当期经营结果。Oracle 将当季现金流表现与提前交付带来的支出前移联系起来。判断扩张能否改善经营，需要继续看容量交付后收入和现金流如何变化。
-
-### 4. Gemini Agent 向四国符合条件的个人用户免费推送
-
-- 来源：Google
-- 链接：[Google · Gemini Apps release updates，2026.12.14](https://gemini.google/release-notes/?a289adb9_page=2)
-- 核查状态：已核实
-- 影响对象：普通用户 / 创业者 / 企业
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：Google 开始向美国、加拿大、澳大利亚和韩国符合语言条件的 18 岁及以上个人账号免费推送 Gemini Agent，用户可在同一对话中委托后台任务。拨打本地商户电话和使用 Google Pay 结账属于美国首发功能。
-
-- 为什么重要：符合条件的用户可以在原有对话里委托后台任务，少一步切换工具的操作。如果用户愿意反复把实际事务交给它，免费入口就有机会转化为分发优势。打电话和结账目前属于美国首发功能。
-
-### 5. 豆包手机助手团队计划下线两款机型的系统级智能体
-
-- 来源：澎湃新闻、21世纪经济报道
-- 链接：[澎湃新闻 · 豆包手机重大调整：今日22时下线系统级智能体服务](https://www.thepaper.cn/newsDetail_forward_34694303)、[21世纪经济报道 · 豆包手机助手下架智能体功能，工信部曾发相关规定](https://m.21jingji.com/article/20261214/herald/6af89de593c887b2342c46de74268aea.html)
+- 来源：TheWrap、The Washington Post
+- 链接：[TheWrap · New York Times Strikes AI Content Licensing Deal With Google](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/)、[The Washington Post · N.Y. Times strikes AI deal with Google as it fights copyright battles in court](https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/)
 - 核查状态：部分核实
-- 影响对象：普通用户 / 创业者 / 企业
-- 重要性评分：7
+- 影响对象：普通用户 / 创业者 / 企业 / 投资者
+- 重要性评分：8
 - 可信度：中
 
-- 发生了什么：据澎湃新闻和 21 世纪经济报道转述的团队公告，豆包手机助手计划于 12 月 14 日 22 时下线包括图形界面自动操作在内的系统级智能体服务，受影响机型为努比亚 M153 和努比亚 NaviX Ultra，豆包 App 和语音助手等基础功能继续可用。
+- 发生了什么：《纽约时报》宣布与 Google 扩大既有商业合作，授权内容将用于 Google 的 AI 产品和服务。Google 发言人向 TheWrap 确认双方达成协议。
 
-- 为什么重要：如果调整按计划生效，受影响用户仍能用语音助手和豆包 App，原先交给助手在界面里自动完成的步骤则需要改回手动。这也让购机时区分设备功能与持续提供的服务有了现实意义。
+据 TheWrap 引述的一名了解协议的人士，这是一份多年期协议，授权范围包括展示《纽约时报》的实时摘要和短摘录，以及用其文字内容训练 Google 的基础模型。
+
+《华盛顿邮报》报道，《纽约时报》和 Google 未披露这项新授权协议的财务条款。
+
+- 为什么重要：既有合作扩展到 AI 产品与服务，为出版商与平台建立了新的授权安排。如果报道所述用途得到确认，内容如何展示和能否用于模型训练都将成为授权谈判的具体条款。
+
+### 4. 韩国政府支持的公众 AI 服务上线，提供免订阅费入口
+
+- 来源：韩国政策简报、TJB
+- 链接：[韩国政策简报 · 구독료 없는 전국민의 AI '모두의 AI' 출시](https://www.korea.kr/multi/visualNewsView.do?newsId=148977972)、[TJB · '모두의 AI' 출시 첫날 한때 오류…KT·카카오 "접속 몰려"](https://www.tjb.co.kr/news05/bodo/view/id/107282/version/1)
+- 核查状态：已核实
+- 影响对象：普通用户 / 企业 / 创业者
+- 重要性评分：7
+- 可信度：高
+
+- 发生了什么：韩国政府支持的 모두의 AI 于 12 月 15 日韩国时间 10 时正式上线，由 SK Telecom、KT 和 Kakao 三个联合体分别提供服务，面向公众的服务入口免订阅费。
+
+三项服务的接入方式各有不同，韩国政府列出的渠道包括应用、网页、电话和电视。
+
+TJB 在上线后的测试中观察到 KT 助手一度无法生成回答、Kakao 助手部分搜索受限，并报道两项服务在韩国时间约 10 时 30 分恢复答复。
+
+- 为什么重要：电话和电视让用户多了熟悉的接入方式。首日已有媒体测到短时答复异常，入口多样性和实际答复体验都关系到公众能否把服务用起来。
+
+### 5. 美国议员提议按用电量对大型 AI 数据中心征税
+
+- 来源：Elizabeth Warren 办公室
+- 链接：[Elizabeth Warren 办公室 · Warren, Blunt Rochester, Schneider Introduce Bill to Tax AI Data Centers](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/)
+- 核查状态：已核实
+- 影响对象：企业 / 投资者 / 创业者
+- 重要性评分：7
+- 可信度：高
+
+- 发生了什么：美国参议员 Elizabeth Warren、Lisa Blunt Rochester 和众议员 Brad Schneider 提出 Tax AI Data Centers Act，拟按大型 AI 数据中心耗用的每千瓦时电量征收联邦消费税。
+
+对提案覆盖的数据中心，峰值用电在 20 至 500 兆瓦（含 500）的设施适用每千瓦时 0.10 美元档，超过 500 兆瓦的适用每千瓦时 0.20 美元档。
+
+- 为什么重要：如果按现有条款成为法律，对纳入征税范围的设施，峰值用电将决定适用税档，实际耗电量将决定税负。设施规模和用电效率都会进入运营成本测算。
 
 ## 持续关注
 
-- **英国 CMA 要求 Meta 临时开放 WhatsApp 第三方 AI 助手接入**
+- **OpenAI 的 AI 监管机构倡议披露检查权与安全门槛**
 
-英国 CMA 于 2026 年 12 月 9 日启动调查，并在 12 月 14 日下达临时指令，要求 Meta 允许第三方通用 AI 助手和智能体向使用英国 +44 号码的 WhatsApp 用户发送消息。
+据 Axios 和美联社报道，Sam Altman 于美国当地时间 12 月 14 日在 G20 场边推介监管构想，Altman 和 Greg Brockman 计划于 12 月 15 日在华盛顿推介联邦 AI 机构及配套国际机构方案。
 
-CMA 指令要求第三方助手适用的条款和费用不得劣于 12 月 8 日 WhatsApp Business Platform 向其他企业提供的条件，Meta 须在指令生效后五个工作日内修改条款，期间不得执行相关限制。
-
-核查状态：已核实；可信度：高
-
-第三方助手能否通过 WhatsApp 触达英国号码用户，也取决于平台实际执行的条款和费用，值得跟进 Meta 改约后的具体接入条件。
-
-- **Cloudflare 公开逾 86 亿美元 AI 客户交易及 CPU 算力交付安排**
-
-Cloudflare 于 12 月 14 日公开与一家未具名美国 AI 公司的逾 86 亿美元交易，包括 12 月 10 日签署的约 79 亿美元 CPU 算力合同，以及超过 7.5 亿美元的云服务承诺。
-
-Cloudflare 的 CPU 算力服务拟于 2027 年分批交付，每批自交付和验收起承诺 84 个月，约 79 亿美元为合同期合计款项，受价格调整、迟延交付折扣及服务抵扣约束。
-
-Cloudflare 预计在 2027 财年第二季度末交付约 45% 的 CPU 容量，在该财年年底完成部署，并估计相关新增资本开支约为 23 亿美元。
-
-核查状态：已核实；可信度：高
-
-这笔交易的主要已披露组成是多年期 CPU 算力服务。分批验收决定各批承诺何时起算，交付延迟还可能影响款项，后续可对照实际部署和资本开支跟踪兑现进度。
-
-- **Meta 诉讼案卷中的实体图书采购规划受到关注**
-
-12 月 14 日的报道披露，至少已于 11 月 25 日提交的 Meta Project Vellum 内部评审材料曾讨论在两周内采购逾 100 万册实体图书的方案，该数字是内部规划。
+美联社引述的 12 月 15 日 OpenAI 公司备忘录建议赋予拟议联邦机构检查 AI 开发的权力，并建议开发者在跨越设定的能力门槛前通过安全检查。
 
 核查状态：部分核实；可信度：中
 
-这份内部规划给出了追查采购规模的线索。后续若出现采购和使用记录，才能进一步判断规划的执行范围及其与模型训练的关系。
+如果倡议进入立法讨论，值得关注能力门槛由谁制定，以及拟议机构如何行使检查权，这两项安排将影响开发者在何时接受审查。
+
+- **日本国家网络安全统括室与 OpenAI 签署防御合作备忘录**
+
+日本国家网络安全统括室与 OpenAI 于日本时间 12 月 15 日签署合作备忘录，拟开展防御信息交流、从业者培训和合作试点。
+
+备忘录设定不具法律约束力的合作框架，模型和服务接入、费用及采购等安排须由双方按具体活动另行确定。
+
+核查状态：已核实；可信度：高
+
+合作能否进入政府实际应用，要看双方能否就具体试点、模型接入和采购条件达成安排。
+
+- **据快科技报道，行元智能 Duet 将现场接管数据用于后续训练**
+
+据快科技 12 月 15 日报道，行元智能发布 Duet 部署系统，在自动恢复失败时请求接管员介入，并把筛选后的现场纠正数据用于后续模仿学习。
+
+快科技转述行元智能称，公司已验证一名接管员同时看护六台不同类型机器人的运行方式，该比例来自企业测试。
+
+核查状态：部分核实；可信度：中
+
+目前主要依据单一媒体报道，尚未看到官方原文确认。如果后续部署公布接管频率和等待时间，才有依据判断企业测试中的看护比例能否延伸到不同现场。
 
 ## 对普通人的影响
 
-- 想让助手代办事务，可以先看自己能用哪种入口。符合条件的 Gemini 用户可把任务留在对话里后台处理。Skydive 首批覆盖部分 macOS 版 ChatGPT 用户，通过观察桌面执行指令，也会消耗现有额度。
+- 在韩国，公众可以免订阅费使用这项 AI 服务，部分入口还可通过电话或电视接入。上线首日，媒体测到两项服务短暂出现回答或搜索异常，试用时可以先从日常查询开始。
 
-- 如果你用的是两款受影响的努比亚手机，可以先确认常用的自动操作是否仍可用。按团队公告，豆包 App 和语音助手等基础功能会保留。
+- 如果报道提到的展示安排得到确认，用户可能会在 Google 的 AI 回答里直接看到《纽约时报》的新闻摘要或短摘录。
 
 ## 对学习者 / 开发者的影响
 
-- 接入 DeepSeek 的团队可以用既有 API 跑两组任务，一组包含可同时执行的查询，另一组需要等前一步结果再继续。分别记录整项任务耗时和输出长度，判断并行调用适合哪些流程。
+- 为可拆分任务做一次总智能体工时相同的对照实验。用同一质量门槛比较小团队和大团队的达标耗时、输出 token 用量，并记录协调请求占用了多少时间。
 
-- 复现 DeepSeek 的桌面操作表现时，区分离线子集和需要联网的自有任务，并记录所用框架、桌面后端和权限配置，以便解释实际成功率的差异。
+- 用 Nemotron 3.5 Decision 试做工单分类。在标注样本里加入选项歧义和证据不足的案例，据此设定自动分流与人工复核阈值，保留独立的安全防护。
 
-- 如果在评估 Skydive 对办公流程的价值，可以选一项常做的桌面任务，对照人工完成所需时间，同时记录操作是否完成和额度消耗。
+- 如果助手同时提供网页和电话入口，分别测试请求拥堵时的答复成功率，并在用户所在的渠道给出明确的重试提示。
 
 ## 对创业者的影响
 
-- 如果通用后台代办逐步成为免费入口，独立助手可以优先验证用户是否愿意为某项复杂任务的稳定交付付费。
+- 如果产品高度依赖新闻内容，可以把训练、摘要展示和摘录的授权分别纳入合同谈判和成本预算。这份协议的财务条款未公开，定价仍要靠自己的询价验证。
 
-- 如果业务依靠第三方平台触达用户或执行任务，应把接入范围、费用和权限变化纳入渠道成本，并为核心流程保留用户可以继续使用的入口。
+- 如果目标用户平时更多用电话或电视，先在熟悉的渠道验证使用需求，并把答复成功率与用户回访一起看。免订阅费降低了试用门槛，稳定性会影响用户是否继续使用。
 
-- 如果需要提前锁定算力，预算可按签约、交付验收、业务开始使用三个时间点分别安排，评估付款早于业务收入时需要准备多少现金。
+- 如果计划自建大型 AI 数据中心，可用拟议的税档做情景测算，同时保留现行成本基线，等立法结果明确后再调整投资假设。
 
 ## 我的判断
 
-我最看重的是智能体能否稳定完成用户愿意反复交付的任务。DeepSeek 的并行工具调用与 Skydive 的连续桌面输入分别针对工具等待和界面交互，实际收益取决于任务结构和使用条件。Gemini 的免费入口、英国对 WhatsApp 的临时指令和豆包手机的服务调整，也把竞争推向另一层。用户能从哪里发起任务，助手能调用哪些能力，服务能否持续，都会影响使用意愿。如果团队只能优先押注一件事，我会选一项能持续交付且成本可算清的任务，再判断是否值得扩大接入范围。
+我更看好能把复杂任务拆开交付的智能体产品。如果任务可以并行处理、质量目标清晰，增加智能体有望缩短交付时间。遇到反复沟通的环节，协调开销就可能拖慢日常请求。英伟达把预设选项的评分交给专用模型，让团队可以单独部署和调整这个环节。平台层的竞争还取决于能把什么内容带给用户，《纽约时报》与 Google 的协议让内容授权成为产品设计的一部分。工作流的优势要用真实任务验证，内容产品的机会则取决于团队最终能取得哪些使用权。
 
 ## 来源链接
 
-1. [DeepSeek · DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort](https://api-docs.deepseek.com/news/news261214/)
-2. [OpenAI · Meet Skydive](https://openai.com/index/meet-skydive/)
-3. [Google · Gemini Apps release updates，2026.12.14](https://gemini.google/release-notes/?a289adb9_page=2)
-4. [DeepSeek · DeepSeek API Change Log，DeepSeek-V4.1-Flash-1214 Update](https://api-docs.deepseek.com/updates/)
-5. [澎湃新闻 · 豆包手机重大调整：今日22时下线系统级智能体服务](https://www.thepaper.cn/newsDetail_forward_34694303)
-6. [21世纪经济报道 · 豆包手机助手下架智能体功能，工信部曾发相关规定](https://m.21jingji.com/article/20261214/herald/6af89de593c887b2342c46de74268aea.html)
-7. [CMA · Directions made under Section 35 of the Competition Act 1998](https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf#page=1)
-8. [Oracle · Oracle announces Strong Q2 Results，Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
-9. [CMA · WhatsApp third-party AI assistants and agents，CMA case 51816](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk)
-10. [Cloudflare · Cloudflare Form 8-K，CPU Compute Infrastructure Agreement](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm)
-11. [Cloudflare · Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company，Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm)
-12. [美国加州北区联邦地区法院案卷 · Kadrey v. Meta，ECF 889-20，Project Vellum Leadership Review](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf)
-13. [The Next Web · Meta’s Project Vellum eyed 1M books in two weeks, Politico reports](https://thenextweb.com/news/meta-project-vellum-book-scanning-politico)
-14. [同期公开上界：www.ithome.com](https://www.ithome.com/1/041/764.htm)
-15. [同期公开上界：www.axios.com](https://www.axios.com/2026/12/14/openai-skydive-speech-computing)
-16. [同期公开上界：techcrunch.com](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/?type=AI)
-17. [同期公开上界：zharf.ai](https://zharf.ai/en/blog/deepseek-v4-1-flash-1214-computer-use-release)
-18. [同期公开上界：thenextweb.com](https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures)
-19. [同期公开上界：www.stocktitan.net](https://www.stocktitan.net/news/ORCL/oracle-announces-strong-q2-results-beating-revenue-guidance-by-6g7trb5eb9z1.html)
-20. [同期公开上界：www.stocktitan.net](https://www.stocktitan.net/sec-filings/NET/8-k-cloudflare-inc-reports-material-event-a51135788161.html)
+1. [Anthropic Institute · Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)
+2. [NVIDIA · NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)
+3. [NVIDIA · 模型卡 · NVIDIA-Nemotron-3.5-Decision-8B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16)
+4. [TheWrap · New York Times Strikes AI Content Licensing Deal With Google](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/)
+5. [The Washington Post · N.Y. Times strikes AI deal with Google as it fights copyright battles in court](https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/)
+6. [TechCrunch · AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+7. [韩国政策简报 · 구독료 없는 전국민의 AI '모두의 AI' 출시](https://www.korea.kr/multi/visualNewsView.do?newsId=148977972)
+8. [TJB · '모두의 AI' 출시 첫날 한때 오류…KT·카카오 "접속 몰려"](https://www.tjb.co.kr/news05/bodo/view/id/107282/version/1)
+9. [Elizabeth Warren 办公室 · Warren, Blunt Rochester, Schneider Introduce Bill to Tax AI Data Centers](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/)
+10. [Axios · Exclusive: OpenAI pitches new federal, global AI agencies](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies)
+11. [The Washington Post · OpenAI's leaders are pushing for a new federal agency to regulate AI tech](https://www.washingtonpost.com/business/2026/12/15/ai-regulation-trump-congress-openai/d481478a-f89b-11f1-bec4-04625276562d_story.html)
+12. [日本国家网络安全统括室 · OpenAI との MoC について](https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf#page=1)
+13. [快科技 · 4天上岗 10天完成部署交接 行元智能发布“人机共驾”部署系统 Duet](https://news.mydrivers.com/1/1173/1173551.htm)
+14. [同期公开上界：techcrunch.com](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
+15. [同期公开上界：www.engadget.com](https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/)
+16. [同期公开上界：news.bloomberglaw.com](https://news.bloomberglaw.com/daily-tax-report/ai-data-center-tax-pushed-by-progressive-moderate-democrats-1)
+17. [同期公开上界：www.itmedia.co.jp](https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/)
 
 ## 核查说明
 
-独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-12-14T08:40:00+08:00 至 2026-12-15T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。仅日期或未知时间的来源按结构化证据保留不确定性，同期公开上界链接已列于来源表。
+独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-12-15T08:40:00+08:00 至 2026-12-16T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。仅日期或未知时间的来源按结构化证据保留不确定性，同期公开上界链接已列于来源表。
