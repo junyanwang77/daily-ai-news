@@ -1,181 +1,164 @@
 # 每日 AI 要闻
 
-日期：2026-12-16
-新闻窗口：2026年12月15日08:40至12月16日08:40（北京时间）
+日期：2026-12-17
+新闻窗口：2026年12月16日08:40至12月17日08:40（北京时间）
 
 ## 先说结论
 
-- Anthropic披露多智能体实验，英伟达开放决策模型权重，谷歌扩大新闻授权。
+- 美国四州起诉多家AI企业，美监管机构公布谷歌儿童隐私和解。
 
-- 智能体团队的响应速度受任务能否并行、协调开销多大影响。
+- 模型研发面临独立监督诉求，儿童搜索的开关也进入监管视野。
 
-- 开发者可用同一批任务比较不同团队规模的完成时间和输出质量。
+- 家长可查看学校账号的搜索设置，确认哪些AI功能能关闭。
 
 ## 今日最值得关注的 5 件事
 
 本期经核查选入5条主新闻。
 
-### 1. Anthropic 披露多智能体实验，总智能体工时相同时百智能体团队更快达标
+### 1. 美国四州起诉多家中美AI企业并申请初步禁令
 
-- 来源：Anthropic Institute、TechCrunch
-- 链接：[Anthropic Institute · Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)、[TechCrunch · AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
+- 来源：罗得岛州总检察长办公室、美联社
+- 链接：[罗得岛州总检察长办公室 · Complaint for Declaratory and Injunctive Relief, No. 1:26-cv-00944](https://riag.ri.gov/media/9586/download#page=1)、[美联社 · States seek additional safety measures in lawsuit targeting AI companies](https://apnews.com/article/c04a27399f3094ae1889776549b9e252)
 - 核查状态：已核实
-- 影响对象：开发者 / 企业 / 研究者
+- 影响对象：开发者 / 创业者 / 企业 / 投资者 / 研究者
 - 重要性评分：9
 - 可信度：高
 
-- 发生了什么：Anthropic Institute 报告称，其最常用的内部智能体平台在 2026 年 10 月约有 4.3 万个智能体同时运行，8 月约为 3 万个，两项数字均为同一内部平台的并发统计。
+- 发生了什么：12月16日，罗得岛、肯塔基、新墨西哥和新罕布什尔四州在罗得岛联邦地区法院提起诉讼，被告包括 OpenAI、Meta、Anthropic、Google、Alphabet、SpaceX、阿里巴巴、DeepSeek、月之暗面和智谱旗下或相关实体。
 
-Anthropic 报告称，14 项内部受控测试为 10、30 和 100 个智能体的团队分配相同的总智能体运行时间，以 100 个智能体团队最终成绩的 95% 为目标，100 个智能体的团队用时约为 10 个智能体团队的十分之一，输出 token 用量约为后者的 1.14 倍。
+四州另行提出初步禁令动议，要求在独立监督方确认安全前限制相关高风险模型的开发和部署，并要求建立由被告出资、法院批准的第三方监督机制。
 
-- 为什么重要：这组实验以百智能体团队最终成绩的 95% 为共同目标，衡量并行执行能缩短多少等待时间。输出 token 用量和协调案例说明，团队规模还会影响资源消耗和日常请求的响应。
+- 为什么重要：如果法院采纳诉请，独立监督机构的安全确认将成为相关高风险模型继续研发和部署的条件。诉请同时覆盖中美企业，可能改变多家供应商安排研发和上线的方式。
 
-- 备注：Anthropic 的报告记录了一个智能体团队因内部协调事务增加而拖慢日常请求的案例。
+### 2. 美国联邦贸易委员会公布谷歌10亿美元儿童隐私和解
 
-### 2. 英伟达开放 Nemotron 3.5 Decision 权重，为预设选项打分
-
-- 来源：NVIDIA
-- 链接：[NVIDIA · NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)、[NVIDIA · 模型卡 · NVIDIA-Nemotron-3.5-Decision-8B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16)
+- 来源：美国联邦贸易委员会、美联社
+- 链接：[美国联邦贸易委员会 · FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law)、[美联社 · Google says it will let schools turn off its AI features following a $1B settlement](https://apnews.com/article/39f1e77e7fe235b8b00e10af06ef8b27)
 - 核查状态：已核实
-- 影响对象：AI 学习者 / 开发者 / 创业者 / 企业
+- 影响对象：普通用户 / 开发者 / 创业者 / 企业
+- 重要性评分：9
+- 可信度：高
+
+- 发生了什么：美国联邦贸易委员会12月16日公布与 Google 达成的10亿美元和解，指控涉及为未满13岁儿童默认开启 Gemini 聊天和搜索功能时的告知与同意。
+
+拟议命令要求 Google 为家长和学校提供关闭 Gemini 聊天服务的 Google Search Web Mode 选项，并规定命令经联邦地区法院法官批准和签署后才具有法律效力。
+
+据美联社报道，Google 表示未来数月将向全球中小学提供可去掉 AI Overviews、AI Mode 等功能的网页搜索选项。
+
+- 为什么重要：这起和解把家长和学校能否关闭聊天功能带进拟议命令。如果学校按谷歌公布的计划获得网页搜索选项，学生仍可使用搜索，学校也能选择是否在搜索中提供生成式AI功能。
+
+### 3. 火山引擎展示Seed-World实时交互预览版，发布Seedance 2.6
+
+- 来源：科创板日报、PChome
+- 链接：[科创板日报 · 从Seedance2.6到世界模型，看火山引擎原动力大会上的AI新风向｜一线](https://api3.cls.cn/share/article/2564098?app=&os=android&sv=873)、[PChome · 字节跳动发布豆包世界模型Seed-World 1.0 Preview：实时生成720p画面，单次交互最长60秒](https://www.pchome.tech/article/news/bytedance-doubao-seed-world-model-preview)
+- 核查状态：已核实
+- 影响对象：普通用户 / AI 学习者 / 开发者 / 创业者 / 研究者
 - 重要性评分：8
 - 可信度：高
 
-- 发生了什么：英伟达发布开放权重的 Nemotron 3.5 Decision，并在 Hugging Face 的 BF16 模型卡中列出 84.9 亿总参数及 OpenMDW 1.1 许可。
+- 发生了什么：火山引擎12月16日在上海 FORCE 大会展示 Seed-World 1.0 Preview，并发布视频生成模型 Seedance 2.6 及 Seed 2.2 Turbo，现场也展示了本周较早已发布的 Seed3D 3.0。
 
-Nemotron 3.5 Decision 默认读取任务证据、问题和预设候选答案，对每次读取以一次前向计算给候选答案打分，并向应用返回选项概率。
+Seed-World 1.0 Preview 可用文字或一张首帧图创建场景，按键鼠、文本指令或拖拽轨迹实时生成后续画面，单次交互最长60秒，可导出720p、16比9、24帧每秒的 MP4 和 JSONL 交互记录。
 
-Nemotron 3.5 Decision 的模型卡要求应用自行设置概率阈值并执行放行、拦截或人工复核，专用安全防护仍依赖独立的防护系统。
+Seed-World 1.0 Preview 处于定向邀测，PChome 据火山引擎开发文档报道，开发者需通过客户经理申请权限。
 
-- 为什么重要：如果工单分流等流程能预先定义选项，团队就可以把这一步交给可自行部署的评分模型，再按业务规则处理各选项的概率。适用性取决于选项能否覆盖实际情况以及阈值设置。
+大会报道将 Seedance 2.6 的旗舰版与 Flash 版 API 列为近期上线计划。
 
-### 3. 《纽约时报》与 Google 扩大 AI 内容授权合作
+- 为什么重要：与一次性生成视频相比，Seed-World允许用户在生成过程中改变操作，模型据此生成后续画面。画面和操作记录可用于回看输入如何影响场景，适合在邀测阶段评估短时互动原型。
 
-- 来源：TheWrap、The Washington Post
-- 链接：[TheWrap · New York Times Strikes AI Content Licensing Deal With Google](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/)、[The Washington Post · N.Y. Times strikes AI deal with Google as it fights copyright battles in court](https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/)
-- 核查状态：部分核实
-- 影响对象：普通用户 / 创业者 / 企业 / 投资者
-- 重要性评分：8
-- 可信度：中
+### 4. 美国启动AI劳动力研究中心，发布首份就业分析
 
-- 发生了什么：《纽约时报》宣布与 Google 扩大既有商业合作，授权内容将用于 Google 的 AI 产品和服务。Google 发言人向 TheWrap 确认双方达成协议。
-
-据 TheWrap 引述的一名了解协议的人士，这是一份多年期协议，授权范围包括展示《纽约时报》的实时摘要和短摘录，以及用其文字内容训练 Google 的基础模型。
-
-《华盛顿邮报》报道，《纽约时报》和 Google 未披露这项新授权协议的财务条款。
-
-- 为什么重要：既有合作扩展到 AI 产品与服务，为出版商与平台建立了新的授权安排。如果报道所述用途得到确认，内容如何展示和能否用于模型训练都将成为授权谈判的具体条款。
-
-### 4. 韩国政府支持的公众 AI 服务上线，提供免订阅费入口
-
-- 来源：韩国政策简报、TJB
-- 链接：[韩国政策简报 · 구독료 없는 전국민의 AI '모두의 AI' 출시](https://www.korea.kr/multi/visualNewsView.do?newsId=148977972)、[TJB · '모두의 AI' 출시 첫날 한때 오류…KT·카카오 "접속 몰려"](https://www.tjb.co.kr/news05/bodo/view/id/107282/version/1)
+- 来源：美联社、Nextgov/FCW、美国劳工部
+- 链接：[美联社 · Trump administration is tracking how AI is changing jobs to try to address fears](https://apnews.com/article/278819ecc55d96fa621cc0d75a5e80cc)、[Nextgov/FCW · Trump admin launches AI workforce hub to track impacts on the labor market](https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/?oref=ng-homepage-river)、[美国劳工部 · The State of SI’s Impact on Work](https://siworkforcehub.gov/initial-analysis.html)
 - 核查状态：已核实
-- 影响对象：普通用户 / 企业 / 创业者
+- 影响对象：普通用户 / AI 学习者 / 企业 / 研究者
 - 重要性评分：7
 - 可信度：高
 
-- 发生了什么：韩国政府支持的 모두의 AI 于 12 月 15 日韩国时间 10 时正式上线，由 SK Telecom、KT 和 Kakao 三个联合体分别提供服务，面向公众的服务入口免订阅费。
+- 发生了什么：美国劳工部和白宫 Super Intelligence Force 于12月16日推出 SI Workforce Hub，拟结合联邦数据与40多家私营部门合作伙伴的信息，追踪人工智能对美国岗位和技能需求的影响。
 
-三项服务的接入方式各有不同，韩国政府列出的渠道包括应用、网页、电话和电视。
+中心首份分析报告称，现有证据未显示人工智能已造成广泛失业，初级岗位和例行办公室工作仍需观察；美联社指出报告所引微软数据检验的是职业的 AI 暴露程度与就业水平之间的统计关联。
 
-TJB 在上线后的测试中观察到 KT 助手一度无法生成回答、Kakao 助手部分搜索受限，并报道两项服务在韩国时间约 10 时 30 分恢复答复。
+- 为什么重要：首份分析把职业接触AI的程度与就业水平放在一起比较，整体就业观察仍可能掩盖初级岗位的变化。持续追踪岗位和技能需求，有助于判断哪些变化值得纳入培训和招聘计划。
 
-- 为什么重要：电话和电视让用户多了熟悉的接入方式。首日已有媒体测到短时答复异常，入口多样性和实际答复体验都关系到公众能否把服务用起来。
+### 5. 长鑫香港拟认购中兴通讯新H股，募资将用于算力研发
 
-### 5. 美国议员提议按用电量对大型 AI 数据中心征税
-
-- 来源：Elizabeth Warren 办公室
-- 链接：[Elizabeth Warren 办公室 · Warren, Blunt Rochester, Schneider Introduce Bill to Tax AI Data Centers](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/)
+- 来源：每日经济新闻
+- 链接：[每日经济新闻 · 存储龙头牵手通信巨头！长鑫香港22.65亿元入股中兴通讯，全数投向算力研发](https://www.nbd.com.cn/articles/2026-12-16/4680284.html)
 - 核查状态：已核实
-- 影响对象：企业 / 投资者 / 创业者
+- 影响对象：企业 / 投资者
 - 重要性评分：7
 - 可信度：高
 
-- 发生了什么：美国参议员 Elizabeth Warren、Lisa Blunt Rochester 和众议员 Brad Schneider 提出 Tax AI Data Centers Act，拟按大型 AI 数据中心耗用的每千瓦时电量征收联邦消费税。
+- 发生了什么：中兴通讯12月16日港股盘后与长鑫香港订立认购协议，拟按每股17.87港元发行约1.48亿股新H股，预期净筹约26.44亿港元并全部用于算力产品研发。
 
-对提案覆盖的数据中心，峰值用电在 20 至 500 兆瓦（含 500）的设施适用每千瓦时 0.10 美元档，超过 500 兆瓦的适用每千瓦时 0.20 美元档。
+认购价较当日H股收盘价18.81港元折让约5%，完成发行后长鑫香港预计持有约3%的已发行股份，交割需满足上市委员会批准新股上市及买卖等先决条件。
 
-- 为什么重要：如果按现有条款成为法律，对纳入征税范围的设施，峰值用电将决定适用税档，实际耗电量将决定税负。设施规模和用电效率都会进入运营成本测算。
+- 为什么重要：如果交割完成，中兴将获得一笔用途明确的算力研发资金，长鑫香港也将持有中兴股份。双方是否进一步形成联合研发或供货合作，仍需后续披露确认。
 
 ## 持续关注
 
-- **OpenAI 的 AI 监管机构倡议披露检查权与安全门槛**
+- **中方通稿披露特朗普关于对华芯片出口的表态**
 
-据 Axios 和美联社报道，Sam Altman 于美国当地时间 12 月 14 日在 G20 场边推介监管构想，Altman 和 Greg Brockman 计划于 12 月 15 日在华盛顿推介联邦 AI 机构及配套国际机构方案。
-
-美联社引述的 12 月 15 日 OpenAI 公司备忘录建议赋予拟议联邦机构检查 AI 开发的权力，并建议开发者在跨越设定的能力门槛前通过安全检查。
+中国外交部12月16日公布迈阿密当地15日晚中美元首会面消息，通稿称特朗普表示美国愿向中国出口更多芯片，通稿未列明型号、许可证范围或生效时间。
 
 核查状态：部分核实；可信度：中
 
-如果倡议进入立法讨论，值得关注能力门槛由谁制定，以及拟议机构如何行使检查权，这两项安排将影响开发者在何时接受审查。
+表态能否影响算力采购，取决于后续政策文件是否明确适用芯片、许可范围和生效时间。
 
-- **日本国家网络安全统括室与 OpenAI 签署防御合作备忘录**
+- **Anthropic披露Arm共同开发硬件标准及设备群能力**
 
-日本国家网络安全统括室与 OpenAI 于日本时间 12 月 15 日签署合作备忘录，拟开展防御信息交流、从业者培训和合作试点。
+Anthropic 12月16日披露 Arm 是 Model Hardware Standard 的主要共同开发方之一，并说明授权智能体可在网络上发现和操作设备群，标准也可在温度传感器等低功耗设备的芯片内运行。
 
-备忘录设定不具法律约束力的合作框架，模型和服务接入、费用及采购等安排须由双方按具体活动另行确定。
+Model Hardware Standard 当前仍处于研究预览，设备各自设定安全限制，Anthropic、Arm 与 HHMI Janelia 正准备开源该标准。
 
 核查状态：已核实；可信度：高
 
-合作能否进入政府实际应用，要看双方能否就具体试点、模型接入和采购条件达成安排。
-
-- **据快科技报道，行元智能 Duet 将现场接管数据用于后续训练**
-
-据快科技 12 月 15 日报道，行元智能发布 Duet 部署系统，在自动恢复失败时请求接管员介入，并把筛选后的现场纠正数据用于后续模仿学习。
-
-快科技转述行元智能称，公司已验证一名接管员同时看护六台不同类型机器人的运行方式，该比例来自企业测试。
-
-核查状态：部分核实；可信度：中
-
-目前主要依据单一媒体报道，尚未看到官方原文确认。如果后续部署公布接管频率和等待时间，才有依据判断企业测试中的看护比例能否延伸到不同现场。
+如果不同厂商的设备采用同一套发现和操作接口，开发者可能少做一部分逐设备适配。当前仍处于研究预览，实际能否跨厂商使用取决于开源后的实现与设备支持。
 
 ## 对普通人的影响
 
-- 在韩国，公众可以免订阅费使用这项 AI 服务，部分入口还可通过电话或电视接入。上线首日，媒体测到两项服务短暂出现回答或搜索异常，试用时可以先从日常查询开始。
+- 家长可留意学校账号是否新增网页搜索选项。按谷歌公布的计划，学校届时可以让学生继续查网页，同时关闭搜索中的部分AI功能。
 
-- 如果报道提到的展示安排得到确认，用户可能会在 Google 的 AI 回答里直接看到《纽约时报》的新闻摘要或短摘录。
+- 正在找第一份工作的人，可留意目标岗位的招聘要求如何变化。首份分析给出的是整体观察，报告仍把初级岗位列为重点观察对象。
 
 ## 对学习者 / 开发者的影响
 
-- 为可拆分任务做一次总智能体工时相同的对照实验。用同一质量门槛比较小团队和大团队的达标耗时、输出 token 用量，并记录协调请求占用了多少时间。
+- 若获得Seed-World邀测权限，可用同一张首帧图跑两条不同的操作轨迹，再比对导出画面和交互日志，检查场景是否按输入变化。
 
-- 用 Nemotron 3.5 Decision 试做工单分类。在标注样本里加入选项歧义和证据不足的案例，据此设定自动分流与人工复核阈值，保留独立的安全防护。
+- 如果产品面向学校，可把网页搜索和生成式聊天分成独立设置，并验证学校关闭聊天后，学生的搜索流程仍能正常使用。
 
-- 如果助手同时提供网页和电话入口，分别测试请求拥堵时的答复成功率，并在用户所在的渠道给出明确的重试提示。
+- 做联网设备集成时，可用硬件标准的研究预览梳理设备发现与访问权限，并等待开源实现来验证现有设备的兼容性。
 
 ## 对创业者的影响
 
-- 如果产品高度依赖新闻内容，可以把训练、摘要展示和摘录的授权分别纳入合同谈判和成本预算。这份协议的财务条款未公开，定价仍要靠自己的询价验证。
+- 面向学校销售AI产品时，如果校方需要自行决定是否启用聊天，独立开关和清楚的告知流程可能直接影响采购。
 
-- 如果目标用户平时更多用电话或电视，先在熟悉的渠道验证使用需求，并把答复成功率与用户回访一起看。免订阅费降低了试用门槛，稳定性会影响用户是否继续使用。
+- 实时生成更容易在用户需要反复改变场景的短时体验中展示价值。若准备把视频生成接进付费产品，交付排期仍要等Seedance 2.6 API的开放时间明确。
 
-- 如果计划自建大型 AI 数据中心，可用拟议的税档做情景测算，同时保留现行成本基线，等立法结果明确后再调整投资假设。
+- 如果业务依赖一家模型供应商，四州诉请值得纳入供应商评估。若法院采纳相关限制，受影响的供应商可能需要调整部分模型的研发或上线安排。
 
 ## 我的判断
 
-我更看好能把复杂任务拆开交付的智能体产品。如果任务可以并行处理、质量目标清晰，增加智能体有望缩短交付时间。遇到反复沟通的环节，协调开销就可能拖慢日常请求。英伟达把预设选项的评分交给专用模型，让团队可以单独部署和调整这个环节。平台层的竞争还取决于能把什么内容带给用户，《纽约时报》与 Google 的协议让内容授权成为产品设计的一部分。工作流的优势要用真实任务验证，内容产品的机会则取决于团队最终能取得哪些使用权。
+我更关注AI厂商能否在增加功能的同时，让客户掌握启用范围。谷歌儿童隐私和解把搜索开关放进拟议命令，四州诉讼则试图让独立监督进入高风险模型的研发与部署环节。前者关系到学校能否按自己的规则继续使用搜索，后者若获法院支持，可能影响模型供应商的交付节奏。对做应用的团队而言，功能可控会影响客户是否愿意部署。实时场景生成有机会带来可反复操作的产品体验，其商业价值仍取决于这种交互能否满足具体需求，以及客户能否稳定获得所需能力。
 
 ## 来源链接
 
-1. [Anthropic Institute · Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)
-2. [NVIDIA · NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)
-3. [NVIDIA · 模型卡 · NVIDIA-Nemotron-3.5-Decision-8B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16)
-4. [TheWrap · New York Times Strikes AI Content Licensing Deal With Google](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/)
-5. [The Washington Post · N.Y. Times strikes AI deal with Google as it fights copyright battles in court](https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/)
-6. [TechCrunch · AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
-7. [韩国政策简报 · 구독료 없는 전국민의 AI '모두의 AI' 출시](https://www.korea.kr/multi/visualNewsView.do?newsId=148977972)
-8. [TJB · '모두의 AI' 출시 첫날 한때 오류…KT·카카오 "접속 몰려"](https://www.tjb.co.kr/news05/bodo/view/id/107282/version/1)
-9. [Elizabeth Warren 办公室 · Warren, Blunt Rochester, Schneider Introduce Bill to Tax AI Data Centers](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/)
-10. [Axios · Exclusive: OpenAI pitches new federal, global AI agencies](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies)
-11. [The Washington Post · OpenAI's leaders are pushing for a new federal agency to regulate AI tech](https://www.washingtonpost.com/business/2026/12/15/ai-regulation-trump-congress-openai/d481478a-f89b-11f1-bec4-04625276562d_story.html)
-12. [日本国家网络安全统括室 · OpenAI との MoC について](https://www.cyber.go.jp/pdf/press/MoC_between_NCO_and_OpenAI.pdf#page=1)
-13. [快科技 · 4天上岗 10天完成部署交接 行元智能发布“人机共驾”部署系统 Duet](https://news.mydrivers.com/1/1173/1173551.htm)
-14. [同期公开上界：techcrunch.com](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
-15. [同期公开上界：www.engadget.com](https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/)
-16. [同期公开上界：news.bloomberglaw.com](https://news.bloomberglaw.com/daily-tax-report/ai-data-center-tax-pushed-by-progressive-moderate-democrats-1)
-17. [同期公开上界：www.itmedia.co.jp](https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/)
+1. [罗得岛州总检察长办公室 · Complaint for Declaratory and Injunctive Relief, No. 1:26-cv-00944](https://riag.ri.gov/media/9586/download#page=1)
+2. [美联社 · States seek additional safety measures in lawsuit targeting AI companies](https://apnews.com/article/c04a27399f3094ae1889776549b9e252)
+3. [美国联邦贸易委员会 · FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law)
+4. [美联社 · Google says it will let schools turn off its AI features following a $1B settlement](https://apnews.com/article/39f1e77e7fe235b8b00e10af06ef8b27)
+5. [科创板日报 · 从Seedance2.6到世界模型，看火山引擎原动力大会上的AI新风向｜一线](https://api3.cls.cn/share/article/2564098?app=&os=android&sv=873)
+6. [PChome · 字节跳动发布豆包世界模型Seed-World 1.0 Preview：实时生成720p画面，单次交互最长60秒](https://www.pchome.tech/article/news/bytedance-doubao-seed-world-model-preview)
+7. [美联社 · Trump administration is tracking how AI is changing jobs to try to address fears](https://apnews.com/article/278819ecc55d96fa621cc0d75a5e80cc)
+8. [Nextgov/FCW · Trump admin launches AI workforce hub to track impacts on the labor market](https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/?oref=ng-homepage-river)
+9. [美国劳工部 · The State of SI’s Impact on Work](https://siworkforcehub.gov/initial-analysis.html)
+10. [每日经济新闻 · 存储龙头牵手通信巨头！长鑫香港22.65亿元入股中兴通讯，全数投向算力研发](https://www.nbd.com.cn/articles/2026-12-16/4680284.html)
+11. [中国外交部 · 习近平出席美国总统特朗普举行的晚宴](https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261216_12080788.shtml)
+12. [Anthropic · Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+13. [同期公开上界：apnews.com](https://apnews.com/article/6a3237aa5d5662e831e13795d972e7eb)
+14. [同期公开上界：www.streetinsider.com](https://www.streetinsider.com/Corporate%2BNews/Anthropic%2Band%2BArm%2Bexpand%2BAI%2Bhardware%2Bstandard%2Bto%2Brobots%2Band%2Bsensors/27483522.html)
 
 ## 核查说明
 
-独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-12-15T08:40:00+08:00 至 2026-12-16T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。仅日期或未知时间的来源按结构化证据保留不确定性，同期公开上界链接已列于来源表。
+独立核查阶段依据已留存原文、风险复核和补充搜索审定事实；转载同一上游不视为独立交叉证实。固定窗口：2026-12-16T08:40:00+08:00 至 2026-12-17T08:40:00+08:00。定稿与语义审查禁用网页检索，模型推理通过在线服务完成。仅日期或未知时间的来源按结构化证据保留不确定性，同期公开上界链接已列于来源表。
