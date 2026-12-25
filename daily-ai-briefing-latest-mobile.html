@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>每日 AI 要闻 - 2026-12-24</title>
+<title>每日 AI 要闻 - 2026-12-25</title>
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body {
@@ -107,82 +107,75 @@ a { color: #0b57d0; word-break: break-all; }
 <div class="container">
 <div class="page-header">
   <h1>每日 AI 要闻</h1>
-  <div class="meta-info">2026-12-24<br>新闻窗口：12月23日 08:40 — 12月24日 08:40（北京时间）</div>
+  <div class="meta-info">2026-12-25<br>新闻窗口：12月24日 08:40 — 12月25日 08:40（北京时间）</div>
 </div>
 <div class="section">
   <div class="section-title">先说结论</div>
-  <div class="summary-box"><ul class="summary-list"><li>商汤开源轻量多模态决策模型，可直接输出候选项概率、图像坐标和视频时间区间。</li><li>Figure 让 400 台人形机器人轮班式持续练习厨房任务，用真实操作数据更新整支机队。</li><li>上海公布 AI 微型企业扶持政策，词元补贴每月最高 5000 元、每家累计最高 5 万元。</li><li>OpenAI 升级金融版 ChatGPT，加入自然语言筛选公司和新的金融数据源。</li></ul></div>
+  <div class="summary-box"><ul class="summary-list"><li>特朗普明确表示将签署先进芯片出口管制法案，昨日的跟踪线索升级为主新闻。截至截稿，正式签署仍待确认。</li><li>智谱公开 GLM-5.4 的两套权重，团队可以自行部署这款此前已通过托管服务提供的旗舰模型。</li><li>OpenAI 开始向付费用户逐步开放项目音频生成，潞晨科技则披露了在昇腾上完成世界模型训练和闭环仿真评测的结果。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">今日最值得关注的 4 件事</div>
   <p style="font-size:14px;color:#888;margin-bottom:12px;">本期经核查选入 4 条主新闻。</p>
   <div class="news-card">
-  <h3>1. 商汤开源 SenseNova Decision 4B，直接输出分类和定位结果</h3>
-  <p class="what"><strong>发生了什么：</strong>商汤在 12 月 23 日的模型卡发布公告中公开了 SenseNova Decision 4B 的权重和推理代码，采用 Apache 2.0 许可证。模型接收文本、图片或视频，可在一次前向计算中给出候选项概率、图片中的目标坐标或视频事件的起止时间。商汤还把 8 位量化版标为 12 月 24 日发布，预计显存占用略高于 6 GB。</p>
-  <p class="why"><strong>为什么重要：</strong>工具路由、图片定位和视频片段检索都有明确的输出格式。模型直接返回这些结果，应用可以省去从生成文本中提取答案的一步，也多了一个本地部署选项。</p>
+  <h3>1. ChatGPT Work 和 Codex 向付费用户逐步开放立体声音频生成</h3>
+  <p class="what"><strong>发生了什么：</strong>OpenAI 在 12 月 23 日的更新日志中宣布，ChatGPT 的 Work 模式和 Codex 可以根据文字描述为项目生成并叠加立体声音效、环境声、器乐配乐和合成语音。开发者社区于 12 月 24 日发布了功能公告，展示了按画面事件安排声音的用法。功能向网页端和桌面端的付费用户逐步开放，ChatGPT 端需要在 Work 中开启较高推理档位，API 暂未开放。</p>
+  <p class="why"><strong>为什么重要：</strong>做游戏或视频原型时，创作者可以在同一个项目里试声音和画面的配合，省去寻找临时素材再手动对齐的步骤。需要批量生成音频的应用目前还无法通过 API 接入。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>商汤 SenseNova、IT之家</li><li><strong>链接：</strong><a href="https://huggingface.co/sensenova/SenseNova-Decision-4B" target="_blank" rel="noopener noreferrer">商汤 SenseNova · SenseNova-Decision-4B 模型卡</a>、<a href="https://www.ithome.com/1/046/560.htm" target="_blank" rel="noopener noreferrer">IT之家 · 商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>AI 应用开发者、产品团队</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
+    <ul><li><strong>来源：</strong>OpenAI 帮助中心、OpenAI 开发者社区</li><li><strong>链接：</strong><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">OpenAI 帮助中心 · ChatGPT release notes</a>、<a href="https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015" target="_blank" rel="noopener noreferrer">OpenAI 开发者社区 · Sound generation in ChatGPT and Codex</a>、<a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener noreferrer">OpenAI 帮助中心 · Generating sound in ChatGPT and Codex</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>产品人、创作者、游戏开发者</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>2. Figure 启用 The Loop，让 400 台人形机器人共享训练数据</h3>
-  <p class="what"><strong>发生了什么：</strong>Figure 于美国当地 12 月 22 日公布研究设施 The Loop，把 400 台 Figure 03 放在仿家用厨房工位，持续练习洗餐具、装填洗碗机。按公司披露，机器人每五分钟上传一次成功和失败的操作记录，团队用汇总数据微调模型，再把更新后的控制策略下发给机队。</p>
-  <p class="why"><strong>为什么重要：</strong>同一场地的数百台机器人可以分组比较训练方法，把真实操作中的失误变成下一轮训练数据。研究目前集中在受控工位，能否迁移到布局和餐具各异的家庭，仍待验证。</p>
+  <h3>2. 特朗普明确表示将签署先进芯片出口管制法案</h3>
+  <p class="what"><strong>发生了什么：</strong>美国当地时间 12 月 24 日，特朗普在接受 NBC News 电话采访时明确表示会签署国会已通过的《出口管制现代化法案》，随后在海湖庄园向记者重申了这一决定。法案将收紧先进 AI 芯片出口，并加强国会对美国商务部出口许可决定的监督。中国外交部同日表示，若法案落地实施，中方将采取反制措施。截至北京时间 25 日 08:40，正式签署仍待确认。</p>
+  <p class="why"><strong>为什么重要：</strong>签署表态让新增限制落地的可能性上升。对采购先进加速卡的中国团队和相关云服务商，接下来直接影响供货的是生效时间、受限型号和许可执行。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>Figure、TechRadar</li><li><strong>链接：</strong><a href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale" target="_blank" rel="noopener noreferrer">Figure · Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale</a>、<a href="https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet" target="_blank" rel="noopener noreferrer">TechRadar · Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>机器人团队、AI 产品人</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
+    <ul><li><strong>来源：</strong>CBS News、Axios、中国外交部</li><li><strong>链接：</strong><a href="https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/" target="_blank" rel="noopener noreferrer">CBS News · Trump says he will sign export controls bill into law</a>、<a href="https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia" target="_blank" rel="noopener noreferrer">Axios · Trump says he will sign bill cracking down on chip exports</a>、<a href="https://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/202612/t20261224_12085866.shtml" target="_blank" rel="noopener noreferrer">中国外交部 · 2026年12月24日外交部发言人郭嘉昆主持例行记者会</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>AI 创业者、芯片与云计算从业者</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>3. 上海公布 AI 微型企业扶持政策，词元补贴每月最高 5000 元</h3>
-  <p class="what"><strong>发生了什么：</strong>上海市政府办公厅 12 月 23 日公开实施意见，支持以 AI 驱动经营的初创微型企业，文件称这类企业为 OPC。市区两级将依托 OPC 社区，通过市级平台发放词元补贴额度。官方解读明确，每家企业每月基础额度最高 5000 元，累计最高 5 万元。政策还提出支持社区工位登记，并组织企业与首批应用场景和订单对接。</p>
-  <p class="why"><strong>为什么重要：</strong>模型调用补贴能减轻小团队做原型和试运营的支出。能否通过社区接触到首批客户和真实业务场景，将决定扶持能走多远。</p>
+  <h3>3. 智谱公开 GLM-5.4 权重，提供 MXFP8 和 BF16 两版</h3>
+  <p class="what"><strong>发生了什么：</strong>智谱于 12 月 23 日在 Hugging Face 公开旗舰模型 GLM-5.4 的 MXFP8 和 BF16 权重。这次开放的是此前已通过托管服务提供的模型，按 48 小时规则补录。vLLM 给出的规格是总参数约 7,540 亿，每个词元激活约 320 亿，支持约 100 万词元上下文。模型会复用解码器中间 28 层的权重，逐词元执行两遍。</p>
+  <p class="why"><strong>为什么重要：</strong>有多卡基础设施的团队可以把模型部署在自己控制的环境里。循环层减少了同等执行深度所需存储的权重，第二遍计算仍会占用推理资源，自托管的成本也要把这部分算进去。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>上海市人民政府办公厅</li><li><strong>链接：</strong><a href="https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html" target="_blank" rel="noopener noreferrer">上海市人民政府办公厅 · 上海市关于加快人工智能驱动创新创业生态建设的实施意见</a>、<a href="https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html" target="_blank" rel="noopener noreferrer">上海市人民政府办公厅 · 《上海市关于加快人工智能驱动创新创业生态建设的实施意见》解读</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>上海创业者、小型 AI 产品团队</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
+    <ul><li><strong>来源：</strong>智谱 Hugging Face、vLLM</li><li><strong>链接：</strong><a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer">智谱 Hugging Face · GLM-5.4 模型卡</a>、<a href="https://huggingface.co/zai-org/GLM-5.4/commits/main" target="_blank" rel="noopener noreferrer">智谱 Hugging Face · GLM-5.4 权重仓库提交记录</a>、<a href="https://huggingface.co/zai-org/GLM-5.4-BF16" target="_blank" rel="noopener noreferrer">智谱 Hugging Face · GLM-5.4-BF16 模型卡</a>、<a href="https://vllm.ai/blog/2026-12-23-glm54-day0" target="_blank" rel="noopener noreferrer">vLLM · GLM-5.4 on vLLM: Day-0 Support for Large Looped Model</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>模型开发者、企业 AI 平台团队</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
   </details>
 </div>
 <div class="news-card">
-  <h3>4. OpenAI 升级金融版 ChatGPT，加入自然语言公司筛选</h3>
-  <p class="what"><strong>发生了什么：</strong>OpenAI 在标注美国当地 12 月 22 日的公告中，为金融版 ChatGPT 接入 GPT‑6.3 Astra，加入自然语言公司筛选并改进金融文档搜索。同时接入 LSEG I/B/E/S 的市场一致预期数据和 Grata Intelligence 的非上市公司数据。更新面向银行、资管机构和投资公司等金融机构，现有 ChatGPT Enterprise 客户可通过客户团队申请开通。</p>
-  <p class="why"><strong>为什么重要：</strong>研究人员可以在同一界面筛公司、查财报，再把实际业绩与市场预期对照。金融助手的实用性也因此更依赖数据覆盖和出处是否便于追溯。</p>
+  <h3>4. 潞晨科技披露昇腾世界模型训练与仿真评测结果</h3>
+  <p class="what"><strong>发生了什么：</strong>据 IT 之家 12 月 24 日援引华为计算公告，潞晨科技用 Colossal-AI 在 6 台服务器、共 48 张昇腾加速卡上训练 Cosmos3-Edge，并在 RoboLab 中做了闭环仿真评测。项目官方仓库确认了 48 卡训练配置。潞晨在同一训练配方下测得端到端算效为所选海外平台官方框架的 1.48 倍，并按测试时的市场租赁价估算，单样本算力成本约低 65%。</p>
+  <p class="why"><strong>为什么重要：</strong>机器人团队能看到一条从国产集群训练走到仿真评测的具体路径。算效和成本数字来自项目方所选的对照配置，能否迁移到其他模型以及真实机器人任务，还有待验证。</p>
   <details class="meta">
     <summary>来源 · 核查 · 评分</summary>
-    <ul><li><strong>来源：</strong>OpenAI</li><li><strong>链接：</strong><a href="https://openai.com/index/chatgpt-financial-services-updates/" target="_blank" rel="noopener noreferrer">OpenAI · The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>金融从业者、企业 AI 产品团队</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
+    <ul><li><strong>来源：</strong>IT之家、Colossal-AI GitHub</li><li><strong>链接：</strong><a href="https://m.ithome.com/html/1047237.htm" target="_blank" rel="noopener noreferrer">IT之家 · 华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路</a>、<a href="https://github.com/hpcaitech/ColossalAI/blob/main/README.md" target="_blank" rel="noopener noreferrer">Colossal-AI GitHub · Colossal-AI README：Cosmos3 World Model on Ascend NPU &amp; CUDA</a></li><li><strong>核查状态：</strong>部分核实</li><li><strong>影响对象：</strong>具身智能团队、训练基础设施开发者</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>中</li></ul>
   </details>
 </div>
-</div>
-<div class="section">
-  <div class="section-title">持续关注</div>
-  <div class="tracking-card"><p><strong>特朗普就 AI 芯片出口案提出更窄的限制范围</strong></p>
-<p>路透报道，特朗普于美国当地 12 月 23 日凌晨表示，建议限制英伟达 Blackwell 及未来顶级芯片对华销售，同时允许其他芯片继续出售。是否签署国会通过的法案仍待明确。</p>
-<p>核查状态：已核实；可信度：高</p>
-<p>关注白宫是否宣布签署或否决 S. 6088，以及后续官方文件如何界定受限芯片和远程算力。</p></div>
 </div>
 <div class="section">
   <div class="section-title">对普通人的影响</div>
-  <div class="section-card"><ul><li>人形机器人练习洗碗的最新进展发生在研究设施，真实家庭里的稳定性还得靠更多场景验证。</li></ul></div>
+  <div class="section-card"><ul><li>已获得音频生成功能的付费用户做视频、动画或游戏原型时，可以在 ChatGPT Work 或 Codex 里用文字描述音效及其出现时机。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">对学习者 / 开发者的影响</div>
-  <div class="section-card"><ul><li>对分类、工具选择或视觉定位这类输出明确的任务，商汤开放权重让开发者可以把这一步放在本地运行。</li></ul></div>
+  <div class="section-card"><ul><li>GLM-5.4 有了可下载权重和 vLLM 适配，具备多卡条件的团队可以自行部署，并自行决定数据和推理服务放在哪里。</li><li>Colossal-AI 的 48 卡训练配置为评估昇腾上的世界模型微调提供了一个具体参照，仿真结果也给出了可对照的任务表现。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">对创业者的影响</div>
-  <div class="section-card"><ul><li>上海的扶持覆盖模型调用和场景对接。对已经找到垂直需求的小团队，首批试用客户尤其值得关注。</li><li>金融版 ChatGPT 把公司筛选、数据授权和原文检索做进同一工作流，这些是垂直 AI 产品可以具体比较的能力。</li></ul></div>
+  <div class="section-card"><ul><li>先进芯片法案的签署预期更明确了，依赖进口加速卡或海外云算力的团队，仍需等具体型号和许可细则才能判断采购影响。</li><li>项目音频生成可以缩短创意原型的制作周期，目前的开放范围适合人工参与的项目流程，批量接入仍取决于 API 开放。</li></ul></div>
 </div>
 <div class="section">
   <div class="section-title">我的判断</div>
-  <div class="judgment-card"><p>今天最值得留意的是 AI 开始接手更多有明确输入和结果的工作。商汤把输出收窄到分类和定位，OpenAI 把金融推理接到实际数据源，Figure 则把实体训练从单机演示推进到可分组比较的机队实验。三者的价值最终都要在各自的使用场景里兑现，尤其要看结果出了差错时，团队能否迅速找到原因并纠正。</p></div>
+  <div class="judgment-card"><p>今天最值得留意的是，AI 能力开放以后，谁能真正用起来，仍由交付条件决定。智谱把部署选择交给了有多卡资源的团队，潞晨给具身智能团队补上了一条国产算力路径，OpenAI 则把音频先交到创作者手里。与此同时，先进芯片的采购边界还在变化。判断这些进展能带来多少价值，得看它们能否进入团队已经在用的那套工具和基础设施。</p></div>
 </div>
 <div class="section">
   <div class="section-title">来源链接</div>
-  <ol class="source-list"><li><a href="https://huggingface.co/sensenova/SenseNova-Decision-4B" target="_blank" rel="noopener noreferrer">商汤 SenseNova · SenseNova-Decision-4B 模型卡</a></li><li><a href="https://www.ithome.com/1/046/560.htm" target="_blank" rel="noopener noreferrer">IT之家 · 商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型</a></li><li><a href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale" target="_blank" rel="noopener noreferrer">Figure · Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale</a></li><li><a href="https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet" target="_blank" rel="noopener noreferrer">TechRadar · Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet</a></li><li><a href="https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html" target="_blank" rel="noopener noreferrer">上海市人民政府办公厅 · 上海市关于加快人工智能驱动创新创业生态建设的实施意见</a></li><li><a href="https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html" target="_blank" rel="noopener noreferrer">上海市人民政府办公厅 · 《上海市关于加快人工智能驱动创新创业生态建设的实施意见》解读</a></li><li><a href="https://openai.com/index/chatgpt-financial-services-updates/" target="_blank" rel="noopener noreferrer">OpenAI · The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</a></li><li><a href="https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530" target="_blank" rel="noopener noreferrer">Reuters，经 Investing.com 刊载 · Trump says, ‘We’ll see’ when asked if he will sign AI chips export control bill</a></li><li><a href="https://www.govinfo.gov/app/details/BILLS-119s6088enr" target="_blank" rel="noopener noreferrer">美国政府出版局 · S. 6088 (ENR) — Export Controls Modernization Act of 2026</a></li></ol>
+  <ol class="source-list"><li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">OpenAI 帮助中心 · ChatGPT release notes</a></li><li><a href="https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015" target="_blank" rel="noopener noreferrer">OpenAI 开发者社区 · Sound generation in ChatGPT and Codex</a></li><li><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener noreferrer">OpenAI 帮助中心 · Generating sound in ChatGPT and Codex</a></li><li><a href="https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/" target="_blank" rel="noopener noreferrer">CBS News · Trump says he will sign export controls bill into law</a></li><li><a href="https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia" target="_blank" rel="noopener noreferrer">Axios · Trump says he will sign bill cracking down on chip exports</a></li><li><a href="https://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/202612/t20261224_12085866.shtml" target="_blank" rel="noopener noreferrer">中国外交部 · 2026年12月24日外交部发言人郭嘉昆主持例行记者会</a></li><li><a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer">智谱 Hugging Face · GLM-5.4 模型卡</a></li><li><a href="https://huggingface.co/zai-org/GLM-5.4/commits/main" target="_blank" rel="noopener noreferrer">智谱 Hugging Face · GLM-5.4 权重仓库提交记录</a></li><li><a href="https://huggingface.co/zai-org/GLM-5.4-BF16" target="_blank" rel="noopener noreferrer">智谱 Hugging Face · GLM-5.4-BF16 模型卡</a></li><li><a href="https://vllm.ai/blog/2026-12-23-glm54-day0" target="_blank" rel="noopener noreferrer">vLLM · GLM-5.4 on vLLM: Day-0 Support for Large Looped Model</a></li><li><a href="https://m.ithome.com/html/1047237.htm" target="_blank" rel="noopener noreferrer">IT之家 · 华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路</a></li><li><a href="https://github.com/hpcaitech/ColossalAI/blob/main/README.md" target="_blank" rel="noopener noreferrer">Colossal-AI GitHub · Colossal-AI README：Cosmos3 World Model on Ascend NPU &amp; CUDA</a></li></ol>
 </div>
 <div class="section">
   <div class="section-title">核查说明</div>
-  <div class="check-card"><p>本期核对截至北京时间 2026 年 12 月 24 日 08:40。Figure 与 OpenAI 的官方原文均标注美国当地 12 月 22 日，按跨时区的 48 小时规则补录。商汤 Hugging Face 模型卡标注 12 月 23 日，GitHub 仓库记为 12 月 22 日，正文采用模型卡日期，具体首发时刻未确认。上海政策按政府网页的公开日期计入。昨日英特尔线索未查到新的正式订单确认。</p></div>
+  <div class="check-card"><p>截稿时间为北京时间 2026 年 12 月 25 日 08:40。智谱权重按 48 小时规则补录，保留仓库的 12 月 23 日日期。OpenAI 更新日志标注 12 月 23 日，开发者公告标注 12 月 24 日。特朗普表态由 CBS News 和 Axios 交叉核对，中方立场查阅了外交部原文，NBC 采访原页无法打开。潞晨训练配置查阅了官方仓库，算效和成本数据来自 IT 之家转述的公司口径。</p></div>
 </div>
 </div>
 <script type="module" async src="/assets/js/analytics.js"></script>
