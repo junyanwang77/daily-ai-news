@@ -1,109 +1,98 @@
 # 每日 AI 要闻
 
-日期：2026-12-26
-新闻窗口：12月25日 08:40 — 12月26日 08:40（北京时间）
+日期：2026-12-27
+新闻窗口：12月26日 08:40 — 12月27日 08:40（北京时间）
 
 ## 先说结论
 
-- 蚂蚁 inclusionAI 开放 Ling-3.3-flash 权重，支持在百万词元上下文中处理文字、图片和视频。
+- Qwen Code 0.32.0 上线，网页版可查看多个智能体的任务进度、负责人和阻塞项。
 
-- 日本选定 Sakana AI 承担面向机器人等实体设备的 AI 研发项目，计划从预训练做起，并让智能体参与模型研发。
+- Kimi K3.2 Flash 新增 OpenRouter 自助 API，月之暗面自有平台仍需联系销售。
 
-- 阿姆斯特丹法院下令 Meta 在荷兰停售智能眼镜。印度则就前沿模型是否应在上线前接受强制安全评估征求意见。
+- vLLM 0.36.0 把 Qwen4 混合专家模型的部署支持扩展到 NVIDIA、AMD 和英特尔平台。
 
-## 今日最值得关注的 4 件事
+## 今日最值得关注的 3 件事
 
-本期经核查选入 4 条主新闻。
+本期经核查选入 3 条主新闻。
 
-### 1. 蚂蚁开放 Ling-3.3-flash 权重，支持百万词元多模态输入
+### 1. Qwen Code 0.32.0 增加多智能体任务面板
 
-- 来源：蚂蚁 inclusionAI、Hugging Face
-- 链接：[蚂蚁 inclusionAI · Ling-3.3-flash 官方模型卡](https://huggingface.co/inclusionAI/Ling-3.3-flash)、[Hugging Face · Ling-3.3-flash 仓库提交记录](https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main)
+- 来源：Qwen Code 官方 GitHub
+- 链接：[Qwen Code 官方 GitHub · Release v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0)、[Qwen Code 官方 GitHub · Qwen Code Desktop v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0)
 - 核查状态：已核实
-- 影响对象：模型部署团队、开发者
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：蚂蚁 inclusionAI 在 12 月 24 日将 Ling-3.3-flash 权重上传至 Hugging Face，25 日继续更新模型卡与部署说明。权重采用 MIT 许可证。模型支持文字、图片和视频输入，上下文最长 100 万词元，总参数 5600 亿，每个词元激活 250 亿参数。团队在模型卡中披露，新版在同一版本的 Artificial Analysis 智能指数上从前代的 30 分升至 41 分。
-
-- 为什么重要：需要在自有环境里处理长文档、图表或视频的团队多了一个可部署的选择。官方百万词元配置示例使用 8 张 H200 或 B200，自托管仍有较高的显存和算力门槛。
-
-### 2. 日本选定 Sakana AI 从头研发语言模型和世界模型
-
-- 来源：日本新能源产业技术综合开发机构（NEDO）、Sakana AI
-- 链接：[日本新能源产业技术综合开发机构（NEDO） · 面向物理 AI 的模型研发项目实施方公告](https://www.nedo.go.jp/koubo/CD3_100447.html)、[Sakana AI · 入选日本经济产业省与 NEDO 研发项目的公告](https://sakana.ai/nedo-sawara/)
-- 核查状态：已核实
-- 影响对象：机器人团队、AI 研究人员、创始人
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：12 月 25 日，日本 NEDO 公布评审结果，从五份申请中选定 Sakana AI，项目覆盖 2026 至 2028 财年。Sakana AI 计划从预训练开始开发两类模型，一类是供智能体使用的语言模型，另一类从真实世界数据学习物理行为。团队还会让智能体参与研发，先在中小模型上验证训练和评估方法，再逐步扩大规模。
-
-- 为什么重要：日本把世界模型与 AI 辅助研发放进了同一个公共项目。项目能否缩短实验周期，以及小模型上验证的方法能否扩展到大模型，将决定这条路线能在多大程度上降低机器人模型的研发成本。
-
-### 3. 阿姆斯特丹法院下令 Meta 在荷兰停售智能眼镜
-
-- 来源：阿姆斯特丹地区法院
-- 链接：[阿姆斯特丹地区法院 · Verkoop Meta-bril in Nederland verboden](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden)
-- 核查状态：已核实
-- 影响对象：智能硬件产品团队、消费者
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：阿姆斯特丹地区法院于当地时间 12 月 24 日公布临时裁决，要求 Meta 立即停止在荷兰销售相关智能眼镜，并停止处理眼镜录下的荷兰居民影像及将其用于 AI 训练。法院认为，设备对旁观者的隐私保护不足，Meta 也未说明处理相关个人数据的合法依据。若 Meta 自 2027 年 1 月 18 日起仍未遵守禁令，将面临每日 10 万欧元、累计最高 1000 万欧元的罚款。
-
-- 为什么重要：戴眼镜的人可以同意产品条款，被拍到的人却可能根本不知道自己进入了镜头。法院把旁观者保护以及影像进入 AI 系统后的处理方式，都纳入了产品能否继续销售的判断。
-
-### 4. 印度就前沿 AI 模型上线前强制安全评估征求意见
-
-- 来源：印度电子和信息技术部（MeitY）、ThePrint
-- 链接：[印度电子和信息技术部（MeitY） · Regulatory Framework for Artificial Intelligence in India](https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf#page=1)、[ThePrint · Under MeitY’s proposed framework, AI models may face mandatory safety tests before India release](https://theprint.in/tech/under-meitys-proposed-framework-ai-models-may-face-mandatory-safety-tests-before-india-release/3135912/)
-- 核查状态：已核实
-- 影响对象：出海产品团队、模型提供商
+- 影响对象：开发者、研发团队
 - 重要性评分：7
 - 可信度：高
 
-- 发生了什么：印度电子和信息技术部于当地时间 12 月 24 日发布 AI 监管框架征求意见稿。草案询问，是否应按能力、规模、算力或覆盖范围设定门槛，要求通用或前沿模型在印度发布或部署前接受强制安全评估。它也征求如何在原始开发者与微调、改造或再分发模型的团队之间分配责任。相关要求仍处于公开征询阶段。
+- 发生了什么：12 月 26 日，Qwen Code 发布命令行与桌面端 0.32.0。网页版新增会话内的智能体团队面板，创建团队后可查看任务进度、负责人和阻塞项。服务端也改为直接从已安装的目录运行技能，保留相对路径导入、权限和钩子的正常行为。这是一项破坏性变更，依赖旧版逐轮复制行为的集成需要适配。
 
-- 为什么重要：如果上线前评估进入正式规则，印度市场的发布安排就可能取决于模型能力和部署方式。使用第三方开放权重的团队，也可能因改造或再分发而承担相应义务。
+- 为什么重要：多个智能体并行工作时，任务面板把分工和卡点放到同一处，开发者可以直接看出哪一步需要接手。
+
+### 2. Kimi K3.2 Flash 开放 OpenRouter 自助调用
+
+- 来源：OpenRouter、月之暗面
+- 链接：[OpenRouter · Kimi K3.2 Flash — API Pricing & Benchmarks](https://openrouter.ai/moonshotai/kimi-k3.2-flash)、[月之暗面 · Kimi API 开放平台模型推理价格说明](https://platform.kimi.com/docs/pricing/chat)
+- 核查状态：已核实
+- 影响对象：开发者、AI 产品团队
+- 重要性评分：8
+- 可信度：高
+
+- 发生了什么：OpenRouter 的模型页将 Kimi K3.2 Flash 的上线日期标为 12 月 25 日。开发者现在可以用 OpenRouter 的 API 密钥调用，由月之暗面提供推理服务。价格为每百万词元输入 0.30 美元、输出 1.20 美元，支持约 105 万词元上下文和图像、视频输入。月之暗面的自有 API 文档仍指向销售渠道。OpenRouter 路由始终开启推理，视频须以 Base64 数据提交。
+
+- 为什么重要：已经接入 OpenRouter 的团队可以直接把这款模型用到文档抽取或视频理解原型里，省去单独开通模型厂商账号和接口的等待。
+
+### 3. vLLM 0.36.0 扩大 Qwen4 的跨硬件部署支持
+
+- 来源：vLLM 官方 GitHub、PyPI
+- 链接：[vLLM 官方 GitHub · Release v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)、[PyPI · vLLM 0.36.0 发布与安装包](https://pypi.org/project/vllm/0.36.0/)、[PyPI · vLLM 0.36.0 安装包上传时间](https://pypi.org/pypi/vllm/0.36.0/json)
+- 核查状态：已核实
+- 影响对象：推理基础设施与模型部署团队
+- 重要性评分：8
+- 可信度：高
+
+- 发生了什么：vLLM 0.36.0 于 12 月 25 日发布，PyPI 安装包于北京时间当天 18 时许上传。新版为 Qwen4 混合专家模型增加了 NVIDIA、AMD ROCm 和英特尔 XPU 支持，并在 NVIDIA Hopper 上加入原生 FP8 键值缓存注意力。项目方报告，针对 GLM-5.3-Flash 的专用解码路径在 Hopper 上把端到端吞吐提高了 11.8% 至 12.0%。
+
+- 为什么重要：拥有不同厂商加速卡的团队可以用同一套推理引擎部署 Qwen4，减少为硬件差异维护多套服务的工作。
 
 ## 持续关注
 
-- **摩尔线程预热下一代训练 GPU 与桌面显卡**
+- **软银据报暂缓 SB Energy 上市**
 
-IT之家 12 月 25 日报道，摩尔线程为 12 月 29 至 30 日的开发者大会发布了两张产品预热海报，分别指向大型模型训练与推理、桌面图形与端侧 AI 推理。报道将训练产品指向 S6000，并称其瞄准十万卡集群。
+12 月 25 日，彭博据知情人士报道，软银暂缓旗下 SB Energy 上市计划。SB Energy 负责开发 OpenAI 在俄亥俄州的数据中心园区，并向媒体表示首期仍以 2028 年投运为目标。SEC 公开记录仍列有 11 月提交的修订招股书。
 
 核查状态：部分核实；可信度：中
 
-关注大会是否公布正式型号、显存配置、集群实测和交付时间。
+关注 SB Energy 是否更新或撤回上市申请，以及俄亥俄州首期工程融资何时落实。
 
 ## 对普通人的影响
 
-- 智能眼镜的隐私问题也关系到路人。荷兰裁决同时约束了设备销售和 Meta 对相关录制影像的后续处理。
+- 用 AI 协作写代码时，网页版的任务面板让人能看到不同智能体分别在做什么、卡在哪里。
 
 ## 对学习者 / 开发者的影响
 
-- Ling-3.3-flash 可用于自托管的长文档和视频分析，但部署预算要按完整权重和实际上下文长度估算，每词元激活参数量只反映其中一部分开销。
+- 接入 OpenRouter 版 Kimi K3.2 Flash 时，视频上传需走 Base64，采样参数也要遵循该模型的接口限制。
+
+- 在多种加速卡上部署 Qwen4 的团队，可以用 vLLM 0.36.0 统一服务框架，并按硬件选择对应的安装包。
 
 ## 对创业者的影响
 
-- 在印度提供前沿模型或基于此类模型做二次分发的团队，可能面临新的上市条件。草案中直接影响发布安排的是评估门槛，以及原始开发者和下游团队各自承担的义务。
+- OpenRouter 的自助接入让产品团队能更快验证低价多模态方案，模型厂商直连的采购条件仍需单独确认。
 
 ## 我的判断
 
-开放权重让更多团队可以把模型部署到自己的环境，Sakana 的项目则试图把 AI 带进模型研发本身。越往下走，决定产品能否落地的条件越具体。长视频能否在现有算力上跑得起，眼镜拍到的路人数据能否合法处理，以及模型进入新市场前要经过哪些评估，都会直接影响产品能做什么、在哪里推出。
+今天的变化集中在模型怎么用起来。Kimi 多了一条自助接入路线，vLLM 让同一模型能跑在更多硬件上，Qwen Code 则让智能体的分工更容易追踪。对产品团队来说，这些改动分别缩短了接入、部署和人工接手的距离，价值会直接体现在日常工作里。
 
 ## 来源链接
 
-1. [蚂蚁 inclusionAI · Ling-3.3-flash 官方模型卡](https://huggingface.co/inclusionAI/Ling-3.3-flash)
-2. [Hugging Face · Ling-3.3-flash 仓库提交记录](https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main)
-3. [日本新能源产业技术综合开发机构（NEDO） · 面向物理 AI 的模型研发项目实施方公告](https://www.nedo.go.jp/koubo/CD3_100447.html)
-4. [Sakana AI · 入选日本经济产业省与 NEDO 研发项目的公告](https://sakana.ai/nedo-sawara/)
-5. [阿姆斯特丹地区法院 · Verkoop Meta-bril in Nederland verboden](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden)
-6. [印度电子和信息技术部（MeitY） · Regulatory Framework for Artificial Intelligence in India](https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf#page=1)
-7. [ThePrint · Under MeitY’s proposed framework, AI models may face mandatory safety tests before India release](https://theprint.in/tech/under-meitys-proposed-framework-ai-models-may-face-mandatory-safety-tests-before-india-release/3135912/)
-8. [IT之家 · 国内首款光追显卡来了！摩尔线程 MDC 2026 将发布下一代桌面 GPU](https://m.ithome.com/html/1047448.htm)
+1. [Qwen Code 官方 GitHub · Release v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0)
+2. [Qwen Code 官方 GitHub · Qwen Code Desktop v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0)
+3. [OpenRouter · Kimi K3.2 Flash — API Pricing & Benchmarks](https://openrouter.ai/moonshotai/kimi-k3.2-flash)
+4. [月之暗面 · Kimi API 开放平台模型推理价格说明](https://platform.kimi.com/docs/pricing/chat)
+5. [vLLM 官方 GitHub · Release v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
+6. [PyPI · vLLM 0.36.0 发布与安装包](https://pypi.org/project/vllm/0.36.0/)
+7. [PyPI · vLLM 0.36.0 安装包上传时间](https://pypi.org/pypi/vllm/0.36.0/json)
+8. [美国证券交易委员会 · SB Energy 第三次修订招股书](https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm)
 
 ## 核查说明
 
-本期对照近五天归档去重。Ling 权重上传、荷兰法院公告和印度征求意见稿均标注原始日期，按 48 小时规则补录。Ling 的首次公开可见时刻未能从仓库精确确定，评测数字沿用发布方口径。
+以北京时间 2026 年 12 月 27 日 08:40 为截点。Qwen Code 落在 24 小时窗口内。Kimi 的新 API 渠道、vLLM 版本和 SB Energy 线索按 48 小时规则补录，均保留了原始发布日期。已核对官方发布页、API 文档和 SEC 文件。SB Energy 暂缓上市的说法见 The Next Web 对彭博的转述，彭博原文未能打开。
