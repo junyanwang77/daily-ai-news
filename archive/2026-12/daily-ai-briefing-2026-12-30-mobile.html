@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 AI 要闻 - 2026-12-30</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  background: #f2f2f7;
+  color: #1c1c1e;
+  padding: 16px;
+}
+.container { max-width: 720px; margin: 0 auto; }
+.page-header {
+  background: #111;
+  color: #fff;
+  border-radius: 16px;
+  padding: 22px 20px 20px;
+  margin-bottom: 16px;
+}
+.page-header h1 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+.page-header .meta-info { font-size: 13px; color: rgba(255,255,255,.55); }
+.section { margin-bottom: 24px; }
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #888;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.summary-box {
+  background: #fff;
+  border-left: 4px solid #0b57d0;
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+ul.summary-list { list-style: none; padding: 0; }
+ul.summary-list li { padding: 4px 0; font-size: 15px; color: #333; line-height: 1.65; }
+ul.summary-list li::before { content: "· "; color: #0b57d0; font-weight: 700; }
+.news-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+.news-card h3 { font-size: 16px; font-weight: 700; margin: 0 0 10px; line-height: 1.4; }
+.news-card .what, .news-card .why {
+  font-size: 15px; color: #333; line-height: 1.7; margin: 6px 0;
+}
+details.meta { margin-top: 12px; }
+details.meta summary {
+  font-size: 12px; color: #aaa; cursor: pointer; list-style: none;
+  padding: 8px 0 0; border-top: 1px solid #f0f0f0;
+  -webkit-tap-highlight-color: transparent;
+}
+details.meta summary::-webkit-details-marker { display: none; }
+details.meta summary::before { content: "▸  "; }
+details.meta[open] summary::before { content: "▾  "; }
+details.meta ul { margin: 10px 0 0; padding: 0; list-style: none; font-size: 13px; color: #666; line-height: 1.6; }
+details.meta ul li { padding: 3px 0; word-break: break-all; }
+details.meta a { color: #0b57d0; word-break: break-all; }
+.tracking-card {
+  background: #f8f8f8; border-radius: 10px; padding: 14px 16px;
+  margin-bottom: 10px; font-size: 14px; color: #555; line-height: 1.6;
+}
+.section-card {
+  background: #fff; border-radius: 14px; padding: 18px; margin-bottom: 14px;
+  font-size: 15px; color: #333; line-height: 1.7;
+}
+.section-card p { margin-bottom: 10px; }
+.section-card p:last-child { margin-bottom: 0; }
+.section-card ol, .section-card ul { padding-left: 20px; margin-bottom: 10px; }
+.section-card li { margin-bottom: 6px; }
+.judgment-card {
+  background: #f0f7ff; border-left: 4px solid #0b57d0; border-radius: 12px;
+  padding: 18px; font-size: 15px; color: #1c3a6e; line-height: 1.75;
+}
+.judgment-card p { margin-bottom: 10px; }
+.judgment-card p:last-child { margin-bottom: 0; }
+ol.source-list {
+  background: #fff; border-radius: 14px; padding: 18px 18px 18px 36px;
+  font-size: 13px; color: #555; line-height: 1.7;
+}
+ol.source-list li { margin-bottom: 8px; word-break: break-all; }
+ol.source-list a { color: #0b57d0; }
+.check-card {
+  background: #fffaf0; border-radius: 12px; padding: 16px 18px;
+  font-size: 14px; color: #666; line-height: 1.7;
+}
+.check-card p { margin-bottom: 8px; }
+.check-card p:last-child { margin-bottom: 0; }
+.check-card ul { padding-left: 18px; }
+.offline-notice {
+  background: #fff3cd; color: #856404; border-radius: 12px;
+  padding: 14px 16px; margin-bottom: 16px; font-size: 15px;
+}
+a { color: #0b57d0; word-break: break-all; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="page-header">
+  <h1>每日 AI 要闻</h1>
+  <div class="meta-info">2026-12-30<br>新闻窗口：12月29日 08:40 — 12月30日 08:40（北京时间）</div>
+</div>
+<div class="section">
+  <div class="section-title">先说结论</div>
+  <div class="summary-box"><ul class="summary-list"><li>摩尔线程正式发布旗舰 GPU S6000 和 256 卡超节点，十万卡级集群方案仍待商业验证。</li><li>OpenBMB 开放 MiniCPM-o 5.5 权重，开发者可以自行部署能边看、边听、边调用工具的模型。</li><li>腾讯「小元」上架安卓应用商店，韩国 Kakao 在 KakaoTalk 内启动 Hearts 的小范围测试。</li><li>美国众议院委员会宣布于 2027 年 2 月举行 AI 听证会，五家科技公司的首席执行官列入证人名单。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">今日最值得关注的 4 件事</div>
+  <p style="font-size:14px;color:#888;margin-bottom:12px;">本期经核查选入 4 条主新闻。</p>
+  <div class="news-card">
+  <h3>1. 摩尔线程发布 S6000，推出十万卡级集群方案</h3>
+  <p class="what"><strong>发生了什么：</strong>摩尔线程把此前预告的新品带到了 12 月 29 日的 MUSA 开发者大会。公司发布了面向大模型训练和推理的旗舰 GPU MTT S6000、配套服务器和支持 256 颗 GPU 高速互联的 C256 超节点，并推出以超节点为扩展单元的十万卡级「夸娥 3.0」集群方案。摩尔线程在会上称，S6000 的 AI 算力达到上一代 S5000 的 3 倍。按公司当日公告，新品仍在与客户进行技术对接和订单沟通，尚未形成销售收入，十万卡方案也有待商业化验证。</p>
+  <p class="why"><strong>为什么重要：</strong>256 卡超节点让客户有了更具体的系统可评估。大模型训练能否从这个规模继续扩展，取决于跨节点通信、故障恢复和实际训练效率。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>摩尔线程（新浪财经转载公司公告）、财新</li><li><strong>链接：</strong><a href="https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12788744&amp;stockid=688795" target="_blank" rel="noopener noreferrer">摩尔线程（新浪财经转载公司公告） · 摩尔线程关于发布新产品的自愿性披露公告</a>、<a href="https://www.caixin.com/2026-12-29/102520082.html" target="_blank" rel="noopener noreferrer">财新 · 摩尔线程发布旗舰GPU S6000 推出十万卡级算力集群方案</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>算力采购团队、基础设施工程师、模型公司</li><li><strong>重要性评分：</strong>9</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>2. MiniCPM-o 5.5 开放权重，实时对话中可调用工具</h3>
+  <p class="what"><strong>发生了什么：</strong>OpenBMB 于 12 月 29 日以 Apache 2.0 许可开放 MiniCPM-o 5.5 的代码和权重，并公布了原精度 BF16 与多种量化版本的部署文档。这个混合专家模型总计约 350 亿参数，每个词元激活约 30 亿。它可以持续接收麦克风和摄像头输入，在说话的同时调用工具，用户中途插话时也能改变任务。</p>
+  <p class="why"><strong>为什么重要：</strong>做语音助手或远程操作指导的团队，可以自行部署模型，在同一次交互里处理画面变化、用户插话和工具返回。完整部署的内存需求还取决于权重格式和推理引擎。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>OpenBMB · GitHub、OpenBMB · Hugging Face</li><li><strong>链接：</strong><a href="https://github.com/OpenBMB/MiniCPM-o/pull/1182" target="_blank" rel="noopener noreferrer">OpenBMB · GitHub · Open-source release of MiniCPM-o 5.5</a>、<a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener noreferrer">OpenBMB · Hugging Face · MiniCPM-o 5.5 模型卡与权重</a>、<a href="https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md" target="_blank" rel="noopener noreferrer">OpenBMB · GitHub · MiniCPM-o 5.5 官方部署指南</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>语音与视频产品团队、模型部署开发者</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>3. 腾讯「小元」上架安卓，Kakao 在聊天应用内测试 Hearts</h3>
+  <p class="what"><strong>发生了什么：</strong>腾讯元宝团队的独立助手「小元」12 月 25 日先上架苹果 App Store，29 日扩展到小米、华为、vivo 等安卓商店，使用仍需邀请码。它可帮用户点外卖、叫车，也能在获得授权后管理会议，下单和拨打电话前会请用户确认。同一天，韩国 Kakao 开始在 KakaoTalk 内向获选用户测试 Hearts。用户可以用语音或文字请它找聊天记录、发消息或转账，发消息和转账等操作同样设有确认步骤。</p>
+  <p class="why"><strong>为什么重要：</strong>腾讯用独立应用串起生活服务，Kakao 把助手放进用户已有的聊天和支付流程。两种入口都在试同一件事：用户能否用一句话开始办事，又能在真正下单或转账前看清后果。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>腾讯 · App Store、IT之家、Kakao、韩联社</li><li><strong>链接：</strong><a href="https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699" target="_blank" rel="noopener noreferrer">腾讯 · App Store · 小元 - 你的个人AI</a>、<a href="https://m.ithome.com/html/1049362.htm" target="_blank" rel="noopener noreferrer">IT之家 · 腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店</a>、<a href="https://hearts.kakao.com/" target="_blank" rel="noopener noreferrer">Kakao · Hearts 官方产品页</a>、<a href="https://www.yna.co.kr/view/AKR20261229089500017?section=industry/technology-science" target="_blank" rel="noopener noreferrer">韩联社 · Kakao 启动 AI 助手 Hearts 封闭测试，计划明年上半年正式推出</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>消费产品团队、移动开发者、普通用户</li><li><strong>重要性评分：</strong>7</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+<div class="news-card">
+  <h3>4. 美国众议院委员会定于明年 2 月向五位科技公司 CEO 问询 AI</h3>
+  <p class="what"><strong>发生了什么：</strong>美东时间 12 月 29 日，美国众议院能源与商业委员会候任主席弗兰克·帕隆宣布，委员会将于 2027 年 2 月 9 日举行 AI 听证会。官方证人名单包括 Anthropic 的达里奥·阿莫代伊、OpenAI 的萨姆·奥尔特曼、Google 和 Alphabet 的桑达尔·皮查伊、Meta 的马克·扎克伯格，以及 SpaceX 的埃隆·马斯克。帕隆表示，希望国会为 AI 制定可执行的规则，目前公布的是听证安排和证人名单。</p>
+  <p class="why"><strong>为什么重要：</strong>几家主要模型开发商将在同一场公开听证会上回应国会议员。届时可以看到，哪些安全责任最有可能从企业自愿承诺进入联邦立法讨论。</p>
+  <details class="meta">
+    <summary>来源 · 核查 · 评分</summary>
+    <ul><li><strong>来源：</strong>美国众议院能源与商业委员会民主党办公室、美联社</li><li><strong>链接：</strong><a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos" target="_blank" rel="noopener noreferrer">美国众议院能源与商业委员会民主党办公室 · Pallone Announces February 9 Hearing with AI CEOs</a>、<a href="https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0" target="_blank" rel="noopener noreferrer">美联社 · AI leaders to testify before Congress as security fears grow</a></li><li><strong>核查状态：</strong>已核实</li><li><strong>影响对象：</strong>AI 公司创始人、政策与安全团队</li><li><strong>重要性评分：</strong>8</li><li><strong>可信度：</strong>高</li></ul>
+  </details>
+</div>
+</div>
+<div class="section">
+  <div class="section-title">持续关注</div>
+  <div class="tracking-card"><p><strong>上海公布「模塑申城」新实施方案</strong></p>
+<p>上海市政府办公厅 12 月 29 日公开方案，将重点领域智能体应用普及率达到 85%、推动 2 万台具身智能机器人进入实景应用、带动 AI 产业规模超过 8500 亿元列为 2028 年目标。</p>
+<p>核查状态：已核实；可信度：高</p>
+<p>关注各区何时开放首批试点场景，以及智能体应用普及率采用什么统计口径。</p></div>
+</div>
+<div class="section">
+  <div class="section-title">对普通人的影响</div>
+  <div class="section-card"><ul><li>个人助手开始接手叫车、发消息和排会议等日常操作。本期两款产品都处于有限开放阶段，涉及下单或转账仍要用户确认。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">对学习者 / 开发者的影响</div>
+  <div class="section-card"><ul><li>MiniCPM-o 5.5 的权重和部署文档已经公开，实时音视频应用可以把用户插话、画面变化和工具调用放在同一次交互中处理。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">对创业者的影响</div>
+  <div class="section-card"><ul><li>腾讯和 Kakao 展示了两条产品路径。独立助手要接通外部服务，内嵌助手可以借助现有的聊天、日程或支付入口。两者都要让用户在执行前看清将要发生什么。</li></ul></div>
+</div>
+<div class="section">
+  <div class="section-title">我的判断</div>
+  <div class="judgment-card"><p>今天最值得看的是 AI 被交付给用户的方式。MiniCPM-o 把实时交互交给可自行部署的模型，腾讯和 Kakao 则把交互接到订单、消息和支付上。模型可以一边听一边办事，产品团队就得决定它在哪一步停下来等人确认。底层算力也在经历类似的验证，摩尔线程已经拿出了可评估的超节点，下一步要看客户能否把它稳定扩成训练集群。</p></div>
+</div>
+<div class="section">
+  <div class="section-title">来源链接</div>
+  <ol class="source-list"><li><a href="https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12788744&amp;stockid=688795" target="_blank" rel="noopener noreferrer">摩尔线程（新浪财经转载公司公告） · 摩尔线程关于发布新产品的自愿性披露公告</a></li><li><a href="https://www.caixin.com/2026-12-29/102520082.html" target="_blank" rel="noopener noreferrer">财新 · 摩尔线程发布旗舰GPU S6000 推出十万卡级算力集群方案</a></li><li><a href="https://github.com/OpenBMB/MiniCPM-o/pull/1182" target="_blank" rel="noopener noreferrer">OpenBMB · GitHub · Open-source release of MiniCPM-o 5.5</a></li><li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" target="_blank" rel="noopener noreferrer">OpenBMB · Hugging Face · MiniCPM-o 5.5 模型卡与权重</a></li><li><a href="https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md" target="_blank" rel="noopener noreferrer">OpenBMB · GitHub · MiniCPM-o 5.5 官方部署指南</a></li><li><a href="https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699" target="_blank" rel="noopener noreferrer">腾讯 · App Store · 小元 - 你的个人AI</a></li><li><a href="https://m.ithome.com/html/1049362.htm" target="_blank" rel="noopener noreferrer">IT之家 · 腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店</a></li><li><a href="https://hearts.kakao.com/" target="_blank" rel="noopener noreferrer">Kakao · Hearts 官方产品页</a></li><li><a href="https://www.yna.co.kr/view/AKR20261229089500017?section=industry/technology-science" target="_blank" rel="noopener noreferrer">韩联社 · Kakao 启动 AI 助手 Hearts 封闭测试，计划明年上半年正式推出</a></li><li><a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos" target="_blank" rel="noopener noreferrer">美国众议院能源与商业委员会民主党办公室 · Pallone Announces February 9 Hearing with AI CEOs</a></li><li><a href="https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0" target="_blank" rel="noopener noreferrer">美联社 · AI leaders to testify before Congress as security fears grow</a></li><li><a href="https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html?siteId=1" target="_blank" rel="noopener noreferrer">上海市人民政府 · 上海市关于深入推进“模塑申城”加快智能经济发展的实施方案</a></li></ol>
+</div>
+<div class="section">
+  <div class="section-title">核查说明</div>
+  <div class="check-card"><p>本期覆盖北京时间 2026 年 12 月 29 日 08:40 至 30 日 08:40，逐条打开所列来源并按提供的近五天归档去重。合并报道了同日推进的两款个人助手。摩尔线程由昨日预告升级为大会正式发布。集群商业化状态取自公司公告，算力倍数来自发布会厂商口径。</p></div>
+</div>
+</div>
+<script type="module" async src="/assets/js/analytics.js"></script>
+</body>
+</html>
