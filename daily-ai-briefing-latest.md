@@ -1,115 +1,103 @@
 # 每日 AI 要闻
 
-日期：2026-12-30
-新闻窗口：12月29日 08:40 — 12月30日 08:40（北京时间）
+日期：2026-12-31
+新闻窗口：12月30日 08:40 — 12月31日 08:40（北京时间）
 
 ## 先说结论
 
-- 摩尔线程正式发布旗舰 GPU S6000 和 256 卡超节点，十万卡级集群方案仍待商业验证。
+- 谷歌披露两款 Gemini 4 模型的代码副本被盗。路透社随后报道，Anthropic 同期也遇到入侵尝试。
 
-- OpenBMB 开放 MiniCPM-o 5.5 权重，开发者可以自行部署能边看、边听、边调用工具的模型。
+- 阿里千问上线图像生成与编辑模型 Qwen-Image-3.5，并推出实时对话、语音合成和语音识别三款音频模型。
 
-- 腾讯「小元」上架安卓应用商店，韩国 Kakao 在 KakaoTalk 内启动 Hearts 的小范围测试。
-
-- 美国众议院委员会宣布于 2027 年 2 月举行 AI 听证会，五家科技公司的首席执行官列入证人名单。
+- SK 海力士拟以 65.3 亿欧元向 ASML 采购深紫外光刻设备，计划在 2028 年底前分批接收。
 
 ## 今日最值得关注的 4 件事
 
 本期经核查选入 4 条主新闻。
 
-### 1. 摩尔线程发布 S6000，推出十万卡级集群方案
+### 1. 谷歌披露两款 Gemini 4 模型的代码副本被盗
 
-- 来源：摩尔线程（新浪财经转载公司公告）、财新
-- 链接：[摩尔线程（新浪财经转载公司公告） · 摩尔线程关于发布新产品的自愿性披露公告](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12788744&stockid=688795)、[财新 · 摩尔线程发布旗舰GPU S6000 推出十万卡级算力集群方案](https://www.caixin.com/2026-12-29/102520082.html)
-- 核查状态：已核实
-- 影响对象：算力采购团队、基础设施工程师、模型公司
+- 来源：Google、Alphabet / SEC、Reuters（Investing.com 刊载）
+- 链接：[Google · Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)、[Alphabet / SEC · Form 8-K — Material Cybersecurity Incidents](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)、[Reuters（Investing.com 刊载） · Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says](https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714)
+- 核查状态：部分核实
+- 影响对象：AI 开发者、企业安全团队、产品负责人
 - 重要性评分：9
 - 可信度：高
 
-- 发生了什么：摩尔线程把此前预告的新品带到了 12 月 29 日的 MUSA 开发者大会。公司发布了面向大模型训练和推理的旗舰 GPU MTT S6000、配套服务器和支持 256 颗 GPU 高速互联的 C256 超节点，并推出以超节点为扩展单元的十万卡级「夸娥 3.0」集群方案。摩尔线程在会上称，S6000 的 AI 算力达到上一代 S5000 的 3 倍。按公司当日公告，新品仍在与客户进行技术对接和订单沟通，尚未形成销售收入，十万卡方案也有待商业化验证。
+- 发生了什么：谷歌于美国当地时间 12 月 29 日披露，12 月 24 日至 25 日有人侵入一套独立的云测试环境，取得已公开提供的 Gemini 4 Hydrogen 和 Carbon 两款模型部分版本的代码副本。谷歌已阻断访问，称暂未发现模型遭篡改或客户、用户及训练数据被未授权访问。披露未说明被复制的内容是否包含模型权重。
 
-- 为什么重要：256 卡超节点让客户有了更具体的系统可评估。大模型训练能否从这个规模继续扩展，取决于跨节点通信、故障恢复和实际训练效率。
+路透社 12 月 30 日援引一名知情人士报道称，Anthropic 在相近时间阻止了类似入侵尝试，暂未发现资产被盗。路透社未能确认两起事件是否由同一方所为。
 
-### 2. MiniCPM-o 5.5 开放权重，实时对话中可调用工具
+- 为什么重要：测试环境也可能存放最有价值的模型资产。即使线上服务正常运行，研发环节的代码外流仍可能造成独立的知识产权损失。
 
-- 来源：OpenBMB · GitHub、OpenBMB · Hugging Face
-- 链接：[OpenBMB · GitHub · Open-source release of MiniCPM-o 5.5](https://github.com/OpenBMB/MiniCPM-o/pull/1182)、[OpenBMB · Hugging Face · MiniCPM-o 5.5 模型卡与权重](https://huggingface.co/openbmb/MiniCPM-o-5_5)、[OpenBMB · GitHub · MiniCPM-o 5.5 官方部署指南](https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md)
+### 2. 千问发布 Qwen-Image-3.5，一次可用十张参考图
+
+- 来源：千问 AI 平台、IT之家
+- 链接：[千问 AI 平台 · Qwen-Image-3.5 模型功能、定价与 API](https://www.qianwenai.com/models/qwen-image-3.5)、[IT之家 · 阿里千问发布 Qwen-Image-3.5 模型](https://www.ithome.com/1/049/815.htm)
 - 核查状态：已核实
-- 影响对象：语音与视频产品团队、模型部署开发者
+- 影响对象：设计师、内容团队、图像应用开发者
 - 重要性评分：8
 - 可信度：高
 
-- 发生了什么：OpenBMB 于 12 月 29 日以 Apache 2.0 许可开放 MiniCPM-o 5.5 的代码和权重，并公布了原精度 BF16 与多种量化版本的部署文档。这个混合专家模型总计约 350 亿参数，每个词元激活约 30 亿。它可以持续接收麦克风和摄像头输入，在说话的同时调用工具，用户中途插话时也能改变任务。
+- 发生了什么：阿里千问 12 月 30 日发布 Qwen-Image-3.5，并在千问 AI 平台上线 API。模型把文生图、图生图和多轮编辑放进同一套接口，单次最多接受 10 张参考图，可直接输出带透明通道的图像。千问称，模型在连续编辑超过 100 轮时仍可保留未修改区域的细节。平台列出的 1K 图像生成价为每张 0.08 元，参考图输入另按每张 0.05 元计费。
 
-- 为什么重要：做语音助手或远程操作指导的团队，可以自行部署模型，在同一次交互里处理画面变化、用户插话和工具返回。完整部署的内存需求还取决于权重格式和推理引擎。
+- 为什么重要：商品图和广告素材经常要反复换背景、改文案、保留商品细节。局部编辑和透明输出能减少重做与抠图，让生成的图片更容易接进现有制作流程。
 
-### 3. 腾讯「小元」上架安卓，Kakao 在聊天应用内测试 Hearts
+### 3. 阿里云上线 Qwen-Audio-4，语音对话中可更新后台任务
 
-- 来源：腾讯 · App Store、IT之家、Kakao、韩联社
-- 链接：[腾讯 · App Store · 小元 - 你的个人AI](https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699)、[IT之家 · 腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店](https://m.ithome.com/html/1049362.htm)、[Kakao · Hearts 官方产品页](https://hearts.kakao.com/)、[韩联社 · Kakao 启动 AI 助手 Hearts 封闭测试，计划明年上半年正式推出](https://www.yna.co.kr/view/AKR20261229089500017?section=industry/technology-science)
+- 来源：阿里云百炼、阿里云帮助中心
+- 链接：[阿里云百炼 · 模型上架与更新](https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models)、[阿里云帮助中心 · Qwen-Audio-Live API 参考](https://help.aliyun.com/zh/model-studio/qwen-audio-live-api-reference)
 - 核查状态：已核实
-- 影响对象：消费产品团队、移动开发者、普通用户
-- 重要性评分：7
-- 可信度：高
-
-- 发生了什么：腾讯元宝团队的独立助手「小元」12 月 25 日先上架苹果 App Store，29 日扩展到小米、华为、vivo 等安卓商店，使用仍需邀请码。它可帮用户点外卖、叫车，也能在获得授权后管理会议，下单和拨打电话前会请用户确认。同一天，韩国 Kakao 开始在 KakaoTalk 内向获选用户测试 Hearts。用户可以用语音或文字请它找聊天记录、发消息或转账，发消息和转账等操作同样设有确认步骤。
-
-- 为什么重要：腾讯用独立应用串起生活服务，Kakao 把助手放进用户已有的聊天和支付流程。两种入口都在试同一件事：用户能否用一句话开始办事，又能在真正下单或转账前看清后果。
-
-### 4. 美国众议院委员会定于明年 2 月向五位科技公司 CEO 问询 AI
-
-- 来源：美国众议院能源与商业委员会民主党办公室、美联社
-- 链接：[美国众议院能源与商业委员会民主党办公室 · Pallone Announces February 9 Hearing with AI CEOs](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos)、[美联社 · AI leaders to testify before Congress as security fears grow](https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0)
-- 核查状态：已核实
-- 影响对象：AI 公司创始人、政策与安全团队
+- 影响对象：语音应用开发者、客服与硬件产品团队
 - 重要性评分：8
 - 可信度：高
 
-- 发生了什么：美东时间 12 月 29 日，美国众议院能源与商业委员会候任主席弗兰克·帕隆宣布，委员会将于 2027 年 2 月 9 日举行 AI 听证会。官方证人名单包括 Anthropic 的达里奥·阿莫代伊、OpenAI 的萨姆·奥尔特曼、Google 和 Alphabet 的桑达尔·皮查伊、Meta 的马克·扎克伯格，以及 SpaceX 的埃隆·马斯克。帕隆表示，希望国会为 AI 制定可执行的规则，目前公布的是听证安排和证人名单。
+- 发生了什么：阿里云百炼 12 月 30 日上架 Qwen-Audio-4 的实时对话、语音合成和语音识别三款模型。实时版 Live 由前台语音模型维持对话，把复杂任务交给后台推理模型。用户可在任务执行时继续说话并补充条件，应用可通过 API 更新任务、查询进度或取消任务。语音识别版还支持按说话人分段并返回时间信息。
 
-- 为什么重要：几家主要模型开发商将在同一场公开听证会上回应国会议员。届时可以看到，哪些安全责任最有可能从企业自愿承诺进入联邦立法讨论。
+- 为什么重要：语音助手查询订单或安排日程时，用户可以接着补一句、改条件或叫停。这让语音界面更适合处理需要来回确认的事情。
 
-## 持续关注
+### 4. SK 海力士拟斥资 65.3 亿欧元采购 ASML 深紫外光刻设备
 
-- **上海公布「模塑申城」新实施方案**
+- 来源：Reuters（MarketScreener 刊载）、韩联社、IT之家
+- 链接：[Reuters（MarketScreener 刊载） · South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion](https://ca.marketscreener.com/news/south-korea-s-sk-hynix-to-acquire-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8cf727)、[韩联社 · SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약](https://www.yna.co.kr/view/AKR20261230154200003)、[IT之家 · SK 海力士拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻机](https://m.ithome.com/html/1049822.htm)
+- 核查状态：部分核实
+- 影响对象：芯片与算力从业者、关注 AI 基础设施的读者
+- 重要性评分：8
+- 可信度：高
 
-上海市政府办公厅 12 月 29 日公开方案，将重点领域智能体应用普及率达到 85%、推动 2 万台具身智能机器人进入实景应用、带动 AI 产业规模超过 8500 亿元列为 2028 年目标。
+- 发生了什么：SK 海力士 12 月 30 日披露，计划以 65.3 亿欧元向 ASML 采购用于存储芯片生产的深紫外光刻设备。金额包含设备、安装和改造费用，设备预计在两年内分批交付，最后一批计划于 2028 年底前到货。公司称，提前采购是为了配合中长期生产计划。
 
-核查状态：已核实；可信度：高
-
-关注各区何时开放首批试点场景，以及智能体应用普及率采用什么统计口径。
+- 为什么重要：这笔采购把存储厂商对中长期需求的判断落实到了设备排期上。AI 加速器所需的高带宽内存也依赖上游 DRAM 制造，实际新增供给仍取决于设备到厂、安装和产线爬坡。
 
 ## 对普通人的影响
 
-- 个人助手开始接手叫车、发消息和排会议等日常操作。本期两款产品都处于有限开放阶段，涉及下单或转账仍要用户确认。
+- 做海报、商品图或社媒素材时，千问的新图像模型可以在同一张图上反复修改，并直接导出透明背景素材。
 
 ## 对学习者 / 开发者的影响
 
-- MiniCPM-o 5.5 的权重和部署文档已经公开，实时音视频应用可以把用户插话、画面变化和工具调用放在同一次交互中处理。
+- Qwen-Audio-4-Live 为语音应用提供了后台任务的进度查询、更新和取消接口，用户临时改口时，应用有明确的方式处理正在执行的任务。
 
 ## 对创业者的影响
 
-- 腾讯和 Kakao 展示了两条产品路径。独立助手要接通外部服务，内嵌助手可以借助现有的聊天、日程或支付入口。两者都要让用户在执行前看清将要发生什么。
+- 按张采购图像 API 时，参考图和生成图都可能计费。多参考图、反复修改的商业场景，成本应按最终交付一张可用素材来算。
 
 ## 我的判断
 
-今天最值得看的是 AI 被交付给用户的方式。MiniCPM-o 把实时交互交给可自行部署的模型，腾讯和 Kakao 则把交互接到订单、消息和支付上。模型可以一边听一边办事，产品团队就得决定它在哪一步停下来等人确认。底层算力也在经历类似的验证，摩尔线程已经拿出了可评估的超节点，下一步要看客户能否把它稳定扩成训练集群。
+今天最值得留意的是，模型开始接手过去容易卡住流程的那几步。改一句文案可以继续沿用原图，语音任务执行到一半也能补充条件。把这些能力做成产品，要看一次修改能保住多少已有成果，以及团队能否保护支撑这些功能的代码和测试环境。
 
 ## 来源链接
 
-1. [摩尔线程（新浪财经转载公司公告） · 摩尔线程关于发布新产品的自愿性披露公告](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12788744&stockid=688795)
-2. [财新 · 摩尔线程发布旗舰GPU S6000 推出十万卡级算力集群方案](https://www.caixin.com/2026-12-29/102520082.html)
-3. [OpenBMB · GitHub · Open-source release of MiniCPM-o 5.5](https://github.com/OpenBMB/MiniCPM-o/pull/1182)
-4. [OpenBMB · Hugging Face · MiniCPM-o 5.5 模型卡与权重](https://huggingface.co/openbmb/MiniCPM-o-5_5)
-5. [OpenBMB · GitHub · MiniCPM-o 5.5 官方部署指南](https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md)
-6. [腾讯 · App Store · 小元 - 你的个人AI](https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699)
-7. [IT之家 · 腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店](https://m.ithome.com/html/1049362.htm)
-8. [Kakao · Hearts 官方产品页](https://hearts.kakao.com/)
-9. [韩联社 · Kakao 启动 AI 助手 Hearts 封闭测试，计划明年上半年正式推出](https://www.yna.co.kr/view/AKR20261229089500017?section=industry/technology-science)
-10. [美国众议院能源与商业委员会民主党办公室 · Pallone Announces February 9 Hearing with AI CEOs](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos)
-11. [美联社 · AI leaders to testify before Congress as security fears grow](https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0)
-12. [上海市人民政府 · 上海市关于深入推进“模塑申城”加快智能经济发展的实施方案](https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html?siteId=1)
+1. [Google · Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+2. [Alphabet / SEC · Form 8-K — Material Cybersecurity Incidents](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)
+3. [Reuters（Investing.com 刊载） · Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says](https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714)
+4. [千问 AI 平台 · Qwen-Image-3.5 模型功能、定价与 API](https://www.qianwenai.com/models/qwen-image-3.5)
+5. [IT之家 · 阿里千问发布 Qwen-Image-3.5 模型](https://www.ithome.com/1/049/815.htm)
+6. [阿里云百炼 · 模型上架与更新](https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models)
+7. [阿里云帮助中心 · Qwen-Audio-Live API 参考](https://help.aliyun.com/zh/model-studio/qwen-audio-live-api-reference)
+8. [Reuters（MarketScreener 刊载） · South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion](https://ca.marketscreener.com/news/south-korea-s-sk-hynix-to-acquire-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8cf727)
+9. [韩联社 · SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약](https://www.yna.co.kr/view/AKR20261230154200003)
+10. [IT之家 · SK 海力士拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻机](https://m.ithome.com/html/1049822.htm)
 
 ## 核查说明
 
-本期覆盖北京时间 2026 年 12 月 29 日 08:40 至 30 日 08:40，逐条打开所列来源并按提供的近五天归档去重。合并报道了同日推进的两款个人助手。摩尔线程由昨日预告升级为大会正式发布。集群商业化状态取自公司公告，算力倍数来自发布会厂商口径。
+按北京时间 2026 年 12 月 30 日 08:40 至 31 日 08:40 筛选。谷歌 12 月 29 日的官方披露按 48 小时例外补录，并纳入窗口内的路透社后续报道。已打开千问模型页、阿里云 API 文档、谷歌博客和 Alphabet 监管申报。Anthropic 部分来自路透社匿名信源。韩国 DART 公告原文未能读取，采购条款由路透社、韩联社及 IT之家交叉核对。
