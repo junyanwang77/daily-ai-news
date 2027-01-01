@@ -1,103 +1,95 @@
 # 每日 AI 要闻
 
-日期：2026-12-31
-新闻窗口：12月30日 08:40 — 12月31日 08:40（北京时间）
+日期：2027-01-01
+新闻窗口：12月31日 08:40 — 1月1日 08:40（北京时间）
 
 ## 先说结论
 
-- 谷歌披露两款 Gemini 4 模型的代码副本被盗。路透社随后报道，Anthropic 同期也遇到入侵尝试。
+- Grok 5 开放申请内测，独立测评显示它在终端操作和多步骤任务上较 Grok 4.7 明显进步，API 目前仅向部分企业团队开放。
 
-- 阿里千问上线图像生成与编辑模型 Qwen-Image-3.5，并推出实时对话、语音合成和语音识别三款音频模型。
+- 美国公用事业公司 Xcel Energy 签下 20 年数据中心供电协议，预计以约 4.4 吉瓦新增发电资源支撑项目。
 
-- SK 海力士拟以 65.3 亿欧元向 ASML 采购深紫外光刻设备，计划在 2028 年底前分批接收。
+- 北京流形空间宣布完成超 3 亿元 A1 轮融资，计划在 2027 年第一季度推出两款更大规模的机器人基础模型。
 
-## 今日最值得关注的 4 件事
+## 今日最值得关注的 3 件事
 
-本期经核查选入 4 条主新闻。
+本期经核查选入 3 条主新闻。
 
-### 1. 谷歌披露两款 Gemini 4 模型的代码副本被盗
+### 1. Grok 5 开放申请内测，API 仅向部分企业团队开放
 
-- 来源：Google、Alphabet / SEC、Reuters（Investing.com 刊载）
-- 链接：[Google · Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)、[Alphabet / SEC · Form 8-K — Material Cybersecurity Incidents](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)、[Reuters（Investing.com 刊载） · Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says](https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714)
-- 核查状态：部分核实
-- 影响对象：AI 开发者、企业安全团队、产品负责人
+- 来源：SpaceX Super Intelligence、SpaceXSI 开发者文档、Artificial Analysis、SiliconANGLE
+- 链接：[SpaceX Super Intelligence · Introducing Grok 5](https://spacexsi.com/news/grok-5)、[SpaceXSI 开发者文档 · Grok 5 Beta](https://docs.grok.com/developers/grok-5-beta)、[Artificial Analysis · Grok 5 scores 60 on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/grok-5)、[SiliconANGLE · SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)
+- 核查状态：已核实
+- 影响对象：开发者、工程团队和 AI 产品负责人
 - 重要性评分：9
 - 可信度：高
 
-- 发生了什么：谷歌于美国当地时间 12 月 29 日披露，12 月 24 日至 25 日有人侵入一套独立的云测试环境，取得已公开提供的 Gemini 4 Hydrogen 和 Carbon 两款模型部分版本的代码副本。谷歌已阻断访问，称暂未发现模型遭篡改或客户、用户及训练数据被未授权访问。披露未说明被复制的内容是否包含模型权重。
+- 发生了什么：SpaceX Super Intelligence 于 12 月 31 日发布面向编程、工程和知识工作的 Grok 5 测试版。用户可以申请试用，API 暂限获选企业团队。内测期间，低于 25.6 万输入 token 的请求按每百万输入 1 美元、输出 3 美元计费，达到该门槛后两项费率翻倍。
 
-路透社 12 月 30 日援引一名知情人士报道称，Anthropic 在相近时间阻止了类似入侵尝试，暂未发现资产被盗。路透社未能确认两起事件是否由同一方所为。
+公司称 Grok 5 在自家的特斯拉和 SpaceX 工程测试中表现领先。独立评测机构 Artificial Analysis 给出的综合指数为 60 分，较 Grok 4.7 提升约 25 分，其中终端操作任务的进步尤为明显。
 
-- 为什么重要：测试环境也可能存放最有价值的模型资产。即使线上服务正常运行，研发环节的代码外流仍可能造成独立的知识产权损失。
+- 为什么重要：终端任务的提升让 Grok 5 更值得工程团队关注，因为编码助手往往要连续运行命令、读懂报错并修改代码。企业接入仍取决于内测资格，当前价格也带有内测折扣。
 
-### 2. 千问发布 Qwen-Image-3.5，一次可用十张参考图
+### 2. Xcel Energy 签下 20 年数据中心供电协议，拟新增约 4.4 吉瓦发电资源
 
-- 来源：千问 AI 平台、IT之家
-- 链接：[千问 AI 平台 · Qwen-Image-3.5 模型功能、定价与 API](https://www.qianwenai.com/models/qwen-image-3.5)、[IT之家 · 阿里千问发布 Qwen-Image-3.5 模型](https://www.ithome.com/1/049/815.htm)
+- 来源：美国证券交易委员会 EDGAR、路透社（MarketScreener 转载）
+- 链接：[美国证券交易委员会 EDGAR · Xcel Energy Form 8-K 完整申报文件](https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/0000072903-26-000195.txt)、[路透社（MarketScreener 转载） · Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion](https://www.marketscreener.com/news/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion-ce7959d9db8af224)
 - 核查状态：已核实
-- 影响对象：设计师、内容团队、图像应用开发者
+- 影响对象：算力基础设施团队、产品创始人和投资人
 - 重要性评分：8
 - 可信度：高
 
-- 发生了什么：阿里千问 12 月 30 日发布 Qwen-Image-3.5，并在千问 AI 平台上线 API。模型把文生图、图生图和多轮编辑放进同一套接口，单次最多接受 10 张参考图，可直接输出带透明通道的图像。千问称，模型在连续编辑超过 100 轮时仍可保留未修改区域的细节。平台列出的 1K 图像生成价为每张 0.08 元，参考图输入另按每张 0.05 元计费。
+- 发生了什么：Xcel Energy 在美国申报日期为 12 月 31 日的 8-K 文件中披露，已与一家未具名的大型云服务商签订 20 年数据中心供电协议。公司预计新增约 4.4 吉瓦发电资源，其中 3 吉瓦由公司自有，约 1.4 吉瓦通过购电协议取得，对应约 80 亿美元新增资本投入。公司预计于 2027 年就协议及配套发电资源寻求监管批准。
 
-- 为什么重要：商品图和广告素材经常要反复换背景、改文案、保留商品细节。局部编辑和透明输出能减少重做与抠图，让生成的图片更容易接进现有制作流程。
+- 为什么重要：一家数据中心客户的需求已经能对应多年供电合同和数十亿美元的资本计划。对大型算力项目来说，监管审批、发电建设和购电合同都会影响服务器何时能投入运营。
 
-### 3. 阿里云上线 Qwen-Audio-4，语音对话中可更新后台任务
+### 3. 流形空间完成超 3 亿元 A1 轮融资，计划一季度发布两款机器人模型
 
-- 来源：阿里云百炼、阿里云帮助中心
-- 链接：[阿里云百炼 · 模型上架与更新](https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models)、[阿里云帮助中心 · Qwen-Audio-Live API 参考](https://help.aliyun.com/zh/model-studio/qwen-audio-live-api-reference)
-- 核查状态：已核实
-- 影响对象：语音应用开发者、客服与硬件产品团队
-- 重要性评分：8
-- 可信度：高
-
-- 发生了什么：阿里云百炼 12 月 30 日上架 Qwen-Audio-4 的实时对话、语音合成和语音识别三款模型。实时版 Live 由前台语音模型维持对话，把复杂任务交给后台推理模型。用户可在任务执行时继续说话并补充条件，应用可通过 API 更新任务、查询进度或取消任务。语音识别版还支持按说话人分段并返回时间信息。
-
-- 为什么重要：语音助手查询订单或安排日程时，用户可以接着补一句、改条件或叫停。这让语音界面更适合处理需要来回确认的事情。
-
-### 4. SK 海力士拟斥资 65.3 亿欧元采购 ASML 深紫外光刻设备
-
-- 来源：Reuters（MarketScreener 刊载）、韩联社、IT之家
-- 链接：[Reuters（MarketScreener 刊载） · South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion](https://ca.marketscreener.com/news/south-korea-s-sk-hynix-to-acquire-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8cf727)、[韩联社 · SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약](https://www.yna.co.kr/view/AKR20261230154200003)、[IT之家 · SK 海力士拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻机](https://m.ithome.com/html/1049822.htm)
+- 来源：中国证券报·中证网、中国经营报（新浪财经转载）、IT之家
+- 链接：[中国证券报·中证网 · 流形空间获超3亿元A1轮融资](https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063455.html)、[中国经营报（新浪财经转载） · 大模型需要机器人，机器人也需要大模型](https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqy4678856.shtml)、[IT之家 · Manifold AI流形空间获超3亿元A1轮融资，构建国产「具身 Astra」](https://www.ithome.com/1/050/514.htm)
 - 核查状态：部分核实
-- 影响对象：芯片与算力从业者、关注 AI 基础设施的读者
-- 重要性评分：8
+- 影响对象：机器人开发者、制造业产品团队和创始人
+- 重要性评分：7
 - 可信度：高
 
-- 发生了什么：SK 海力士 12 月 30 日披露，计划以 65.3 亿欧元向 ASML 采购用于存储芯片生产的深紫外光刻设备。金额包含设备、安装和改造费用，设备预计在两年内分批交付，最后一批计划于 2028 年底前到货。公司称，提前采购是为了配合中长期生产计划。
+- 发生了什么：北京流形空间于 12 月 31 日宣布完成超 3 亿元 A1 轮融资，中关村科学城基金等机构加入，英诺基金等老股东追加投资。新资金将用于扩大物理智能模型的训练规模。按公司计划，参数量分别超过 1000 亿和 300 亿的 PhyCoder 2.0 与 PhyCoder 2.0 Flash 将于 2027 年第一季度推出。
 
-- 为什么重要：这笔采购把存储厂商对中长期需求的判断落实到了设备排期上。AI 加速器所需的高带宽内存也依赖上游 DRAM 制造，实际新增供给仍取决于设备到厂、安装和产线爬坡。
+创始人武伟在采访中提到，团队已在与 TCL 合作的上料项目中用仿真环境并行训练机器人。模型将在真实生产线达到什么作业节拍，仍待现场验证。
+
+- 为什么重要：如果仿真能把一个工厂里的异常工况变成可重复训练的任务，机器人换到下一条产线时就有机会少做一轮现场采集。能否跨产线复用，会直接影响客户的部署成本。
 
 ## 对普通人的影响
 
-- 做海报、商品图或社媒素材时，千问的新图像模型可以在同一张图上反复修改，并直接导出透明背景素材。
+- 想体验 Grok 5 的用户已有申请入口，开放节奏仍取决于内测安排。
 
 ## 对学习者 / 开发者的影响
 
-- Qwen-Audio-4-Live 为语音应用提供了后台任务的进度查询、更新和取消接口，用户临时改口时，应用有明确的方式处理正在执行的任务。
+- Grok 5 的终端任务成绩值得编码工具团队关注。获准接入的团队尤其要留意 25.6 万输入 token 的计费门槛，长日志和工具返回都可能把请求推过这一档。
+
+- 机器人项目从仿真转向现场时，夹具、光照和来料变化都会影响同一套动作策略能否复用。
 
 ## 对创业者的影响
 
-- 按张采购图像 API 时，参考图和生成图都可能计费。多参考图、反复修改的商业场景，成本应按最终交付一张可用素材来算。
+- 规划大型算力项目时，供电合同、发电资源和监管批复会共同决定可交付的上线时间。
+
+- 采购工业机器人时，第二条产线的部署成本能帮助判断首个项目有多少成果可以复用。
 
 ## 我的判断
 
-今天最值得留意的是，模型开始接手过去容易卡住流程的那几步。改一句文案可以继续沿用原图，语音任务执行到一半也能补充条件。把这些能力做成产品，要看一次修改能保住多少已有成果，以及团队能否保护支撑这些功能的代码和测试环境。
+Grok 5 的终端成绩、流形空间的仿真训练和 Xcel 的供电协议，都关系到 AI 能力在真实条件下的交付成本。编码工具要跑完整个任务，机器人要适应下一条产线，数据中心要等到电力到位。模型能力每前进一步，离用户最近的这些约束就更值得关注。
 
 ## 来源链接
 
-1. [Google · Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-2. [Alphabet / SEC · Form 8-K — Material Cybersecurity Incidents](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)
-3. [Reuters（Investing.com 刊载） · Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says](https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714)
-4. [千问 AI 平台 · Qwen-Image-3.5 模型功能、定价与 API](https://www.qianwenai.com/models/qwen-image-3.5)
-5. [IT之家 · 阿里千问发布 Qwen-Image-3.5 模型](https://www.ithome.com/1/049/815.htm)
-6. [阿里云百炼 · 模型上架与更新](https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models)
-7. [阿里云帮助中心 · Qwen-Audio-Live API 参考](https://help.aliyun.com/zh/model-studio/qwen-audio-live-api-reference)
-8. [Reuters（MarketScreener 刊载） · South Korea's SK Hynix to acquire DUV scanners from ASML for $6.9 billion](https://ca.marketscreener.com/news/south-korea-s-sk-hynix-to-acquire-duv-scanners-from-asml-for-6-9-billion-ce7959d8df8cf727)
-9. [韩联社 · SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약](https://www.yna.co.kr/view/AKR20261230154200003)
-10. [IT之家 · SK 海力士拟斥资 65.3 亿欧元向 ASML 采购 DUV 光刻机](https://m.ithome.com/html/1049822.htm)
+1. [SpaceX Super Intelligence · Introducing Grok 5](https://spacexsi.com/news/grok-5)
+2. [SpaceXSI 开发者文档 · Grok 5 Beta](https://docs.grok.com/developers/grok-5-beta)
+3. [Artificial Analysis · Grok 5 scores 60 on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/grok-5)
+4. [SiliconANGLE · SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)
+5. [美国证券交易委员会 EDGAR · Xcel Energy Form 8-K 完整申报文件](https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/0000072903-26-000195.txt)
+6. [路透社（MarketScreener 转载） · Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion](https://www.marketscreener.com/news/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-to-invest-8-billion-ce7959d9db8af224)
+7. [中国证券报·中证网 · 流形空间获超3亿元A1轮融资](https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063455.html)
+8. [中国经营报（新浪财经转载） · 大模型需要机器人，机器人也需要大模型](https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzuqy4678856.shtml)
+9. [IT之家 · Manifold AI流形空间获超3亿元A1轮融资，构建国产「具身 Astra」](https://www.ithome.com/1/050/514.htm)
 
 ## 核查说明
 
-按北京时间 2026 年 12 月 30 日 08:40 至 31 日 08:40 筛选。谷歌 12 月 29 日的官方披露按 48 小时例外补录，并纳入窗口内的路透社后续报道。已打开千问模型页、阿里云 API 文档、谷歌博客和 Alphabet 监管申报。Anthropic 部分来自路透社匿名信源。韩国 DART 公告原文未能读取，采购条款由路透社、韩联社及 IT之家交叉核对。
+新闻窗口为北京时间 2026 年 12 月 31 日 08:40 至 2027 年 1 月 1 日 08:40。终审离线比对所给近五天归档，各条核实状态沿用初稿。初稿记录显示，Grok 5 的官方发布与美国媒体报道均标注 12 月 31 日，Xcel 的合同数字经 SEC 申报原文核对，流形空间的融资及发布计划依据媒体报道与创始人采访，公司原始公告仍待取得。
